@@ -17436,7 +17436,7 @@ Türkiye'de yerleşik firmalarla, lisans, royalti veya patent anlaşması imzala
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 331 - **(1) Aşağıda yazılı eşya gümrük ve ticaret bölge müdürlüklerinin izni ile gümrük antrepolarına konulabilir:
 
-a) Türkiye'ye girmesi veya Türkiye'den transit geçirilmesi yasak olan yabancı ülke ,
+a) Türkiye'ye girmesi veya Türkiye'den transit geçirilmesi yasak olan yabancı ülke eşyası,
 
 b) Gerek üzerlerinde, gerek iç veya dış ambalajlarında üretildiği ülkeden başka bir ülke ürünü olduğu izlenimini veren isim ve simgeler taşıyan eşya,
 
@@ -17468,7 +17468,7 @@ b) Gümrük idaresine henüz bir talepte bulunulmadığı durumda ve söz konusu
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 100 - **(1) Bu kısımda geçen;
 
-a) Fikri ve sınai hakları ihlal eder nitelikteki eşya:  sayılı Fikir ve Sanat Eserleri Kanunu, 5147 sayılı Entegre Devre Topografyalarının Korunması Hakkında Kanun, 5042 sayılı Yeni Bitki Çeşitleri Üzerinde Islahçı Haklarının Korunmasına İlişkin Kanun,  Patent Haklarının Korunması Hakkında Kanun Hükmünde Kararname,  Endüstriyel Tasarımların Korunması Hakkında Kanun Hükmünde Kararname,  Coğrafi İşaretlerin Korunması Hakkında Kanun Hükmünde Kararname,  Markaların Korunması Hakkında Kanun Hükmünde Kararname ve fikri ve sınai hakların korunması mevzuatına göre korunması gereken hakları düzenleyen diğer mevzuat ile korunan hakları ihlal eder nitelikteki eşyayı,
+a) Fikri ve sınai hakları ihlal eder nitelikteki eşya: 5846 sayılı Fikir ve Sanat Eserleri Kanunu, 5147 sayılı Entegre Devre Topografyalarının Korunması Hakkında Kanun, 5042 sayılı Yeni Bitki Çeşitleri Üzerinde Islahçı Haklarının Korunmasına İlişkin Kanun, 551 sayılı Patent Haklarının Korunması Hakkında Kanun Hükmünde Kararname, 554 sayılı Endüstriyel Tasarımların Korunması Hakkında Kanun Hükmünde Kararname, 555 sayılı Coğrafi İşaretlerin Korunması Hakkında Kanun Hükmünde Kararname, 556 sayılı Markaların Korunması Hakkında Kanun Hükmünde Kararname ve fikri ve sınai hakların korunması mevzuatına göre korunması gereken hakları düzenleyen diğer mevzuat ile korunan hakları ihlal eder nitelikteki eşyayı,
 
 b) Hak sahibi:
 
@@ -17498,13 +17498,13 @@ ifade eder.
 
 **Gümrük idaresince re'sen yapılacak işlemler**
 
-**GÜMRÜK YÖNETMELİĞİ ****MADDE 102 - **(1) Gümrük idaresince Kanunun  maddesinin birinci fıkrasının (b) bendi uyarınca re'sen alıkonulan veya gümrük işlemleri durdurulan eşya için, 103 üncü madde uyarınca başvuruda bulunmak üzere hak sahibine; ayrıca beyan sahibi veya eşyayı elinde bulundurana alıkoyma veya durdurma işlemini takip eden ilk iş günü içerisinde bildirimde bulunulur
+**GÜMRÜK YÖNETMELİĞİ ****MADDE 102 - **(1) Gümrük idaresince Kanunun 57 nci maddesinin birinci fıkrasının (b) bendi uyarınca re'sen alıkonulan veya gümrük işlemleri durdurulan eşya için, 103 üncü madde uyarınca başvuruda bulunmak üzere hak sahibine; ayrıca beyan sahibi veya eşyayı elinde bulundurana alıkoyma veya durdurma işlemini takip eden ilk iş günü içerisinde bildirimde bulunulur
 
 (2) Gümrük idareleri, hak sahibine olası hak ihlaline ilişkin tebliğde bulunmadan önce eşyanın fikri ve sınai haklarını ihlal eder nitelikte olduğuna dair şüphe duyulan hususları desteklemek amacıyla hak sahibinden gerekli gördüğü bilgi ve belgeleri talep edebilir. Bu aşamada, hak sahibine eşyanın miktarı ve niteliği dışındaki bilgiler açıklanmaz.
 
 **Gümrük idarelerine başvuru**
 
-**GÜMRÜK YÖNETMELİĞİ ****MADDE 103 - **(1) Fikri ve sınai hakları ihlal eder nitelikteki eşyanın alıkonulması veya gümrük işlemlerinin durdurulması talebi  yer alan Fikri ve Sınai Hakların İhlali İle İlgili Olarak Gümrük İdaresinin Harekete Geçmesine İlişkin Başvuru Formu ile elektronik olarak gümrük idaresine yapılır. Başvurular elektronik veri değişimi sistemi aracılığı ile de yapılabilir. Ayrıca hak sahibinin yurtdışında yerleşik olması halinde 100 ila 111 inci maddeler kapsamındaki işlemler, ancak Türkiye'de yerleşik temsilcisi aracılığıyla yapılabilir.
+**GÜMRÜK YÖNETMELİĞİ ****MADDE 103 - **(1) Fikri ve sınai hakları ihlal eder nitelikteki eşyanın alıkonulması veya gümrük işlemlerinin durdurulması talebi ek-13'te yer alan Fikri ve Sınai Hakların İhlali İle İlgili Olarak Gümrük İdaresinin Harekete Geçmesine İlişkin Başvuru Formu ile elektronik olarak gümrük idaresine yapılır. Başvurular elektronik veri değişimi sistemi aracılığı ile de yapılabilir. Ayrıca hak sahibinin yurtdışında yerleşik olması halinde 100 ila 111 inci maddeler kapsamındaki işlemler, ancak Türkiye'de yerleşik temsilcisi aracılığıyla yapılabilir.
 
 (2) Başvurularda, söz konusu eşyanın gümrük idaresince tanınmasına imkan verecek şekilde;
 
@@ -17546,7 +17546,7 @@ bildirilir.
 
 (8) Başvurunun kabul edilmesi halinde, gümrük idaresi söz konusu kararın ne kadar süre ile geçerli olduğunu da açıkça belirtir. Bu süre hak sahibinin başvurusu ile uzatılabilir. Sürelerle ilgili olarak altıncı fıkra hükümleri geçerlidir.
 
-(9) Gümrük idaresi tarafından başvurunun kabul edilmemesi halinde, söz konusu karar gerekçeleri belirtilmek ve Kanunun  maddesine istinaden itiraz yolu açık olmak suretiyle hak sahibine bildirilir.
+(9) Gümrük idaresi tarafından başvurunun kabul edilmemesi halinde, söz konusu karar gerekçeleri belirtilmek ve Kanunun 242 nci maddesine istinaden itiraz yolu açık olmak suretiyle hak sahibine bildirilir.
 
 (10) Başvurunun işleme konulması sırasında ortaya çıkan idari masrafların hak sahibince karşılanması talep edilemez.** **Ancak, eşyanın fikri ve sınai hakların korunmasına ilişkin mevzuat hükümlerini ihlal eder nitelikte olduğunun tespiti amacıyla gerçekleştirilen tahlil ve ekspertiz ücretleri ile fazla mesai ücretleri hak sahibi veya temsilcisi tarafından karşılanır.
 
@@ -17558,13 +17558,13 @@ bildirilir.
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 104 - **(1) Hak sahibinin başvurusu üzerine, 101 inci maddenin birinci fıkrası uyarınca gümrük işlemlerine tabi eşyanın fikri ve sınai hakları ihlal eder nitelikteki eşya tanımına uyması halinde gümrük idaresi eşyanın gümrük işlemlerini durdurur veya eşyayı alıkoyar.
 
-(2) Gümrük idaresi hak sahibi veya temsilcisi ile beyan sahibi veya Kanunun  maddesine göre eşyanın zilyedine eşyanın alıkonulduğunu veya gümrük işlemlerinin durdurulduğunu takip eden ilk iş günü içerisinde bildirir. Gizli nitelikte ve mesleki sır kapsamında olan bilgiler ile ticari ve endüstriyel sır niteliğindeki bilgiler hariç olmak üzere, alıcı, gönderici, beyan sahibi ve eşyanın zilyedine ilişkin isim ve adres bilgileri ile söz konusu eşyanın menşe ve kaynak ülkesi, gibi bilgiler yetkili yargı merciine müracaatta kullanılmak amacıyla talepte bulunan hak sahibine verilir.
+(2) Gümrük idaresi hak sahibi veya temsilcisi ile beyan sahibi veya Kanunun 37 nci maddesine göre eşyanın zilyedine eşyanın alıkonulduğunu veya gümrük işlemlerinin durdurulduğunu takip eden ilk iş günü içerisinde bildirir. Gizli nitelikte ve mesleki sır kapsamında olan bilgiler ile ticari ve endüstriyel sır niteliğindeki bilgiler hariç olmak üzere, alıcı, gönderici, beyan sahibi ve eşyanın zilyedine ilişkin isim ve adres bilgileri ile söz konusu eşyanın menşe ve kaynak ülkesi, gibi bilgiler yetkili yargı merciine müracaatta kullanılmak amacıyla talepte bulunan hak sahibine verilir.
 
 (3) Gümrük idaresi, 101 inci maddenin birinci fıkrası uyarınca gümrük işlemlerinden herhangi birinde yer alan kişilerin ve başvuru sahibinin gümrük işlemleri durdurulan veya alıkonulan eşyayı kontrol etmesine izin verir ve hak sahibinin talebi üzerine eşyanın muayenesi sırasında sadece tahlil edilmek ve sonraki işlemleri kolaylaştırmak amacıyla hak sahibine teslim etmek için söz konusu eşyadan numune alabilir. 101 inci maddede yer alan şartlara uygun olarak alınan numuneler tahlilin sonuçlanmasının ardından ve eşyanın gümrük işlemlerinin tamamlanmasından önce gümrük idaresine geri gönderilir. Numunelere ilişkin her türlü tahlil hak sahibinin sorumluluğu altında gerçekleştirilir.
 
 **Kolaylaştırılmış imha**
 
-**GÜMRÜK YÖNETMELİĞİ ****MADDE 105 - **(1) Gümrük idaresince** ** maddenin birinci fıkrası uyarınca gümrük işlemleri sırasında fikri ve sınai bir hakkı ihlal ettiğinden şüphe edilen eşya Kanunun  maddesine istinaden mahkemede dava açılmaksızın veya mahkeme kararı beklenmeksizin bu maddede belirtilen usul ve esaslar çerçevesinde imha edilebilir.
+**GÜMRÜK YÖNETMELİĞİ ****MADDE 105 - **(1) Gümrük idaresince 101 inci maddenin birinci fıkrası uyarınca gümrük işlemleri sırasında fikri ve sınai bir hakkı ihlal ettiğinden şüphe edilen eşya Kanunun 53 üncü maddesine istinaden mahkemede dava açılmaksızın veya mahkeme kararı beklenmeksizin bu maddede belirtilen usul ve esaslar çerçevesinde imha edilebilir.
 
 (2) İmha işlemi, gümrük idaresince eşyanın gümrük işlemlerinin durdurulduğunun veya alıkonulduğunun tebliğ edilmesini takip eden on iş günü, bozulabilir eşya için ise üç iş günü içerisinde, hak sahibi tarafından;
 
@@ -17636,7 +17636,7 @@ f) Serbest bölgeye konulmasına,
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 111 - **(1) Yetkili mahkemenin söz konusu eşyanın sahte veya korsan olduğuna karar verdiği hallerde, aşağıda belirtilen şekilde işlem yapılır.
 
-a) Eşyanın imhasına karar verildiği takdirde, masraflar eşya sahibine ait olmak üzere eşya tasfiye  göre imha edilir.
+a) Eşyanın imhasına karar verildiği takdirde, masraflar eşya sahibine ait olmak üzere eşya tasfiye hükümlerine göre imha edilir.
 
 b) Eşyanın niteliklerinin değiştirilmesinden sonra eşya sahibine teslimine karar verilmesi halinde, eşyanın nitelikleri hiçbir şekilde ilk haline gelemeyecek şekilde değiştirilir. Marka ve etiketlerinin sökülmesi eşyanın niteliklerinin değişmesi için yeterli kabul edilmez. Bu işlemlere ilişkin masraflar eşya sahibi tarafından karşılanır. Eşyaya ilişkin, niteliklerinin değiştirilmesinden önce bir gümrük beyannamesi verilmiş olması halinde, söz konusu beyanname iptal edilir. Eşyanın nitelikleri değiştirilmeksizin yeniden ihraç edilmesi şeklindeki talepler reddedilir.
 
@@ -17776,7 +17776,7 @@ Bu fıkranın uygulamasında, bir beyannamenin iki veya daha fazla kalemi kapsam
 
 **4. **Beyan edilen gümrük rejimi hükümlerine göre teminat istenmesi halinde, söz konusu teminat alınmadan eşya teslim edilemez.
 
-**GÜMRÜK KANUNU ****MADDE 70****- 1. **Beyan sahibinden kaynaklanan sebeplerle  maddede belirtilen süreler içerisinde, tescil edilmiş beyanname kapsamı eşyanın;
+**GÜMRÜK KANUNU ****MADDE 70****- 1. **Beyan sahibinden kaynaklanan sebeplerle 46 ncı maddede belirtilen süreler içerisinde, tescil edilmiş beyanname kapsamı eşyanın;
 
 a) Muayenesine başlanamaması veya devam edilememesi,
 
@@ -17784,7 +17784,7 @@ b) Beyan edildiği gümrük rejimine tabi tutulması için verilmesi gereken bel
 
 c) Ödenmesi veya teminat altına alınması gereken ithalat veya ihracat vergilerinin ödenmemesi veya teminatın verilmemesi,
 
-Hallerinde, eşya muayene edilir. Muayene sonucunda gümrük idarelerince alınacak para cezasını veya diğer takipleri gerektiren veya gerektirmeyen durumlar bir tutanağa bağlanır ve daha sonra eşya 177 ila 180 inci  hükümlerine göre tasfiye edilir.
+Hallerinde, eşya muayene edilir. Muayene sonucunda gümrük idarelerince alınacak para cezasını veya diğer takipleri gerektiren veya gerektirmeyen durumlar bir tutanağa bağlanır ve daha sonra eşya 177 ila 180 inci madde hükümlerine göre tasfiye edilir.
 
 **2. **Gümrük antrepolarında bulunan eşya için, gümrükçe onaylanmış bir işlem veya kullanım tayin edilmesine ilişkin beyanname verilmesi halinde, gümrük işlemlerinin beyannamenin tescil tarihinden itibaren otuz gün içinde bitirilmesi gerekir. Bu süre içinde işlemleri bitirilemeyen eşya ile ilgili olarak 1 inci fıkra hükümleri uygulanır.
 
@@ -23952,7 +23952,7 @@ c) Özel antrepo: Yalnız antrepo işleticisine ait eşyanın konulması amacıy
 
 ifade eder.
 
-(2) Kanunun  maddesinin beşinci fıkrasının uygulanması bakımından, gümrük antrepo rejimine tabi tutulan eşyanın kontrolü neticesinde beyan edilenden açıkça farklı olduğu tahlil, teknik inceleme ve araştırmaya gerek olmaksızın kolayca anlaşılabilen ve gümrük vergileri ve/veya ticaret politikası önlemleri açısından farklılık oluşturan eşya, belirgin bir şekilde farklı cinste eşya olarak kabul edilir.* (15.05.2013 tarihli, 28648 sayılı R.G. ile eklenmiştir)*
+(2) Kanunun 236 ncı maddesinin beşinci fıkrasının uygulanması bakımından, gümrük antrepo rejimine tabi tutulan eşyanın kontrolü neticesinde beyan edilenden açıkça farklı olduğu tahlil, teknik inceleme ve araştırmaya gerek olmaksızın kolayca anlaşılabilen ve gümrük vergileri ve/veya ticaret politikası önlemleri açısından farklılık oluşturan eşya, belirgin bir şekilde farklı cinste eşya olarak kabul edilir.* (15.05.2013 tarihli, 28648 sayılı R.G. ile eklenmiştir)*
 
 **Gümrük antrepo tipleri**
 
@@ -23962,13 +23962,13 @@ ifade eder.
 
 a) A tipi antrepo, işleticisinin, stok kayıtlarını tuttuğu ve antrepoya konulan eşyada her hangi bir noksanlık olması halinde gümrük vergilerini ödemekten sorumlu olduğu genel antrepo tipidir.
 
-b) B tipi antrepo, antrepoya konulan eşyadan, Kanunun  maddesinin birinci fıkrasında belirtilen kullanıcının sorumlu olduğu, antrepo beyannamesini kullanıcının verdiği genel antrepo tipidir. Antrepo işleticisinin sorumluluğu sınırlıdır. Antrepo işleticisi sadece antrepoyu kiralar. Antrepo stok kayıtları tutulmadığından, beyanname ve belgeler gümrük kontrolüne esas teşkil eder.
+b) B tipi antrepo, antrepoya konulan eşyadan, Kanunun 97 nci maddesinin birinci fıkrasında belirtilen kullanıcının sorumlu olduğu, antrepo beyannamesini kullanıcının verdiği genel antrepo tipidir. Antrepo işleticisinin sorumluluğu sınırlıdır. Antrepo işleticisi sadece antrepoyu kiralar. Antrepo stok kayıtları tutulmadığından, beyanname ve belgeler gümrük kontrolüne esas teşkil eder.
 
 c) C tipi antrepo, işleticisi ve kullanıcısı aynı kişi olan ve antrepoya alınan eşyadan bu kişinin sorumlu olduğu özel antrepo tipidir.
 
-ç) D tipi antrepo, işleticisi ve kullanıcının aynı kişi olduğu, Kanunun  maddesinin üçüncü fıkrasının uygulandığı özel antrepo tipidir.
+ç) D tipi antrepo, işleticisi ve kullanıcının aynı kişi olduğu, Kanunun 104 üncü maddesinin üçüncü fıkrasının uygulandığı özel antrepo tipidir.
 
-d) E tipi antrepo, işleticisi ve kullanıcısının aynı kişi olduğu, Kanunun  maddesinin dördüncü fıkrası uyarınca, izin hak sahibinin depolama yerinin antrepo addedildiği veya depolama yeri olmazsa dahi eşyaya antrepo rejimi hükümlerini uygulandığı özel antrepo tipidir.
+d) E tipi antrepo, işleticisi ve kullanıcısının aynı kişi olduğu, Kanunun 93 üncü maddesinin dördüncü fıkrası uyarınca, izin hak sahibinin depolama yerinin antrepo addedildiği veya depolama yeri olmazsa dahi eşyaya antrepo rejimi hükümlerini uygulandığı özel antrepo tipidir.
 
 e) F tipi antrepo, gümrük idarelerince işletilen genel antrepo tipidir.
 
@@ -23996,21 +23996,21 @@ b) Gümrük antreposuna konulması halinde ihracata bağlı önlemlerden yararla
 
 konulabilir. Serbest dolaşımda bulunan eşyanın antrepoya konulması durumunda söz konusu eşyanın ihraç edilmesi veya gümrükçe onaylanmış diğer bir işlem ya da kullanıma tabi tutulması zorunludur. Ancak eşyanın ihracının veya gümrükçe onaylanmış bir işlem ya da kullanıma tabi tutulmasının mümkün olmadığı hallerde bir takvim yılında beş defayı geçmemek üzere yetkilendirilmiş gümrük müşaviri veya gümrük memuru gözetiminde eşyanın antrepodan çıkartılmasına izin verilerek beyanname iptal edilir.
 
-(2) Satıcı veya göndericisi belli, alıcısı emre olan eşya, antrepo işleticilerinin sorumluluğu altında genel antrepolara konulabilir. Bu şekilde genel antrepoya konulan eşyanın, alıcısının belirlenmesinden sonra tamamen veya kısmen gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulmasına izin verilir. Satıcı veya göndericisi ile yurtdışındaki alıcısı belli olan eşya ise 6/7/2018 tarihli ve 30470 sayılı Resmî Gazete'de yayımlanan Taşıma İşleri Organizatörlüğü Yönetmeliği kapsamında yetki belgesi sahibi olan ve taşıma belgesinde bildirim tarafı olarak yer alan taşıma işleri organizatörleri tarafından antrepo beyannamesi verilerek genel antrepolara konulabilir. Elleçleme işlemine tabi tutulması ve yurtdışındaki alıcısına sevki dışında bu eşya hakkında başka bir tasarrufta bulunulmasına izin verilmez. Kullanıcı olarak taşıma işleri organizatörleri,  maddede belirtilen yükümlülükleri yerine getirmekten sorumludur*(**Son üç cümle 25.05.2022 / 31846 sayılı R.G. ile eklenmiştir)*.
+(2) Satıcı veya göndericisi belli, alıcısı emre olan eşya, antrepo işleticilerinin sorumluluğu altında genel antrepolara konulabilir. Bu şekilde genel antrepoya konulan eşyanın, alıcısının belirlenmesinden sonra tamamen veya kısmen gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulmasına izin verilir. Satıcı veya göndericisi ile yurtdışındaki alıcısı belli olan eşya ise 6/7/2018 tarihli ve 30470 sayılı Resmî Gazete'de yayımlanan Taşıma İşleri Organizatörlüğü Yönetmeliği kapsamında yetki belgesi sahibi olan ve taşıma belgesinde bildirim tarafı olarak yer alan taşıma işleri organizatörleri tarafından antrepo beyannamesi verilerek genel antrepolara konulabilir. Elleçleme işlemine tabi tutulması ve yurtdışındaki alıcısına sevki dışında bu eşya hakkında başka bir tasarrufta bulunulmasına izin verilmez. Kullanıcı olarak taşıma işleri organizatörleri, 522 nci maddede belirtilen yükümlülükleri yerine getirmekten sorumludur*(**Son üç cümle 25.05.2022 / 31846 sayılı R.G. ile eklenmiştir)*.
 
-(3)* (12.06.2012 tarih ve 28321 sayılı **R.G.ile** değişik)* Aşağıda belirtilen ve  yer alan eşyanın, niteliklerine ve yapılacak faaliyetin özelliklerine uygun özel düzenek ve yapılara sahip genel veya özel antrepolara konulması zorunludur. *277*
+(3)* (12.06.2012 tarih ve 28321 sayılı **R.G.ile** değişik)* Aşağıda belirtilen ve EK-62'de yer alan eşyanın, niteliklerine ve yapılacak faaliyetin özelliklerine uygun özel düzenek ve yapılara sahip genel veya özel antrepolara konulması zorunludur.
 
 a) Parlayıcı, patlayıcı, yanıcı ve yanmayı artırıcı eşya,
 
 b) Korunmaları, soğuk hava depolarında olduğu gibi özel tertibat gerektiren eşya.
 
-(4)  yer alan diğer tehlikeli ve zararlı maddeler ile bir arada bulundukları eşya için tehlike ve zarar doğurabilecek eşya, eşyanın niteliklerine uygun gerekli tedbirlerin alınması suretiyle genel veya özel antrepolara konulabilir.* (12.06.2012 tarih ve 28321 sayılı **R.G.ile** eklenmiştir)*
+(4) EK-62'de yer alan diğer tehlikeli ve zararlı maddeler ile bir arada bulundukları eşya için tehlike ve zarar doğurabilecek eşya, eşyanın niteliklerine uygun gerekli tedbirlerin alınması suretiyle genel veya özel antrepolara konulabilir.* (12.06.2012 tarih ve 28321 sayılı **R.G.ile** eklenmiştir)*
 
 (5) Bir arada bulundukları eşya için ayrı bölümlerde depolansa dahi tehlike ve zarar doğurabilecek eşya genel antrepolara alınmaz.* (12.06.2012 tarih ve 28321 sayılı **R.G.ile** eklenmiştir)*
 
 (6) Aynı antrepo açma ve işletme izni kapsamında bir antreponun belirli bir bölümünde üçüncü fıkrada sayılan eşyanın depolanması, bu türden eşyanın konulması için antrepoda belirli bir bölümün ayrılmış olması ve bu türden eşyanın konulabileceği antrepolar için gerekli belgelerin ilgili gümrük müdürlüğüne ibraz edilmesi koşuluyla mümkündür.* (12.06.2012 tarih ve 28321 sayılı **R.G.ile** eklenmiştir)*
 
-(7) Üçüncü fıkrada sayılan ve aynı sevkiyat kapsamında bir arada bulundukları eşyanın tali unsuru niteliğindeki eşyanın, diğer eşyaya zarar vermeyecek şekilde, genel veya özel antrepoların ayrı bölümlerine gerekli tedbirler alınmak suretiyle konulmasına, antrepo işleticisinin yazılı ve gerekçeli talebine istinaden, eşyanın niteliği, miktarı, kap ve ambalajları gibi unsurlar dikkate alınarak ilgili gümrük idaresince izin verilebilir.* (12.06.2012 tarih ve 28321 sayılı **R.G.ile** eklenmiştir) 277*
+(7) Üçüncü fıkrada sayılan ve aynı sevkiyat kapsamında bir arada bulundukları eşyanın tali unsuru niteliğindeki eşyanın, diğer eşyaya zarar vermeyecek şekilde, genel veya özel antrepoların ayrı bölümlerine gerekli tedbirler alınmak suretiyle konulmasına, antrepo işleticisinin yazılı ve gerekçeli talebine istinaden, eşyanın niteliği, miktarı, kap ve ambalajları gibi unsurlar dikkate alınarak ilgili gümrük idaresince izin verilebilir.* (12.06.2012 tarih ve 28321 sayılı **R.G.ile** eklenmiştir)*
 
 (8) Antrepoya konulacak Türkiye İlaç ve Tıbbî Cihaz Kurumunun iznine tabi ürünler ve etkin maddeler için Türkiye İlaç ve Tıbbî Cihaz Kurumundan alınan izin belgesi aranır.* (15.01.2025 / 32783 sayılı R.G. ile eklenmiştir) Tasarruflu yazılar *
 
@@ -24018,7 +24018,7 @@ b) Korunmaları, soğuk hava depolarında olduğu gibi özel tertibat gerektiren
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****331 -**** **(1) Aşağıda yazılı eşya gümrük ve ticaret bölge müdürlüklerinin izni ile gümrük antrepolarına konulabilir:
 
-a) Türkiye'ye girmesi veya Türkiye'den transit geçirilmesi yasak olan yabancı ülke ,
+a) Türkiye'ye girmesi veya Türkiye'den transit geçirilmesi yasak olan yabancı ülke eşyası,
 
 b) Gerek üzerlerinde, gerek iç veya dış ambalajlarında üretildiği ülkeden başka bir ülke ürünü olduğu izlenimini veren isim ve simgeler taşıyan eşya,
 
@@ -31760,7 +31760,7 @@ Ancak, (a) bendinde belirtilen gümrük rejimi hükümlerinin böyle bir zorunlu
 
 **C. Serbest Bölgelerin İşleyişi**
 
-**MADDE 156- **Eşyanın serbest bölgelerde kalabileceği süre
+**MADDE 156- **Eşyanın serbest bölgelerde kalabileceği süre sınırsızdır.
 
 *Yönetmelik Maddeleri*
 
@@ -31768,7 +31768,7 @@ Ancak, (a) bendinde belirtilen gümrük rejimi hükümlerinin böyle bir zorunlu
 
 **MADDE 157- 1.** Bir serbest bölgeye konulmuş serbest dolaşımda olmayan eşya;
 
-a) Serbest dolaşıma giriş rejimi kapsamında ve  maddede belirtilen koşullar altında, serbest dolaşıma girebilir.
+a) Serbest dolaşıma giriş rejimi kapsamında ve 161 inci maddede belirtilen koşullar altında, serbest dolaşıma girebilir.
 
 b) İzne gerek olmaksızın mutat elleçleme işlemlerine tabi tutulabilir.
 
@@ -31778,7 +31778,7 @@ d) Gümrük kontrolü altında işleme rejimine tabi tutulabilir.
 
 e) Geçici ithalat rejimine tabi tutulabilir.
 
-f)  maddeye göre gümrüğe terk edilebilir.
+f) 164 üncü maddeye göre gümrüğe terk edilebilir.
 
 g) İlgili kişinin, gümrük idarelerince gerekli görülen tüm bilgileri vermesi şartıyla imha edilebilir.
 
@@ -31790,7 +31790,7 @@ Eşyanın (c), (d) ve (e) bentlerinde belirtilen rejimlerden birine tabi tutulma
 
 ---------------------------------------------------------------------------------------------------------
 
-**MADDE 158- l.** 157 nci***[136]*** madde hükümleri uygulanmaksızın, serbest dolaşımda olmayan eşya ile  maddenin (b) bendinde belirtilen serbest dolaşımda olan eşya, serbest bölgelerde tüketilemez veya kullanılamazlar.
+**MADDE 158- l.** 157 nci***[136]*** madde hükümleri uygulanmaksızın, serbest dolaşımda olmayan eşya ile 152 nci maddenin (b) bendinde belirtilen serbest dolaşımda olan eşya, serbest bölgelerde tüketilemez veya kullanılamazlar.
 
 Ancak,
 
@@ -31812,7 +31812,7 @@ eşya, bu durumun tevsiki kaydıyla, bu hükmün dışındadır.* (07.07.2009/27
 
 **2. **Eşyanın serbest bölge içinde bir yerden bir yere aktarılması ile ilgili kayıtlar***[137]*** yetkili gümrük idaresinin incelemesine hazır bulundurulur. Bu uygulamada, eşyanın kısa süreli depolanması, aktarma işleminin bir parçası olarak kabul edilir.
 
-**3.** Bir serbest bölgeye doğrudan Türkiye Gümrük Bölgesi dışından gelen veya bir serbest bölgeden doğrudan Gümrük Bölgesinin dışına çıkan eşya için , 35/B ve 35/C ile , 165/B, 165/C ve 165/D maddelerine göre özet beyan verilir.* (07.07.2009/27281 R.G. 5911 **s.k**. ile eklenmiştir)*
+**3.** Bir serbest bölgeye doğrudan Türkiye Gümrük Bölgesi dışından gelen veya bir serbest bölgeden doğrudan Gümrük Bölgesinin dışına çıkan eşya için 35/A, 35/B ve 35/C ile 165/A, 165/B, 165/C ve 165/D maddelerine göre özet beyan verilir.* (07.07.2009/27281 R.G. 5911 **s.k**. ile eklenmiştir)*
 
 *Yönetmelik Maddeleri* **,** *Genelgeler*** **
 
@@ -31822,9 +31822,9 @@ eşya, bu durumun tevsiki kaydıyla, bu hükmün dışındadır.* (07.07.2009/27
 
 **MADDE 160-** *(07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[138]*** 1. Mevzuatın** **aksini öngörmediği hallerde, bir serbest bölgeden çıkan eşya, Türkiye Gümrük Bölgesi dışına ihraç veya yeniden ihraç edilebilir veya Türkiye Gümrük Bölgesinin bir başka yerine getirilebilir.
 
-2. Bir serbest bölgeden Türkiye Gümrük Bölgesinin bir başka yerine getirilen eşya; serbest dolaşımda bulunması halinde  nci madde hükümleri, serbest dolaşımda bulunmaması halinde ise  madde hükümleri dışında Üçüncü Kısım hükümlerine tabidir.
+2. Bir serbest bölgeden Türkiye Gümrük Bölgesinin bir başka yerine getirilen eşya; serbest dolaşımda bulunması halinde 46 ila 50 nci madde hükümleri, serbest dolaşımda bulunmaması halinde ise 50 nci madde hükümleri dışında Üçüncü Kısım hükümlerine tabidir.
 
-3. Eşyanın Türkiye Gümrük Bölgesini bir serbest bölgeden terk etmesi halinde Beşinci  hükümlerine ilave olarak, ihracat, hariçte işleme, yeniden ihracat, şartlı muafiyet düzenlemeleri veya transite ilişkin hükümlere uyulması zorunludur.
+3. Eşyanın Türkiye Gümrük Bölgesini bir serbest bölgeden terk etmesi halinde Beşinci Kısım hükümlerine ilave olarak, ihracat, hariçte işleme, yeniden ihracat, şartlı muafiyet düzenlemeleri veya transite ilişkin hükümlere uyulması zorunludur.
 
 *Yönetmelik Maddeleri*
 
@@ -31832,7 +31832,7 @@ eşya, bu durumun tevsiki kaydıyla, bu hükmün dışındadır.* (07.07.2009/27
 
 **MADDE 161****- 1.** Serbest dolaşımda olmayan eşya için bir gümrük yükümlülüğü doğduğunda, bu eşyanın gümrük kıymetinin serbest bölgede kalış süreleri içinde depolanma ve muhafaza edilme masraflarını da içeren fiilen ödenmiş veya ödenecek fiyata dayandığı hallerde ve söz konusu masraflar bu fiyattan ayrı olarak gösterildiği takdirde, gümrük kıymetine dahil edilmez.
 
-**2. **Serbest bölgede mutat elleçlemelere tabi tutulan eşyanın gümrük vergilerinin hesaplanmasında, söz konusu eşyanın dikkate alınacak niteliği, gümrük kıymeti ve miktarı; beyan sahibinin talebi ve söz konusu elleçlemelerin yapılmasına izin verilmiş olması kaydıyla, bu eşyanın  maddede belirtilen tarihte söz konusu elleçlemelere tabi tutulmamış gibi dikkate alınacak niteliği, gümrük kıymeti ve miktarıdır. Bu hükme Cumhurbaşkanınca***[139]*** istisna getirilebilir.
+**2. **Serbest bölgede mutat elleçlemelere tabi tutulan eşyanın gümrük vergilerinin hesaplanmasında, söz konusu eşyanın dikkate alınacak niteliği, gümrük kıymeti ve miktarı; beyan sahibinin talebi ve söz konusu elleçlemelerin yapılmasına izin verilmiş olması kaydıyla, bu eşyanın 193 üncü maddede belirtilen tarihte söz konusu elleçlemelere tabi tutulmamış gibi dikkate alınacak niteliği, gümrük kıymeti ve miktarıdır. Bu hükme Cumhurbaşkanınca***[139]*** istisna getirilebilir.
 
 **3.** Normal olarak ihracata bağlı imkânlardan yararlanan tarım politikası kapsamında yer alan serbest dolaşımda bulunan eşyanın serbest bölgeye konulması halinde, ilgili mevzuatta öngörülen bir işlem veya kullanıma tabi tutulması zorunludur.* (07.07.2009/27281 R.G. 5911 **s.k**. ile eklenmiştir)*
 
@@ -31844,7 +31844,7 @@ eşya, bu durumun tevsiki kaydıyla, bu hükmün dışındadır.* (07.07.2009/27
 
 ---------------------------------------------------------------------------------------------------------
 
-**MADDE 162- l.** Eşyanın Türkiye Gümrük Bölgesine getirilmesi veya geri gelmesi ya da bir gümrük rejimine tabi tutulması halinde, 155 inci maddenin  fıkrasında belirtilen onay belgesi, eşyanın gümrük statüsünün tespitinde kanıt olarak kullanılır.
+**MADDE 162- l.** Eşyanın Türkiye Gümrük Bölgesine getirilmesi veya geri gelmesi ya da bir gümrük rejimine tabi tutulması halinde, 155 inci maddenin 4 üncü fıkrasında belirtilen onay belgesi, eşyanın gümrük statüsünün tespitinde kanıt olarak kullanılır.
 
 **2. **Onay belgesi ile veya başka yoldan eşyanın gümrük statüsünün kanıtlanamaması halinde, söz konusu eşya;
 
@@ -31886,7 +31886,7 @@ eşyayı, serbest bölgeye giriş veya çıkış yapan kişileri ve taşıtları
 
 (3) Serbest bölgelerin sınırları ile giriş ve çıkış noktalarının mutlak surette gözetime tabi tutulması esas olmakla birlikte, bir serbest bölgeye giriş veya çıkış yapan kişiler ve taşıtları ile serbest bölgeye giren ve burada kalan veya çıkan eşyanın kontrolü, gümrük idaresinin uygulamakla yükümlü olduğu mevzuat hükümleri yanında şüphe halinin mevcut olduğu zaman ve hallerde yapılır.
 
-(4) Kanunun  maddesinin üçüncü fıkrasının uygulanması bakımından, taşıma belgesi deyimi; eşyanın vasıflarının belirlenmesine yarayacak bilgileri taşıdığı sürece, nakliye senedi, teslim makbuzu, özet beyan veya sevk pusulası gibi taşıma ile ilgili herhangi bir belgeyi ifade eder.
+(4) Kanunun 153 üncü maddesinin üçüncü fıkrasının uygulanması bakımından, taşıma belgesi deyimi; eşyanın vasıflarının belirlenmesine yarayacak bilgileri taşıdığı sürece, nakliye senedi, teslim makbuzu, özet beyan veya sevk pusulası gibi taşıma ile ilgili herhangi bir belgeyi ifade eder.
 
 (5) İşletici ve/veya kullanıcılar, serbest bölgede çalıştırdıkları kişilerin gümrük mevzuatına uygun olarak görevlerini noksansız yerine getirmeleri için gerekli önlemleri alırlar.
 
@@ -31920,7 +31920,7 @@ c) Serbest Bölge Özel İzin Belgesi.
 
 *Tasarruflu yazılar*** **** **
 
-**MADDE 424 - **(1) Gümrük Statü Belgesi, Kanunun  maddesinin dördüncü fıkrası uyarınca; ilgilinin talebi üzerine, gümrük idareleri tarafından serbest bölgeye konulmuş eşyanın gümrük statüsünü onaylayan ve bir örneği  yer alan belgedir.
+**MADDE 424 - **(1) Gümrük Statü Belgesi, Kanunun 155 inci maddesinin dördüncü fıkrası uyarınca; ilgilinin talebi üzerine, gümrük idareleri tarafından serbest bölgeye konulmuş eşyanın gümrük statüsünü onaylayan ve bir örneği ek-69'da yer alan belgedir.
 
 (2) Gümrük Statü Belgesi,
 
@@ -31952,11 +31952,11 @@ düzenlenir.
 
 **Elleçleme işlemleri**
 
-**MADDE ****426 -**** **(1)  belirtilen elleçleme işlemleri** **için önceden izin alınmasına gerek yoktur.
+**MADDE ****426 -**** **(1) Ek-63'te belirtilen elleçleme işlemleri** **için önceden izin alınmasına gerek yoktur.
 
-(2) Beyan sahibinin talebi üzerine, Kanunun  maddesinin ikinci fıkrası hükmünün uygulanacağı hallerde; bir serbest bölgeye konulan ve elleçleme işlemlerine tabi tutulan eşyanın gümrükçe onaylanmış işlem veya kullanımı yönünde yapılan beyanda INF 8 Bilgi Formu düzenlenebilir.
+(2) Beyan sahibinin talebi üzerine, Kanunun 161 inci maddesinin ikinci fıkrası hükmünün uygulanacağı hallerde; bir serbest bölgeye konulan ve elleçleme işlemlerine tabi tutulan eşyanın gümrükçe onaylanmış işlem veya kullanımı yönünde yapılan beyanda INF 8 Bilgi Formu düzenlenebilir.
 
-(3) INF 8 Bilgi Formu  gösterilen şekle uygun olarak biri asıl olmak üzere iki nüsha düzenlenir.
+(3) INF 8 Bilgi Formu ek-61'de gösterilen şekle uygun olarak biri asıl olmak üzere iki nüsha düzenlenir.
 
 (4) INF 8 Bilgi Formu, dikkate alınması gerekli vergilendirme unsurlarının belirlenmesi amacıyla kullanılabilir.
 
@@ -39020,7 +39020,7 @@ Bu süre mücbir sebep veya beklenmeyen hallerde uzatılabilir.
 
 ---------------------------------------------------------------------------------------------------------
 
-**MADDE 212-** Bir gümrük beyannamesine dayanılarak ödenmiş olan gümrük vergileri bu beyannamenin iptal edilmesi üzerine ilgilinin talebiyle geri verilir. Bu istemin, gümrük beyannamesinin iptal edilmesi amacıyla müracaatta bulunulması için öngörülen* * içerisinde yapılması gerekir.
+**MADDE 212-** Bir gümrük beyannamesine dayanılarak ödenmiş olan gümrük vergileri bu beyannamenin iptal edilmesi üzerine ilgilinin talebiyle geri verilir. Bu istemin, gümrük beyannamesinin iptal edilmesi amacıyla müracaatta bulunulması için öngörülen süreler içerisinde yapılması gerekir.
 
 *Yönetmelik Maddeleri*
 
@@ -39046,7 +39046,7 @@ Danıştay Kararları  *Tasarruflu yazılar*** **
 
 **MADDE 214 -** Gümrük vergileri 211, 212 ve 213 üncü maddelerde belirtilen haller dışında, Türkiye'nin taraf olduğu uluslararası anlaşma hükümleri çerçevesinde, Cumhurbaşkanı***[206]*** tarafından belirlenecek hallerde geri verilir veya kaldırılır.
 
-Bu maddede** **belirlenen geri verme ve kaldırma işlemleri, gümrük vergilerinin yükümlüye  tarihinden itibaren bir yıl içinde ilgili gümrük idaresine başvurulması üzerine yapılır.
+Bu maddede** **belirlenen geri verme ve kaldırma işlemleri, gümrük vergilerinin yükümlüye tebliği tarihinden itibaren bir yıl içinde ilgili gümrük idaresine başvurulması üzerine yapılır.
 
 Ancak, mücbir sebebin tespiti halinde, bu sürenin aşılmasına Müsteşarlıkça izin verilir.
 
@@ -39058,7 +39058,9 @@ Ancak, mücbir sebebin tespiti halinde, bu sürenin aşılmasına Müsteşarlık
 
 **MADDE ****215 -** Geri verme veya kaldırma işlemine tabi olmayacak gümrük vergileri miktarı Cumhurbaşkanı***[207]*** Kararı ile belirlenir.
 
-**MADDE ****216 -**** **
+**MADDE ****216 -**** **(Değişik:24/10/2019-7190/8 md.)
+
+**1.** (İptal fıkra: Anayasa Mahkemesinin 22/7/2025 tarihli ve E.: 2023/165, K.: 2025/165 sayılı Kararı ile.)
 
 **2.** Geri verme kararının tebliğ edildiği tarihten itibaren dört***[210]*** ay içerisinde idarece söz konusu kararın uygulanmaması hâlinde, ilgilinin talebi üzerine, tebliğ tarihinden ödemenin yapıldığı tarihe kadar geçen süre için geri verilecek tutar üzerinden, aynı dönemde kanuni faiz***[211]*** oranında hesaplanan faiz ödenir.
 
@@ -39068,7 +39070,7 @@ Ancak, mücbir sebebin tespiti halinde, bu sürenin aşılmasına Müsteşarlık
 
 ---------------------------------------------------------------------------------------------------------
 
-**MADDE 217-** Gümrük vergilerinin hatalı olarak kaldırılması veya geri verilmesi halinde, başlangıçta tahakkuk eden vergiler ile 216 ncı madde uyarınca ödenmiş faizler yeniden tahsil edilir. Tahsil edilmeyen miktarlar tebliğ tarihinden itibaren onbeş gün***[212]*** içinde ödenir. Bu süre içinde ödenmeyenler için 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında  hükümlerine göre işlem yapılır.
+**MADDE 217-** Gümrük vergilerinin hatalı olarak kaldırılması veya geri verilmesi halinde, başlangıçta tahakkuk eden vergiler ile 216 ncı madde uyarınca ödenmiş faizler yeniden tahsil edilir. Tahsil edilmeyen miktarlar tebliğ tarihinden itibaren onbeş gün***[212]*** içinde ödenir. Bu süre içinde ödenmeyenler için 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre işlem yapılır.
 
 *Danıştay Kararları *
 
@@ -39078,7 +39080,7 @@ Ancak, mücbir sebebin tespiti halinde, bu sürenin aşılmasına Müsteşarlık
 
 *Genelgeler *** ***Tasarruflu Yazılar *
 
-**MADDE 499 - **(1)  64 üncü  beşinci fıkrası hükmü saklı kalmak kaydıyla, bir gümrük beyannamesine dayanılarak ödenmiş olan gümrük vergileri bu beyannamenin iptal edilmesi üzerine ilgilinin talebiyle geri verilir. Gümrük beyannamesinin iptalinin eşyanın tesliminden önce yapılması halinde ödenmiş gümrük vergilerinin geri verilmesine ilişkin talebin Kanunun  maddesinde ve  maddesinin ikinci fıkrasında; diğer iptal durumlarında iptal sebebine göre  üncü, 125 inci, 127 nci ve  uncu maddelerde belirlenen süreler içerisinde yapılması gerekir*(İkinci cümle 01.04.2020 tarih ve 31086 sayılı R.G. ile değişik)*.***[79]***
+**MADDE 499 - **(1) Kanunun 64 üncü maddesinin beşinci fıkrası hükmü saklı kalmak kaydıyla, bir gümrük beyannamesine dayanılarak ödenmiş olan gümrük vergileri bu beyannamenin iptal edilmesi üzerine ilgilinin talebiyle geri verilir. Gümrük beyannamesinin iptalinin eşyanın tesliminden önce yapılması halinde ödenmiş gümrük vergilerinin geri verilmesine ilişkin talebin Kanunun 46 ncı maddesinde ve 70 inci maddesinin ikinci fıkrasında; diğer iptal durumlarında iptal sebebine göre 124 üncü, 125 inci, 127 nci ve 129 uncu maddelerde belirlenen süreler içerisinde yapılması gerekir*(İkinci cümle 01.04.2020 tarih ve 31086 sayılı R.G. ile değişik)*.***[79]***
 
 **Yetkili gümrük idareleri**
 
