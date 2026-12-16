@@ -252,6 +252,8 @@ Tarife cetvelinin sistematiği
 •99. fasıl:
 •Ülkemizde; Özel Amaçlı Gümrük Tarife İstatistik Pozisyonları için kullanılmaktadır.
 Pozisyon Numarası Esyanın Tanımı
+> 🔥 **Çıkmış:** GM 2025/S48
+
 9905.00.00.00.00 Yerleşim yerini nakleden gerçek kişilere ait şahsi eşya
 9919.00.00.00.11 - Evlilik nedeniyle serbest dolaşıma giren eşya
 9919.00.00.00.12 - Miras yoluyla intikal eden eşya
@@ -338,6 +340,8 @@ esasları belirlemeye yetkilidir
 16
 
 ### Sayfa 17
+
+> 🔥 **Çıkmış:** GM 2025/S53
 
 GÜMRÜK GİRİŞ TARİFE CETVELİ HAKKINDA KANUN
 Madde 2 –
@@ -878,6 +882,8 @@ bul
 8702.10.19.11.00 - - - - Otobüs
 8702.10.19.12.00 - - - - Midibüs
 8702.10.19.13.00 - - - - Minibüs
+> 🔥 **Çıkmış:** GM 2023/S19
+
 - - Silindir hacmi 2500 cm3.ü geçmeyenler:
 - - - Yeni olanlar:
 8702.10.91.11.00 - - - - Otobüs
@@ -6636,6 +6642,8 @@ veya sevk edilmemiş eşyayı ifade eder
 
 Bölüm Notu-Ek notlar
 Makine montaj parçaları
+> 🔥 **Çıkmış:** GM 2026/S83
+
 Makinelerin montaj veya bakımı için gerekli olan aletler, makinelerle birlikte ithal edilirlerse
 makinelerin ait olduğu pozisyonda sınıflandırılırlar.
 Makinenin değişebilen aletleri
@@ -7598,6 +7606,8 @@ veya diğer eşyayı taşımaya mahsus ek tertibatı bulunan veya bulunmayan mot
 taşıtları anlaşılır.
 • 87.01 pozisyonundaki traktörlere takılmak üzere imal edilmiş makineler ve aletler, teçhizat
 olarak kendi pozisyonlarında sınıflandırılırlar
+> 🔥 **Çıkmış:** GM 2026/S91
+
 • Şoför mahalli ile teçhiz edilmiş motor şasileri 87.06 pozisyonunda değil, 87.02 ila 87.04
 pozisyonlarında sınıflandırılırlar
 • Çocuklar için her türlü bisikletler (87.12 )
@@ -8694,6 +8704,8 @@ ve damakları
 yazı, çizim tebeşirleri ve terzi tebeşirleri
 • Ham olarak bulunan tebeşirler (25.09 pozisyonu)
 9609 • Tıbbi kalemler (örn.; antimigren) (30.04 pozisyonu)
+> 🔥 **Çıkmış:** GM 2026/S94
+
 • Tuvalet veya kozmetik kullanımı için kalemler (örn.; kaş kalemleri, styptic(kan
 durdurucu) kalemler) (33.04 veya 33.07 pozisyonu)
 • Bilardo tebeşirleri (95.04 pozisyonu)
@@ -8945,10 +8957,14 @@ b) 1994 Gümrük Tarifeleri ve Ticaret Genel Anlaşmasının VII nci Maddesinin,
 ### Sayfa 491
 
 Komiteler
+> 🔥 **Çıkmış:** GM 2024/S11
+
 GÜMRÜK TARİFELERİ VE TİCARET GENEL ANLAŞMASININ VII. MADDESİNİN
 UYGULANMASINA İLİŞKİN ANLAŞMA GENEL TANITICI AÇIKLAMA
 MİLLETLERARASI SÖZLEŞME Karar Sayısı: 93/4690 Karar Tarihi : 27/07/1993
 Madde 18 - Bu Anlaşmaya göre kurulacak komiteler şunlardır:
+> 🔥 **Çıkmış:** GM 2023/S61
+
 1. Tüm Taraf ülke temsilcilerinden oluşacak bir Gümrük Kıymeti Komitesi (bundan böyle Komite
 olarak anılacaktır) kurulacaktır. Kendi Başkanını seçecek olan bu Komite, normal olarak yılda bir kez, diğer
 durumlarda bu Anlaşmanın ilgili hükümlerinin öngördüğü zamanlarda, herhangi bir Taraf ülke gümrük
@@ -8993,6 +9009,8 @@ olan
 Kur’lar
 Hangi tarihteki kur?
 GK MADDE 30-
+> 🔥 **Çıkmış:** GMY 2024/S25
+
 Fatura veya diğer belgelerde yazılı yabancı paralar, gümrük yükümlülüğünün başladığı tarihte
 yürürlükte olan T.C. Merkez Bankası döviz satış kurları üzerinden Türk Lirasına çevrilir.
 Hatırlatma !
@@ -9676,6 +9694,8 @@ Kabahatler Kanunu ve
 
 ### Sayfa 546
 
+> 🔥 **Çıkmış:** GMY 2023/S47
+
 Veri ya da komut yüklü bilgi taşıyıcılarının gümrük kıymetinin belirlenmesi (Gk Md 29)
 Bilgi Taşıyıcıların Kıymeti
 • Bilgisayarlarda kullanılmak üzere,
@@ -9872,6 +9892,8 @@ planlar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Bölüm XI — Dokumaya elverişli maddeler ve bunlardan mamul eşya 564
 Fasıl 50 — İpek . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 565
 Fasıl 51 — Yapağı ve yün, ince veya kaba hayvan kılı; at kılından iplik ve dokunmuş mensucat . . . . . . . . . . . 576
+> 🔥 **Çıkmış:** GM 2022/S80
+
 Fasıl 52 — Pamuk . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 587
 Fasıl 53 — Dokumaya elverişli diğer bitkisel lifler; kağıt ipliği ve kağıt ipliğinden dokunmuş mensucat . . . . . . . . 597
 Fasıl 54 — Sentetik ve suni filamentler, şeritler ve benzeri sentetik ve suni dokumaya elverişli maddeler . . . . . . . 607
@@ -11542,6 +11564,8 @@ Pozisyon Kapsam Ayırt edici anahtar Tipik sınav eşyası
 salamura; tütsülenmiş balıklar serbest; fileto ve sakatat dahil tütsülenmiş somon
 03.06 Kabuklu hayvanlar Kabuklu/kabuksuz; kabuğu içinde Karides, ıstakoz, yengeç, kerevit
 buharda veya suda pişme serbest
+> 🔥 **Çıkmış:** GM 2025/S54
+
 03.07 Yumuşakçalar Kabuklu/kabuksuz; ısı şoku pişirme Midye, istiridye, kalamar, ahtapot,
 sayılmaz mürekkep balığı, salyangoz
 03.08 Diğer su omurgasızları Kabuklu ve yumuşakça dışı Deniz hıyarı, deniz kestanesi, deniz
@@ -17105,6 +17129,8 @@ maddelerden yapılmış eşya sorularında arka plan olarak yer almıştır.
 Bölüm–fasıl eşleştirmesi sık kullanılan bir kalıptır.
 • Bambu gibi örülmeye elverişli maddelerden yapılmış mobilya veya sepet sorularında hammadde (14.01) ile mamul
 eşyanın (Fasıl 46, 94) ayrımı ve GYK 3 kurallarının birlikte kullanılması.
+> 🔥 **Çıkmış:** GM 2022/S82
+
 • Sepetçi ve hasırcı eşyasının hangi bölümde yer aldığı: hammadde Bölüm II’de (14.01), eşya Bölüm IX’da (46.02).
 BLOK 9 · Çıkmış soru örnekleri
 Örnek 1. Aşağıdakilerden hangisi Tarife Cetveli’nin 2. Bölümünde bulunan “Bitkisel Ürünler” içerisinde yer
@@ -20017,6 +20043,8 @@ asetik asitten başka usullerle” hazırlananları kapsar.
 veya uzun süre salamurada yatırılıp yenilir hale getirilen zeytin 20.05; sirkeli zeytin 20.01.
 • Dondurulmuş hazır sebze 20.04’tür. Yağda tamamen veya kısmen pişirilip dondurulan parmak patates ve tereyağı veya
 sosla ambalajlanmış dondurulmuş bezelye 20.04’te; aynı ürünler dondurulmamışsa 20.05’te.
+> 🔥 **Çıkmış:** GM 2026/S99
+
 • Domates suyunda %7 eşiği. Kuru ağırlık muhteviyatı %7 ve fazlası olan domates suyu 20.02’de; daha az olan 20.09’da.
 • Meyve suyu ile içecek ayrımı. Doğal oranı aşan su eklenmiş veya normalden fazla karbondioksitli meyve suyu ve
 limonata 22.02; alkolü hacimce %0,5’i aşan meyve suyu Fasıl 22.
@@ -20562,6 +20590,8 @@ C) Nükleer reaktör, bilyalı yatak, gemi pervanesi, yürüyen merdiven
 D) Mikrofon, boş CD, LED ampul, buhar türbini
 E) Kopra, pamuk tohumu, şeker kamışı, ginseng kökü
 Cevap: D — B şıkkındaki dört eşyanın tamamı Fasıl 21’dedir: dondurma 21.05, ketçap 21.03, canlı maya 21.02, çay hülasası
+> 🔥 **Çıkmış:** GM 2023/S15
+
 21.01. D şıkkında buhar türbini makine faslında (84.06), mikrofon, boş CD ve ampul ise elektrikli eşya faslında (Fasıl 85) yer
 aldığından aynı fasılda olmayan eşya bu gruptadır.
 Ufuk Çetintaş 238
@@ -21896,6 +21926,8 @@ veya çiğnenen tütünde ayrım işlenmişlik derecesine göre yapılır: yapra
 • Hem 24.04 hem de bu faslın başka bir pozisyonuna girebilen ürün 24.04’te sınıflandırılır (Fasıl 24 Not 2).
 • Tıbbi sigaralar Fasıl 30’a gider; buna karşılık sigarayı bırakmaya yardımcı nikotinli sakız, tablet ve bantlar Fasıl 30
 ve 21.06 dışında kalır ve 24.04’tedir.
+> 🔥 **Çıkmış:** GM 2022/S86
+
 • Nikotinin kendisi (tütünden çıkarılmış veya sentetik) 29.39’da; yeniden doldurulabilir e-sigara cihazı 85.43’te; sıvı
 içeren kartuş ve tanklar ile tek kullanımlık e-sigaralar ise 24.04’tedir.
 BLOK 2 · Karar tablosu
@@ -22626,6 +22658,8 @@ A) 25.20
 B) 68.09
 C) 90.21
 D) 30.06
+> 🔥 **Çıkmış:** GM 2026/S86
+
 Cevap: A — 25.20 Açıklama Notu, dişçilikte kullanılmak üzere özel bir şekilde kalsine edilmiş veya ince öğütülmüş alçıları bu
 pozisyona dahil eder; Fasıl 30 Notu da bunları Fasıl 30 dışında bırakır. Yalnızca alçı esaslı dişçilik müstahzarları 34.07’ye
 gider.
@@ -23529,6 +23563,8 @@ ve zift koku 27.08
 7 Rafine petrol yağı, ≥%70 petrol yağı esaslı müstahzar veya atık yağ 27.10
 mı?*
 8 Vazelin, parafin veya mineral mum mu? 27.12
+> 🔥 **Çıkmış:** GM 2026/S98
+
 9 Petrol koku, petrol bitümeni veya diğer petrol kalıntısı mı? 27.13
 10 Tabii bitümen, tabii asfalt, bitümenli şist veya katranlı kum mu? 27.14
 11 Bitümen, asfalt, katran veya zift esaslı karışım mı? (cut-back, 27.15 (mamul eşya 68.07)
@@ -24945,6 +24981,8 @@ p-simen ve katı dipenten 38.05; alkilarenlerle karışık dodesilbenzen ve noni
 29.05 / 29.07 / 29.33 Gliserol kuru ürün üzerinden ağırlıkça en az %95 (altı ham gliserol 15.20); kuru üründe %90’dan az
 Açıklama Notları saflıktaki yağ alkolleri 38.23; odun naftası (ham metil alkol) 38.07. Fenol ağırlıkça %90, krezoller ve
 ksilenoller %95; piridin ağırlıkça %95, metilpiridin gibi türevleri susuz üründe %90 (altı 27.07).
+> 🔥 **Çıkmış:** GM 2026/S95
+
 29.15 / 29.16 Kuru üründe ağırlıkça %90’dan az saflıktaki yağ asitleri ve %85’ten az saflıktaki oleik asit 38.23.
 Açıklama Notları Ağırlıkça %10 veya daha az asetik asit içeren yenilebilir sulu çözeltiler 22.09. Suda çözünen sodyum,
 potasyum, amonyum stearat, palmitat ve oleatlar sabun olsalar da 29.15 / 29.16’da kalır.
@@ -30588,6 +30626,8 @@ ve eşya
 hortum
 40.10 Taşıyıcı ve transmisyon Kauçuklu tekstil kolanlar dahil (Not 8) V-kayışı, konveyör bandı
 kolanları
+> 🔥 **Çıkmış:** GM 2025/S55
+
 40.11 Yeni dış lastikler Havalı, yeni Otomobil, uçak, bisiklet lastiği
 40.12 Sırt geçirilmiş, kullanılmış lastik; Yeniden kullanıma uygun Kaplanmış lastik, el arabası bandajı
 dolgu lastik, sırt, kolan
@@ -32863,6 +32903,8 @@ geçen), yaprak (≤ 6 mm), profil · PRES 44.10–44.13: yonga, lif, kontrplak,
 çıkar: 94, 95, 46.
 BLOK 8 · Çıkmış sorularda baz alınanlar
 Çıkmış sorularda bu konu ile ilgili şunlar baz alınmıştır:
+> 🔥 **Çıkmış:** GM 2023/S4
+
 • “Hangisi farklı fasılda/pozisyonda yer alır?” kalıbı: odun kömürü, yonga levha, kontrplak, ahşap merdiven gibi Fasıl
 44 eşyası arasına 42.02’deki ahşap bavul konmuş; ahşap kapı, padavra, panjur (44.18) arasında kontrplağın (44.12)
 farklı olduğu sorulmuştur.
@@ -42165,6 +42207,8 @@ kullanılmış giyim eşyası ve paçavralar. Önce 56–62. fasıllarda ve diğ
 • I. tali fasıl yalnız hazır eşyaya uygulanır (Not 1); 56–62. fasıl eşyası ve 63.09 eşyası hariçtir (Not 2).
 • 63.09 için iki şart birlikte aranır: fazlaca kullanıldığını gösteren izler ve dökme ya da balya, çuval vb. ambalaj; eşya
 listesi sınırlıdır (Not 3).
+> 🔥 **Çıkmış:** GM 2026/S90
+
 • Halı, kilim ve 94.04 yatak eşyası kullanılmış olsa da 63.09’a girmez; çuval, çadır, tente gibi diğer kullanılmış eşya
 kendi pozisyonunda kalır.
 • 63.08 takımı: en az bir parça dokunmuş mensucat + iplik, perakende; halı, kilim, işlemeli masa örtüsü ve peçete
@@ -42667,6 +42711,8 @@ Dayanak: 63.06 Açıklama Notu (1); Bölüm XI Not 7 ve 8.
 Ufuk Çetintaş 712
 
 ### Sayfa 713
+
+> 🔥 **Çıkmış:** GM 2025/S44
 
 BÖLÜM
 XII
@@ -47037,6 +47083,8 @@ bir adi metaldir. Pozisyon metni önceliklidir: bakır başlıklı çelik gövde
 Bölüm XV Not 8 (a) Döküntü ve hurda: tamamen metal döküntü ve hurdalar ile kırılma, kesilme, eskime vb. nedenlerle
 kesinlikle kullanılmaz halde olan metal eşya. (b) Toz: göz açıklığı 1 mm olan elekten ağırlıkça %90
 veya fazlası geçen ürün.
+> 🔥 **Çıkmış:** GM 2023/S16
+
 Bölüm XV Not 9 74–76 ve 78–81. fasıllar için: çubuk = rulo halinde olmayan içi dolu ürün; tel = rulo halinde içi dolu ürün
 (kesit şekilleri aynı tanımlanır; dikdörtgen kesitlilerde kalınlık genişliğin onda birini geçer); profil = çubuk,
 tel, levha veya boru tanımına uymayan sabit kesitli ürün; levha, sac, şerit, yaprak = kalınlığı genişliğin
@@ -52857,6 +52905,8 @@ makinalar
 84.82 Bilyalı ve makaralı rulmanlar İğneli makaralı dahil Rulman, kalibreli çelik bilya
 84.83 Mil, yatak, dişli, kavrama, volan Güç iletimi Krank mili, dişli kutusu, kaplin
 84.84 Metalli contalar; conta takımları Farklı maddeler; mekanik salmastra Motor contası, karışık conta seti
+> 🔥 **Çıkmış:** GM 2026/S89
+
 84.85 Katmanlı üretim makineleri Not 10; öncelikli 3 boyutlu yazıcı
 84.86 Yarı iletken, düz panel üretimi Not 11; öncelikli Wafer dilimleme, litografi cihazı
 Ufuk Çetintaş 935
@@ -52907,6 +52957,8 @@ edilen e-atık 85.49’da; 38. Fasıl Not 4’teki şehir atıkları bu bölüme
 Fasıl 84 Not 1 Fasıl dışı: (a) değirmen taşları, öğütücü taşlar ve Fasıl 68 eşyası; (b) seramikten makina, cihaz (ör.
 pompa) ve parçalar (Fasıl 69); (c) laboratuvar cam eşyası (70.17), teknik işlerde kullanılan cam eşya
 (70.19, 70.20); (d) 73.21–73.22 eşyası ve diğer adi metallerden benzerleri; (e) 85.08’deki elektrikli
+> 🔥 **Çıkmış:** GM 2026/S92
+
 süpürgeler; (f) 85.09’daki ev işlerinde kullanılan elektromekanik cihazlar ve 85.25’teki dijital kameralar;
 (g) Bölüm XVII araçları için radyatörler; (h) el ile kullanılan motorsuz mekanik yer süpürgeleri (96.03).
 Fasıl 84 Not 2 Bölüm XVI Not 3 ve Fasıl 84 Not 11 saklı kalmak üzere, hem 84.01–84.24’ten birinin (veya 84.86’nın)
@@ -53112,6 +53164,8 @@ BLOK 8 · Çıkmış sorularda baz alınanlar
 POS cihazı (84.70), para ayırma-sayma-paketleme makinası (84.72), teleferik (84.28), havalimanı yolcu biniş
 köprüsü (84.79), deniz taşıtı dizel motoru (84.08), boş yangın söndürme cihazı (84.24), kültivatör (84.32), traktöre
 monte çayır biçme makinası (84.33).
+> 🔥 **Çıkmış:** GM 2023/S21
+
 • “Hangisi bu pozisyonda yer alır / almaz?” kalıbı: 84.43’te faks makinasının bulunması (teksir, çek yazma ve yazı
 makinası 84.72’de); 84.18’de ısı değiştiricinin bulunmaması (84.19); 84.83’te transmisyon kolanının bulunmaması;
 POS cihazı, kalender ve lazer yazıcının yer aldığı bir listede Fasıl 84 dışındakini bulma.
@@ -54172,6 +54226,8 @@ metninde serbesttir. Not 7 son cümlesiyle 85.24 diğer pozisyonlara göre önce
 Dayanak: Fasıl 85 Not 7; 85.24 pozisyon metni ve Açıklama Notu.
 15- Doğru Cevap: E
 Gerekçe: 85.43 Açıklama Notu, şarj edilmek veya yeniden doldurulmak üzere tasarlanmamış tek kullanımlık
+> 🔥 **Çıkmış:** GM 2026/S84
+
 e-sigaraları ve sıvı kartuşlarını hariç tutar; bunlar 24.04’tedir. Tanecik hızlandırıcıları, yeniden doldurulabilir e-sigaralar,
 elektrikli çit enerji sistemleri ve uçuş veri kaydedicileri (kara kutu) 85.43’te ismen sayılır.
 Dayanak: 85.43 Açıklama Notu ve hariç tutmaları.
@@ -54854,6 +54910,8 @@ BLOK 1 · 30 saniyede öz
 Fasıl 87, raylar dışındaki kara taşıtlarını işlevine göre ayırır: çeken-iten traktör 87.01, sürücü dahil
 10 veya daha fazla kişi taşıyan 87.02, esas itibarıyla insan taşıyan 87.03, eşya taşıyan 87.04,
 taşıma dışı hizmet gören 87.05. Bu grubun motorlu şasisi, karoseri ve aksamı 87.06–87.08’dedir;
+> 🔥 **Çıkmış:** GM 2026/S93
+
 iki tekerlekliler, bisikletler ve engelli taşıtları 87.11–87.13, bunların aksamı 87.14’tür. Aksamda
 önce Bölüm XVII Not 2’ye bakılır.
 • Traktör (Not 2): esas itibarıyla diğer kara taşıtlarını, cihazları veya yükleri çekmek veya itmek için imal edilmiş
@@ -55100,10 +55158,14 @@ BLOK 8 · Çıkmış sorularda baz alınanlar
 radyatör, hava yastığı ile karıştırılması.
 • Aksamın taşıt grubuna göre ayrılması: kamyon tekerleği 87.08’de; bisiklet ve motosiklet tekerleği 87.14’te, at arabası
 tekerleği 87.16’da.
+> 🔥 **Çıkmış:** GM 2026/S100
+
 • 87.03 kapsamı ve hariçleri: ambulans, motorlu karavan, golf arabası 87.03’te; itfaiye aracı 87.05’te. 87.02’de kişi
 sayısı ve motor tipine dayalı alt ayrımlar da sorulmuştur.
 • Traktör ile tarım makinesi ayrımı: traktöre monte çayır biçme makinesinin 84.33’te, traktöre takılan kültivatörün
 84.32’de sınıflandırıldığı; 87.01 çeldirici olarak verilmiştir.
+> 🔥 **Çıkmış:** GM 2024/S59
+
 • Fasıl 87 dışında kalan taşıt benzeri eşya: üç tekerlekli (çocuk) bisikletler 95.03, elektromanyetik frenler 85.05,
 bisiklet zilleri 83.06, far ve stop camları, teleferikler 84.28, buz pisti düzeltme makinesi 84.79 (87.05 çeldirici).
 • GYK ile birleşik sorular: sele, pedal ve krank dişlisi olmayan, ayakla itilen iki tekerlekli aracın 87.16’da GYK 1 ve 6
@@ -55422,6 +55484,8 @@ içindir.
 Dayanak: Fasıl 87 Not 4; Fasıl 87 Genel Açıklamalar (b).
 22- Doğru Cevap: A
 Gerekçe: 87.08 Açıklama Notu ısıtma rezistanslı ve elektrikli konnektörlü camları ve sabit donatılacak emniyet
+> 🔥 **Çıkmış:** GM 2025/S47
+
 kemerlerini sayar. Elektrikli farlar Bölüm XVII Not 2(f) gereği 85.12’de; dokumaya elverişli maddeden paspaslar 87.08
 Açıklama Notunda hariç tutulmuş olup Fasıl 57’dedir.
 Dayanak: 87.08 Açıklama Notu (B); Bölüm XVII Not 2(f); Bölüm XVII Genel Açıklamalar (III)(C).
@@ -58620,6 +58684,8 @@ yaşartıcı sprey 93.04’teki diğer silahlardır. Kuru sıkı tabancayı “m
 Dayanak: 93.03 ve 93.04 Açıklama Notları.
 11- Doğru Cevap: B
 Gerekçe: 93.03 açıklama notu, çoğunlukla hayvan öldürmekte kullanılan mermi atan büyük çaplı tabancaları hariç
+> 🔥 **Çıkmış:** GM 2026/S88
+
 tutar ve 93.02’ye gönderir. Ağızdan dolma tüfek, zıpkın tüfeği, sürgülü hayvan öldürme silahı (ok namludan çıkmaz) ve
 av tüfeği 93.03’tedir. Kullanım amacının aynı olması tuzaktır; belirleyici olan mermi atılıp atılmamasıdır.
 Dayanak: 93.03 Açıklama Notu ve hariç tutma; 93.02 Açıklama Notu.
@@ -67990,6 +68056,8 @@ Tarifenin Yorumu ile ilgili Genel Kurallar ve İçindekiler ile birlikte, 97 fas
 
 (b) Lüzumu halinde, pozisyon ve notlarda aksine bir hüküm bulunmadıkça, aşağıda yazılı 2, 3, 4 ve 5 numaralı Kurallara göre yapılacağını belirtmektedir.
 
+> 🔥 **Çıkmış:** GM 2022/S88
+
 (III) (a) hükmü açık olup birçok esas, Tarifenin Yorumu İle İlgili kuralların uygulanmasına gerek kalmaksızın Tarifede sınıflandırılabilir. (Örneğin, canlı atlar (01.01 pozisyonu), 30. Faslın 4 nolu Not hükmüne göre eczacılık müstahzarları (30.06 pozisyonu)).
 
 (III) (b)  hükmünde yer alan:
@@ -68022,6 +68090,8 @@ Tarifenin Yorumu ile ilgili Genel Kurallar ve İçindekiler ile birlikte, 97 fas
 Bitirilmiş eşyanın, esas şeklini henüz almamış yarı mamuller (çubuklar, diskler, borular vb. gibi) "son şeklini almamış eşya" olarak mütalaa edilmezler.
 
 Formun Üstü
+
+> 🔥 **Çıkmış:** GM 2023/S12
 
 (III)   I ila VI ncı Bölümlere ait pozisyonların kapsamı açısından kuralların bu kısmı, normal olarak bu Bölümlere giren eşyaya uygulanmaz.
 
@@ -68131,6 +68201,8 @@ Bu nedenle, “"perakende olarak satılacak hale getirilmiş takım halinde bulu
 
 (a) 20.04 pozisyonunda sınıflandırılan patates cipsleriyle (french fries) birlikte ambalajlanmış biçimde bulunan ve 16.02 pozisyonundaki çöreklerin içinde sığır etinden oluşan, peynir içeren veya içermeyen sandviçten meydana gelen takımlar 16.02 pozisyonunda sınıflandırılırlar.
 
+> 🔥 **Çıkmış:** GM 2025/S42
+
 (b) Bir karton kutuya konulmuş olarak spagetti yemeği hazırlanmasında kullanılması amaçlanan pişirilmemiş bir spagetti paketi (19.02 pozisyonu) küçük bir poşet rendelenmiş peynir (04.06 pozisyonu) ve küçük bir teneke domates sosu (21.03pozisyonu) içeren takımlar
 
 19.02 pozisyonunda sınıflandırılır.
@@ -68162,6 +68234,8 @@ Yukarıda sözü edilen takımların sınıflandırılması, takıma mümeyyiz v
 **YUKARIDAKİ KURALLARA U****YGUN OLARAK SINIFLANDIRILAMAYAN EŞYA, BU ****EŞYAYA EN ÇOK BENZEYEN EŞYANIN BULUNDUĞU POZİSYONDA SINIFLANDIRILIR.**
 
 **AÇIKLAMA NOTU**
+
+> 🔥 **Çıkmış:** GM 2022/S81
 
 (I)   Bu kural, 1 ila 3 numaralı kurallar çerçevesinde sınıflandırılamayan eşya ile ilgilidir. Buna göre bu tür eşya, bu eşyaya en çok benzeyen eşyanın bulunduğu pozisyonda sınıflandırılacaktır.
 
@@ -68907,6 +68981,8 @@ o   o
 - Memeliler
 
 0106.11** -- **Maymunlar (Primatlar)
+
+> 🔥🔥 **Çıkmış:** GM 2022/S83 · GM 2025/S39
 
 0106.12 **-- **** **Balinalar, yunus balıkları ve domuzbalıkları (Cetacea takımından memeliler); manati-deniz güzeli ve deniz inekleri (Sirenia takımından memeliler); fok, deniz aslanı ve deniz aygırları (Pinnipedia alt takımından memeliler)
 
@@ -70287,6 +70363,8 @@ Kalıplanmış olması veya kalıp haline getirilmeye müsait olması gerekir.
 
 Aşağıda yazılı olanlar bu Fasıla dahil değildir:
 
+> 🔥 **Çıkmış:** GM 2022/S79
+
 İnsan tüketimine uygun olmayan cansız böcekler (05.11 pozisyonu)
 
 Peyniraltı suyundan elde edilen, kuru madde üzerinden hesaplandığında ağırlık itibariyle %95' den fazla laktoz içeren (susuz laktoz olarak ifade edilen) ürünler (17.02 pozisyonu);
@@ -70294,6 +70372,8 @@ Peyniraltı suyundan elde edilen, kuru madde üzerinden hesaplandığında ağı
 Bir veya daha çok doğal bileşeni (örneğin bütirik yağ) alınarak yerine başka maddeler (oleik yağlar) katılarak oluşturulan süt ürünleri (19.01 veya 21.06 pozisyonu); veya
 
 Albüminler (kuru madde üzerinden hesaplandığında ağırlık itibariyle %80' den fazla peyniraltı suyu proteini içeren iki veya daha fazla peyniraltı suyu proteininin konsantreleri dahil) (35.02 pozisyonu) veya globulinler (35.04 pozisyonu).
+
+> 🔥 **Çıkmış:** GM 2024/S2
 
 04.10 pozisyonu anlamında böcek tabirinden bütün veya parça halinde, taze, soğutulmuş, dondurulmuş, kurutulmuş, tütsülenmiş, tuzlanmış veya salamura edilmiş insan tüketimine uygun cansız böcekler ile aynı zamanda böceklerin insanların tüketimine uygun un ve kaba unları anlaşılır. Diğer taraftan başka şekillerde hazırlanmış veya konserve edilmiş yenilen cansız böcekleri kapsamaz. (Genellikle IV. Bölüm)
 
@@ -70404,6 +70484,8 @@ o     o
 **0402.10, 0402.21 ve 0402.29 Alt**** ****pozisyonları**
 
 Bu alt pozisyonlar, hamur şeklindeki konsantre süt veya kremayı kapsamaz (**0402.91 **ve **0402.99 alt**** ****pozisyonları**).
+
+> 🔥 **Çıkmış:** GM 2025/S43
 
 **04.03 -****	****YOĞURT; ****YAYIKALTI, PIHTILAŞ****TIRIL****MIŞ SÜT VE KREMA, KEFİR VE DİĞER FERMENTE EDİLMİŞ VEYA ASİTLİĞİ ARTIRILMIŞ SÜT VE KREMA (KONSANTRE EDİLMİŞ VEYA İLAVE ŞEKER VEYA DİĞER TATLANDIRICI MADDELER KATILMIŞ OLSUN OLMASIN VEYA AROMA VEYA İLAVE MEYVE, SERT KABUKLU MEYVE VEYA KAKAO İÇERSİN İÇERMESİN).**
 
@@ -71575,6 +71657,8 @@ Bu Fasılda yer alan meyve ve sert kabuklu meyveler hava almayacak şekilde pake
 
 Bu faslın ürünleri Modifiye Atmosferde Paketleme (MAP) işlemiyle paketlendiğinde bu fasılda yer alır (örn. taze çilekler). MAP işleminde ürünü çevreleyen atmosfer değiştirilir veya kontrol edilir (örn. oksijen içeriğini çıkararak veya azaltarak ve nitrojen veya karbon dioksit içeriğiyle yer değiştirerek veya nitrojen veya karbondioksit içeriğini artırarak).
 
+> 🔥 **Çıkmış:** GM 2024/S54
+
 08.01 -	HİNDİSTAN CEVİZİ, BREZİLYA CEVİZİ VE KAJU CEVİZİ (TAZE VEYA KURUTULMUŞ) (KABUĞU ÇIKARILMIŞ VEYA SOYULMUŞ OLSUN OLMASIN) (+).
 
 - Hindistan cevizi
@@ -71965,6 +72049,8 @@ Kebabe biberi (*Piper cubeba*) veya 12.11 pozisyonunda yer alan diğer ürünler
 
 Bu Fasıl aşağıdakileri kapsar:
 
+> 🔥 **Çıkmış:** GM 2024/S46
+
 Kahve, çay ve Paraguay çayı.
 
 Baharatlar, yani uçucu yağlar ve aromatik maddelerce zengin ve karakteristik tatları nedeniyle çeşni maddesi olarak kullanılan bir grup bitkisel ürün (tohumlar, vb. dahil)
@@ -72214,6 +72300,8 @@ Bu pozisyona aşağıdakiler dahildir:
 **Büyük kakuleler,** bunlar, 27 ila  uzunluğunda üç köşeli taneler olup kahverengimsi kabukludur.
 
 **Malageta biberi veya "cennet tanesi" **(*Aframomum  melegueta*), genellikle kabuksuz, küçük, uzunca, köşeli tohumlar şeklinde olup, cilalanmış gibi parlak, ancak pürüzlü yüzeylidir. Bunlar kokusuz olup, biber gibi acı, yakıcı tada sahiptirler.
+
+> 🔥 **Çıkmış:** GM 2025/S50
 
 09.09 -	ANASON, ÇİN ANASONU, REZENE, KİŞNİŞ, KİMYON VEYA KARAMAN KİMYONU TOHUMLARI; ARDIÇ MEYVELERİ.
 
@@ -72611,6 +72699,8 @@ Diğer hububat ürünleri söz konusu olduğu takdirde, gözlerinin büyüklüğ
 
 Aşağıdakiler bu Fasıla dahildir:
 
+> 🔥 **Çıkmış:** GM 2024/S53
+
 Fasıl 10'daki tahılların ve Fasıl 7'deki tatlı mısırın değirmencilik ürünleri **(23.02 pozisyonundaki** değirmencilik kalıntıları** hariç).** Bu Fasıla giren buğday, çavdar, arpa, yulaf, mısır (kabuklu veya kabuksuz haldeki ufalanmış mısır koçanları dahil), tane darı, pirinç ve kara buğdayın öğütülmesinden elde edilen değirmencilik ürünleri Fasılın 2 (A) Notun da belirtilen nişasta ve kül muhtevalarına ilişkin kriterler çerçevesinde 23.02 pozisyonundaki artıklardan ayırt edilir.
 
 Fasıl içinde, yukarıda isimleri ile belirtilen tahıllara ait 11.01 veya 11.02 pozisyonlarında yer alan unlar, Fasılın 2(B) Notunda belirtilen eleklerden geçme kriterine uygun olarak 11.03 veya 11.04 pozisyonlarındaki ürünlerden ayrılır. Aynı zamanda, 11.03 pozisyonundaki bütün tahılların kabaca öğütülerek elde edilen küçük parçaları ve kaba unlarının Fasılın 3 Nolu Notunda belirtilen bir elekten geçme ile ilgili kritere uyması gerekmektedir.
@@ -72638,6 +72728,8 @@ Hububat ve baklagillerin değirmenden geçirilmesi, elenmesi veya diğer bir şe
 Eczacılık ürünleri **(Fasıl 30)**
 
 **     ****Fasıl 33** de yer alan ürünler (33. Fasılın 2 ve 3 Nolu Not hükümlerine bakınız).
+
+> 🔥 **Çıkmış:** GM 2025/S51
 
 **11.01 - ****     ****BUĞDAY UNU VEYA MAHLUT UNU.**
 
@@ -72918,6 +73010,8 @@ Baklagil sebzeler veya tatlı mısır (Fasıl 7);
 Hububat (Fasıl 10); ya da
 
 12.01 ila 12.07 veya 12.11 pozisyonlarında yer alan ürünler.
+
+> 🔥 **Çıkmış:** GM 2021/S96
 
 12.11 pozisyonu, diğerleri meyanında, aşağıdaki bitki ve bitki parçalarını da  kapsar: Fesleğen, zembil çiçeği, ginseng, çördük otu, meyan kökü, her türlü nane, biberiye, sedef otu, adaçayı ve pelin.
 
@@ -76017,6 +76111,8 @@ o     o
 
 2007.10 alt pozisyonunun tatbikinde "homojenize müstahzarlar" tabirinden, iyice homojenize edilmiş bebek veya küçük çocuk gıdası veya diyetetik amaçlı olarak net ağırlığı 250 gr'ı geçmeyen kaplar içinde perakende satış için hazırlanmış meyve müstahzarları anlaşılır. Bu tanımın uygulanmasında, müstahzara lezzet vermek için, bozulmasını önlemek için veya diğer amaçlarla az miktarda ilave edilen unsurlar dikkate alınmaz. Bu müstahzarlar görülebilecek kadar küçük meyve parçaları içerebilirler 20.07 pozisyonunun tüm altpozisyonları arasında 2007.10 altpozisyonu öncelikle dikkate alınır.
 
+> 🔥 **Çıkmış:** GM 2023/S5
+
 2009.12, 2009.21, 2009.31, 2009.41, 2009.61 ve 2009.71 alt pozisyonları anlamında, “Brix değeri” tabirinden, bir Brix hidrometresinden elde edilen Brix derecelerinin veya 20ºC sıcaklıkta veya okuma farklı bir sıcaklıkta yapılıyorsa 20ºC için düzeltilmiş halde, bir refraktometreden elde edilen, sakkaroz içeriğinin yüzdesi cinsinden ifade edilen kırılma katsayısının doğrudan okunması anlaşılır.
 
 ## GENEL AÇIKLAMALAR
@@ -76164,6 +76260,8 @@ Ne şekilde paketlenmiş olursa olsun, şekerle konserve edilmiş ve şuruba kon
 Kurutulmuş meyveler (incir ve erik gibi), az miktarda şeker katılmış olsalar veya bu pozisyondaki kristalleşmiş meyveye benzerlik sağlayacak şekilde dış kısmı kurutulmuş **doğal **şekerle kaplanmış olsa dahi **Fasıl 8'**de sınıflandırılır.
 
 **20.07 - ****  ****REÇELLER, JÖLELER, MARMELATLAR, MEYV****E VEYA SERT ****KABUKLU MEYVE PÜRESİ, MEYVE VE****YA SERT KABUKLU MEYVE PASTLARI ****PİŞİRİLEREK HAZIRLANMIŞ) (İLAVE ŞEKER VEYA DİĞER TATLANDIRICI MADDELER****İ**** İÇERSİN İÇERMESİN)**
+
+> 🔥 **Çıkmış:** GM 2024/S51
 
 2007.10 - Homojenize müstahzarlar
 
@@ -76698,6 +76796,8 @@ Nikotin içeren sakız **(24.04 pozisyonu)**
 ## MEŞRUBAT, ALKOLLÜ İÇKİLER VE SİRKE
 
 ## Fasıl Notları.
+
+> 🔥 **Çıkmış:** GM 2023/S20
 
 Aşağıda yazılı olanlar bu Fasıla dahil değildir:
 
@@ -77570,6 +77670,8 @@ Bu pozisyon aşağıdakileri **kapsamaz:**
 Nikotin (toksik tütünden çıkartılan alkoloid) **(29.39 pozisyonu).**
 
 **38.08 pozisyonunda** yer alan böcek öldürücüler.
+
+> 🔥 **Çıkmış:** GM 2025/S52
 
 **24.04 -****	YANMA OLMADAN SOLUNAN VE TÜTÜN, YENİDEN TERTİP EDİLMİŞ TÜTÜN, NİKOTİN, VEYA TÜTÜN VEYA NİKOTİN YERİNE GEÇEN MADDELER İÇEREN ****Ü****RÜNLER; İNSAN VÜCUDUNA NİKOTİN ALMAK İÇİN KULLANILAN VE NİKOTİN İÇEREN DİĞER ÜRÜNLER: **
 
@@ -79605,6 +79707,8 @@ Tarifenin bu bölümüne ait (1) numaralı notun (A) bendi hükümleri gereğinc
 
 Radyoaktif olmayan izotoplara ve bunların bileşiklerine gelince; bunlar (organik veya inorganik ve kimyaca belirli bir yapıda olsun olmasın), sözü geçen (a) bendi hükümleri gereğince,  ancak 28.45 pozisyonunda yer alır. Böylece, bir karbon izotopu 28.03 pozisyonunda yer almayıp, 28.45 pozisyonunda yer alır.
 
+> 🔥 **Çıkmış:** GM 2026/S87
+
 Sözü edilen (1) numaralı notun (B) bendi şu hükmü içermektedir: 28.43, 28.46 veya 28.52 pozisyonlarından birindeki tanımlara uyan bütün ürünler, radyoaktif olmamak veya izotop şeklinde bulunmamak şartı ile (zira bu hallerde 28.44 veya 28.45 pozisyonlarına girer), 28.43, 28.46 veya 28.52 pozisyonlarının uygun olanında sınıflandırılır, VI. Bölümün başka pozisyonunda sınıflandırılmaz. Bu paragrafta belirtilen not hükmü gereğince, örn; gümüş kazeinat 35.01 pozisyonuna değil 28.43 pozisyonuna, gümüş nitrat (fotoğrafçılıkta kullanılmak üzere perakende satış için ambalajlanmış şekilde olsa dahi), 37.07 pozisyonuna değil, 28.43 pozisyonuna verilecek demektir.
 
 Bununla beraber, şu husus kayda değer ki, 28.43, 28.46 ve 28.52 pozisyonları **sadece Bölüm VI’nın diğer pozisyonlarına göre** öncelik alır. Bu nedenle, 28.43, 28.46 veya 28.52 pozisyonlarında yer alan eşya aynı zamanda tarifenin diğer bölümlerindeki pozisyonlara da girmekte ise, bunların tarifedeki yerlerinin tayini, ilgili bölüm ve Fasıl notları ve Tarifenin Yorumu Hakkındaki Genel Kurallara göre yapılır. Böylece, nadir toprak metallerinin bir bileşiği olması nedeniyle 28.46 pozisyonunda sınıflandırılabilecek durumda olan gadolinit, 25.30 pozisyonunda yer almaktadır, çünkü 28. Fasılın 3(a) not hükmü gereğince **V.bölüme** giren bütün mineral ürünler bu Fasılın **haricinde kalmaktadır**.
@@ -80292,6 +80396,8 @@ Aşağıda yazılı olanlar bu pozisyona **dahil değildir**:
 2804.80 - Arsenik
 
 2804.90 - Selenyum
+
+> 🔥 **Çıkmış:** GM 2021/S91
 
 **(A) HİDROJEN**
 
@@ -91238,6 +91344,8 @@ Hijyenik havlular (pedler) ve tamponlar, bezler ve benzerleri **(****9****6.****
 
 3006.30 -	Radyografi muayeneleri için X-ışınlarını geçirmeyen müstahzarlar; hastaya tatbik edilmek üzere hazırlanmış teşhis reaktifleri
 
+> 🔥 **Çıkmış:** GM 2021/S98
+
 3006.40 -	Dişçilik çimentoları ve diğer diş dolgu maddeleri; kemiklerin tedavisinde kullanılan çimentolar
 
 3006.50 -	  İlk yardım kutuları ve setleri
@@ -92724,11 +92832,15 @@ Aşağıda yazılı olanlar bu Fasıla dahil değildir:
 
 34.01 Pozisyonunda yer alan sabunlar ve diğer ürünler; veya
 
+> 🔥 **Çıkmış:** GM 2026/S82
+
 38.05 pozisyonunda yer alan terebantin esansı, çam ağacı esansı veya kağıt imalinden arta kalan sülfatlı esans ve diğer ürünler.
 
 33.02 pozisyonundaki "koku veren maddeler" tabiri, sadece 33.01 pozisyonundaki maddeleri, bu maddelerden çıkarılmış bulunan koku verici madde bileşiklerini veya sentez yoluyla elde edilen aromatik ürünleri kapsar.
 
 33.03 ila 33.07 pozisyonlarına diğerleri meyanında, birbirleriyle karıştırılmış olsun olmasın (uçucu yağların damıtılmış aromatik suları ve sulu çözeltileri hariç), bu pozisyonlardaki eşya olarak kullanılmaya uygun ve bu tür kullanım için perakende satılmak üzere ambalajlanmış olan ürünler de dahildir.
+
+> 🔥 **Çıkmış:** GM 2025/S49
 
 33.07 Pozisyonu anlamında "parfümeri, kozmetik ve tuvalet müstahzarları" tabirine, diğerleri meyanında, şu ürünler de dahildir; koku yastıkları, yakılarak kullanılan kokulu müstahzarlar; parfümlü kağıtlar ve kozmetik emdirilmiş veya kozmetikle kaplanmış kağıtlar; kontakt-lens veya suni göz solüsyonları; parfüm veya kozmetik emdirilmiş, sıvanmış veya kaplanmış vatka, keçe ve dokunmamış mensucat; hayvanlara ait tuvalet müstahzarları.
 
@@ -96070,6 +96182,8 @@ Ayrıca teşhis veya laboratuvarda kullanılan reaktifler haline getirilmiş ols
 
 Mikroorganizmaların (virüs ve benzerleri dahil) veya bitki, insan ve hayvan hücrelerinin geliştirilmesinde veya varlıklarını idamesinde kullanılan müstahzar kültür ortamları **(38.21 pozisyonu).**
 
+> 🔥 **Çıkmış:** GM 2024/S52
+
 **38.23 -**	**SINAİ MONOKARBOKSİLİK YAĞ ASİTLERİ; RAFİNAJ MAHSULU ASİT YAĞLARI; SINAİ YAĞ ALKOLLERİ. **
 
 - Sınai monokarboksilik yağ asitleri, rafinaj mahsulü asit
@@ -97468,6 +97582,8 @@ Bu grup ayrıca poliüretan ve reaksiyona girmemiş polifonksiyonel diizosiyanat
 
 Polimerlerin(kopolimerler dahil), kimyasal olarak modifiye edilmiş polimerlerin ve polimer karışımlarının sınıflandırılması için, bu Fasılın Genel Açıklama Notuna bakınız
 
+> 🔥 **Çıkmış:** GM 2024/S44
+
 **39.10 - ****     ****SİLİKONLAR (İLK ŞEKİLLERDE).**
 
 Bu pozisyondaki silikonlar, molekülü içinde birden fazla silikon-oksijen-silikon bağları ve doğrudan silikon-karbon bağlarında silisyum atomuna bağlı organik gruplar içeren kimyasal olarak tanımlanmamış ürünlerdir.
@@ -98704,6 +98820,8 @@ Bu pozisyondaki kolanlar, bitirilmiş eşyaların kesilebildiği bir kol (boru)�
 
 Tasarlanmış oldukları makineler veya cihazlarla birlikte sunulan taşıyıcı ve transmisyon kolanları, fiilen monte edilmiş olsun olmasın, o makine veya cihazla birlikte sınıflandırılır (örn; **Bölüm XVI**).
 
+> 🔥 **Çıkmış:** GM 2026/S97
+
 **40.11 - ****	KAUÇUKTAN YENİ DIŞ LASTİKLER(+).**
 
 4011.10 - Otomobillerde kullanılanlar (steyşın ve yarış otomobilleri
@@ -99505,6 +99623,8 @@ Bu pozisyon **sadece** pozisyon metninde isimleri geçen ve bunların benzerleri
 Bu mahfazalar, kalıplaşmış şekilde veya sert bir iskelet ile kalıplaşmış halde olabilecekleri gibi iskeletsiz ve yumuşak durumda da olabilirler.
 
 Bu Fasılın 2 ve 3 numaralı not hükmündeki saklı kalmak kaydıyla, pozisyonun ilk kısmında yer alan eşya, herhangi bir maddeden yapılmış olabilir. Pozisyonun ilk kısmında geçen "benzeri mahfazalar" tabirinden şapka mahfazaları, fotoğraf makinesi aksesuar mahfazaları, fişeklikler, av bıçağı, kamp çakısı, vb. kılıfları, belli bir aletin (aksesuarlarıyla birlikte olsun olmasın) konulacağı şekilde dahili olarak donatılmış veya özel olarak şekil verilmiş taşınabilir alet kutuları ve kılıfları vb. anlaşılır.
+
+> 🔥 **Çıkmış:** GM 2023/S14
 
 Bununla beraber, pozisyonun ikinci kısmında yer alan eşya yalnızca burada belirtilen maddelerden olmalı veya tamamen veya esas olarak bu maddelerle veya kağıtlarla kaplanmış olmalıdır (iskeletleri ahşap, metal, vb. olabilir). Bu amaçla, “deri” tabiri, diğerleri meyanında, güderiyi (kombine deri dahil), ruganı, ruganla kaplanmış deri ve köseleyi ve metalize deriyi kapsar.(Bu fasılın 1 numaralı notuna bakınız.) Pozisyonun ikinci kısımda geçen "benzeri mahfazalar" tabirine, not defteri kutuları, yazı kutuları,
 
@@ -100438,6 +100558,8 @@ Her iki yüzeyi lif levha olan hücreli ağaç paneller (**44.18 pozisyonu**)
 Yarıldığında tabakaları açıkça görülebilen yapıları ile lif levhadan genellikle ayırt edilebilen çok tabakalı karton, "presspan" ve saman kartonu gibi karton (**Fasıl 48**)
 
 Mobilya aksam ve parçaları olarak açık bir şekilde ayırt edilebilen lif levha panelleri (genellikle **Fasıl 94**)
+
+> 🔥 **Çıkmış:** GM 2024/S55
 
 **44.12 -****	KONTRPLAKLAR, AHŞAP KAPLAMALI LEVHALAR VE BENZERİ LAMİNE EDİLMİŞ AĞAÇLAR (+).**
 
@@ -104686,6 +104808,8 @@ FASIL 51
 
 (a)	"Yapağı ve yün" tabiri, koyun veya kuzulardan elde edilen tabii lifler anlamındadır.
 
+> 🔥 **Çıkmış:** GM 2023/S8
+
 (b)	"İnce hayvan kılı" tabiri, alpaka, lama, vikuna, deve (tek hörgüçlü deve dahil), yak kılı ve Ankara, Tibet, Kaşmir veya benzeri keçilerin (adi keçiler hariç) ve tavşan (Ankara tavşanı dahil), yabani tavşan, kunduz, Güney Amerika kunduzu ve misk faresinin kılı anlamındadır.
 
 (c)	"Kaba hayvan kılı" tabiri, yukarıda bahsedilmeyen hayvanların kılı anlamındadır (05.02 pozisyonundaki fırça yapımında kullanılan kıllar ile 05.11 pozisyonundaki at kılı hariç).
@@ -105063,6 +105187,8 @@ FASIL 52
 **GENEL AÇIKLAMALAR**
 
 **Bu Fasıla ait Açıklama Notlarının incelenmesinde, XI**** inci**** Bölüme ait Genel Açıklama Notlarında yer alan hususların da dikkate alınması gerekir.**
+
+> 🔥 **Çıkmış:** GM 2022/S75
 
 Genel olarak bu Fasıl, pamuk liflerinin ham madde halinden dokunmuş mensucat haline gelinceye kadar geçirdiği çeşitli safhalardaki ürünleri, pamuk gibi sınıflandırılması gereken karışım halindeki dokumaya elverişli maddeleri içerir.
 
@@ -110885,6 +111011,8 @@ o    o
 
 ### 66. FASIL64
 
+> 🔥 **Çıkmış:** GM 2025/S44
+
 BÖLÜM XII
 
 AYAKKABILAR, BAŞLIKLAR, ŞEMSİYELER, GÜNEŞ ŞEMSİYELERİ, BASTONLAR, İSKEMLE BASTONLAR, KEMERLER, KAMÇILAR, KIRBAÇLAR VE BUNLARIN AKSAMI; HAZIRLANMIŞ TÜYLER VE BUNLARDAN MAMUL EŞYA; YAPMA ÇİÇEKLER; İNSAN SAÇINDAN MAMUL EŞYA
@@ -110901,6 +111029,8 @@ Ayak veya ayakkabı için hafif veya az dayanıklı maddelerden (kağıt, plasti
 
 Üstüne yapıştırılmış, dikilmiş veya başka suretle tutturulmuş dış tabanları bulunmayan dokumaya elverişli maddelerden ayakkabılar. (Bölüm XI);
 
+> 🔥 **Çıkmış:** GM 2022/S85
+
 63.09 Pozisyonundaki kullanılmış ayakkabılar;
 
 Amyant mamulleri (68.12 pozisyonu);
@@ -110908,6 +111038,8 @@ Amyant mamulleri (68.12 pozisyonu);
 Ortopedik ayakkabılar veya diğer ortopedik cihazlar ve bunların aksamı (90.21 pozisyonu); veya
 
 Oyuncak mahiyetini haiz ayakkabılar ve paten takılmış botlar (buz için veya tekerlekli); bacak koruyucuları veya benzeri koruyucu spor eşyası (Fasıl 95).
+
+> 🔥 **Çıkmış:** GM 2025/S41
 
 2.- 64.06 Pozisyonundaki "aksam" tabiri, ayakkabı çivilerini, ayakkabı demirlerini ve benzerlerini, bağ deliği kapsüllerini, kopcalarını, tokalarını, ayakkabı bağlarını, ponponlarını, düğmelerini ve diğer süs eşyası ile şeritçi ve kaytancı eşyası (bunlar kendilerine ait pozisyonlarda sınıflandırılırlar) ile 96.06 pozisyonundaki düğmeleri veya diğer eşyayı kapsamaz.
 
@@ -111140,6 +111272,8 @@ Dış tabanı, deri veya terkip yoluyla elde edilen deriden olan ve yüzü deri 
 Dış tabanı ağaç, mantar, sicim veya ip, karton, kürk, mensucat, keçe, dokunmamış veya örülmemiş mensucat, linoleum, rafya, hasır, lif kapağı vb. olan ayakkabılar. Bu gibi ayakkabıların yüzü herhangi bir maddeden olabilir.
 
 64.01 ilâ 64.05 pozisyonlarında belirtilen şekillerdeki ayakkabı karakterini taşımayan veya kazanmamış aksam ve parçalar (örneğin; iç tabana takılmış veya takılmamış haldeki ayakkabı yüzleri gibi) bu pozisyonun haricinde kalır (64.06 pozisyonu).
+
+> 🔥 **Çıkmış:** GM 2024/S48
 
 64.06 -	AYAKKABI AKSAMI (DIŞ TABANLAR DIŞINDAKİ TABANLARA TUTTURULMUŞ VEYA TUTTURULMAMIŞ AYAKKABI YÜZLERİ DAHİL); ÇIKARILABİLİR İÇ TABANLAR; TOPUK RAMPASI VE BENZERİ EŞYA; GETRLER VE TOZLUKLAR, DİZLİKLER VE BENZERİ EŞYA VE BUNLARIN AKSAMI.
 
@@ -111414,6 +111548,8 @@ Fasıl Notları.
 (c) 95. fasıldaki eşya (oyuncak şemsiyeler, oyuncak güneş şemsiyeleri gibi).
 
 2.- 66.03 pozisyonuna dokumaya elverişli maddelerden mamul parçalar, süsler veya aksesuar ile herhangi bir maddeden kınlar, kılıflar, püsküller, şemsiye kılıfları ve benzerleri dahil değildir. Bunlar 66.01 veya 66.02 pozisyonlarındaki eşya ile birlikte sunulsalar dahi, bu eşyaya takılmamış bulundukları takdirde, bu eşyayı oluşturan parça olarak telakki edilmeyip ayrı olarak sınıflandırılırlar.
+
+> 🔥 **Çıkmış:** GM 2023/S7
 
 66.01 -	ŞEMSİYELER VE GÜNEŞ ŞEMSİYELERİ (BASTONLU ŞEMSİYELER, BAHÇE ŞEMSİYELERİ VE BENZERİ ŞEMSİYELER DAHİL) (+).
 
@@ -112865,6 +113001,8 @@ Fasıl Notları.
 
 (d)     86 ila 88. fasıldaki vasıtaların çerçeveli ön, arka ve diğer camları;
 
+> 🔥 **Çıkmış:** GM 2023/S6
+
 (e)     86 ila 88. fasıldaki vasıtaların ısıtma tertibatı veya diğer elektriksel veya elektronik cihaz içeren çerçeveli olsun olmasın ön, arka ve diğer camları;
 
 (f)	Optik lifler, optik tarzda işlenmiş optik elemanlar, deri altı şırıngaları, suni gözler, termometreler, barometreler, hidrometreler veya 90. Fasıldaki diğer eşya;
@@ -113198,6 +113336,8 @@ Aşağıda yazılı olanlar bu pozisyon haricindedir:
 (d)	Diğer unsurlarla birleşmiş ve oyuncak, oyun ve spor malzemelerini oluşturmuş aynalar (örn; avcılıkta kullanılan aynalar gibi) (Fasıl 95).
 
 (e)	100 yaşını aşan antika aynalar (97.06 pozisyonu).
+
+> 🔥 **Çıkmış:** GM 2026/S96
 
 70.10 -	CAM DAMACANA, KAVANOZ, ŞİŞE, KÜÇÜK ŞİŞE, ÇANAK, TÜP, SERUM AMPULLERİ VE DİĞER KAPLAR (EŞYANIN NAKLİ VE AMBALAJINDA KULLANILMAYA ELVERİŞLİ CİNSTEN); CAMDAN KONSERVE KAVANOZLARI; CAMDAN TIPA, KAPAK VE BENZERLERİ.
 
@@ -113946,6 +114086,8 @@ Fasıl Notları.
 (o)	96. Fasılın 4 no.lu Notundan dolayı Fasıl 96’da sınıflandırılan eşya; veya
 
 (p)	Orijinal heykel ve heykelcikler (97.03 pozisyonu), kolleksiyon eşyası (97.05 pozisyonu) veya yüz yılı aşan eskilikteki antikalar (97.06 pozisyonu). Bununla beraber, tabii veya kültür inciler, kıymetli veya yarı kıymetli taşlar bu Fasılda kalır.
+
+> 🔥 **Çıkmış:** GM 2021/S99
 
 4.-      (A) "Kıymetli metal" tabirinden, gümüş, altın ve platin anlaşılır.
 
@@ -122267,6 +122409,8 @@ Ancak klavyeler,X-Y koordinatlı giriş tertibatı ve (C) paragrafının (ii) be
 
 Metinde aksi belirtilmedikçe, yukarıdaki 2 nolu not hükmü ile XVI. bölümün 3 nolu not hükümleri saklı kalmak şartıyla, çeşitli işlerde kullanılan makinalar, başlıca bir işlevi yoksa veya başlıca işlevi herhangi bir pozisyonda tanımlanmıyorsa, 84.79 pozisyonunda sınıflandırılır. Metal telden, dokumaya elverişli ipten veya diğer herhangi bir maddeden veya  bunların  birleşiminden  ip veya  halat yapmaya mahsus makinalar (ip ve halat katlarını birleştirici makinalar, büküm makinaları, halat makinaları gibi) 84.79 pozisyonunda yer alır.
 
+> 🔥 **Çıkmış:** GM 2023/S13
+
 9.- 84.70 pozisyonu anlamında, "cep tipi" tabiri, sadece ölçüleri  170mmx100mmx45mm’yi geçmeyen makinalara uygulanır.
 
 10.- 84.85 pozisyonu anlamında "katmanlı üretim" (3 boyutlu yazım olarak da bilinir) tabirinden  malzemenin (örneğin metal, plastik veya seramik) art arda eklenmesi ve katmanlanması ve konsolidasyonu ve katılaştırılması yoluyla dijital bir modele dayalı fiziksel nesnelerin oluşumu anlaşılır.
@@ -125420,6 +125564,8 @@ Bu pozisyona dahil makina ve cihazlar arasında aşağıdakileri sayabiliriz:
 
 (2)	**Tırmıklar.** Bunlar, esas itibariyle toprağın sürülmesinden meydana gelen iri toprak parçalarının ufalanması amacı ile kullanılmaktadır. Aynı zamanda sürgü adıyla anılan tırmıkların dişli veya diskli tipleri bulunmaktadır. **Dişli tırmıklarda**, dişler, ya yatay vaziyette bir çerçeveye (düz, mafsallı veya zincir baklası gözlü) yahut bir üstüvane veya silindir üzerine tespit edilmiş haldedir. **Diskli tırmıklarda** ise, dişlerin yerini keskin kenarlı, konkav şekilde diskler almakta ve bunlar seri halinde bir veya daha çok sıra olarak tertiplenmiş bulunmaktadır.
 
+> 🔥 **Çıkmış:** GM 2023/S11
+
 (3)	**Skarifikatörler, kültivatörler, zararlı otları ayıklayan cihazlar ve çapa cihazları. **Bunlar, toprağın sürülmesini takiben yahut bitkilerin büyümesi sırasında toprağın ufalanmasına, çapalanmasına ve zararlı otların ayıklanmasına mahsus cihazlar olup, genellikle birkaç sıra halinde çeşitli tiplerde aletler (çapa; disk, diş, vb. gibi) ile mücehhez bulunan yatay vaziyette bir çatkıdan müteşekkildir. Çatkıya takılı bulunan bu gibi aletler sert veya yaylanabilir türden, sabit veya hareketli vaziyette ve bazen değiştirilebilir şekilde olur.
 
 (4)	**Tohum ekmeye, fide dikmeye ve fide yerlerini değiştirmeye mahsus cihazlar.** Bunlar, tohum, yumru, soğan, fide, vb. yi toprağa saçmaya veya yerleştirmeye mahsus tertibatla mücehhez bulunan tekerlekler üzerine monte edilmiş sandık veya huni şeklinde kaplardan müteşekkil olup, ayrıca toprağı açıp kapamaya mahsus tertibatı da ihtiva edebilmektedir.
@@ -127848,6 +127994,8 @@ Ayakkabıları otomatik olarak fırçalıyarak boyamaya mahsus makinalar ve deli
 
 Aksam ve parçaların tarifelendirilmesine dair genel hükümler (XVI. Bölümün Genel Açıklama Notlarına bakınız) **saklı kalmak kaydıyla,** bu pozisyondaki makinaların aksam ve parçaları ile kalıpları ve diğer değiştirilebilir aletleri de bu pozisyonda yer alır.
 
+> 🔥 **Çıkmış:** GM 2024/S58
+
 **84.54** -	**METALURJİDE VEYA METAL DÖKÜMHANELERİNDE KULLANILAN TAV OCAKLARI, DÖKÜM POTALARI, KÜLÇE KALIPLARI VE DÖKÜM MAKİNALARI.**
 
 8454.10 - Tav ocakları
@@ -129159,6 +129307,8 @@ Tıpta ve dişçilikte kullanılan türden olan elektro-mekanik el aletleri **(9
 8468.90 - Aksam ve parçalar
 
 Bu pozisyona aşağıda yazılı olanlar dahildir:
+
+> 🔥 **Çıkmış:** GM 2023/S17
 
 Lehim ve kaynak yapmaya mahsus makina ve cihazlar (kesmeye elverişli olsun olmasın), gazla çalışan veya diğer yöntemlerle çalışan makina ve cihazlar **(85.15 pozisyonundakiler hariç). **Münhasıran kesme yapmak üzere imal edilmiş bulunan makinalar kendi ait oldukları pozisyonlarda tarifelenir.
 
@@ -130838,6 +130988,8 @@ Bununla beraber, metal tel veya metal süzgeçle mücehhez amyant levhalardan ma
 
 Bu grup, çeşitli maddelerden (aglomere mantar, deri, kauçuk, dokumaya elverişli madde, mukavva, amyant, vb.) mamul eşya,  contaların aynı maddeden mamul bulunmaması şartıyla poşet, zarf, kutu veya benzeri diğer ambalajlar içine konulduğunda bu pozisyonda sınıflandırılır.
 
+> 🔥 **Çıkmış:** GM 2023/S10
+
 Bu pozisyonda yer alacak takım veya grup halinde tertiplenmiş conta ve benzerlerinin başka başka maddelerden mamul en az iki contayı veya benzerlerini ihtiva etmesi gerekir. Böylece, örn; hepsi kartondan mamul beş adet conta ve benzerlerini muhtevi poşet, zarf, kutu ve benzeri ambalajlar bu pozisyona** dahil olmayıp 48.23 pozisyonunda** yer alır; fakat ambalajın içinde bir tane de kauçuktan veya başka maddelerden mamul conta veya benzerleri bulunduğu takdirde bu pozisyona dahil olur.
 
 **MEKANİK SALMASTRALAR**
@@ -131110,7 +131262,11 @@ Bununla beraber, fanlar (vantilatörler ve aspiratörler) ve bir aspiratörü ol
 
 (a) “Katı halde bulunan kalıcı (uçucu olmayan) bellek cihazları” (örneğin, “flash bellek kartları” veya “flash elektronik bellek kartları”), bir bağlantı soketi ile baskı devre kartları üzerine monte edilmiş entegre devre şeklinde bir veya daha fazla flash bellekle aynı kabin içinde bulunan (örneğin, “FLASH E2PROM”) bellek cihazlarıdır. Kapasitör ve direnç gibi entegre devre ve küçük münferit pasif elemanlar şeklinde kontrol cihazını içerebilirler.
 
+> 🔥 **Çıkmış:** GM 2024/S60
+
 (b) “Akıllı kart” tabirinden, içlerine, çip şeklinde bir veya daha fazla elektronik entegre devre (bir mikroişlemci, rasgele erişim bellek (RAM) veya salt okunabilir bellek (ROM)) yerleştirilmiş olan kartlar anlaşılır. Bu kartlar, kontaktlar, manyetik bir şerit veya içine yerleştirilmiş bir anten ihtiva edebilirler; fakat bunlardan başka aktif veya pasif devre elemanları ihtiva etmezler.
+
+> 🔥 **Çıkmış:** GM 2024/S56
 
 7.- 85.24 pozisyonu anlamında "düz panel gösterge modülleri", kullanımdan önce diğer pozisyonlardaki ürünlere dahil edilmek üzere tasarlanmış, asgari olarak bir görüntüleme ekranı ile donatılmış, bilgilerin görüntülenmesi için cihaz veya aletleri ifade eder. Düz panel gösterge modüllerinin görüntü ekranları bunlarla sınırlı olmamak üzere düz, kavisli, esnek, katlanabilir veya gerilebilir formda olanları içerir. Düz panel gösterge modülleri, video sinyallerini almak ve bu sinyallerin ekrandaki piksellere tahsisi için gerekli olanlar dahil olmak üzere ek unsurlar içerebilir. Bununla birlikte, 85.24 pozisyonu, video sinyallerini dönüştürmek için bileşenler (örneğin, bir ölçekleyici IC, kod çözücü IC veya uygulama işlemcisi) ile donatılmış veya başka pozisyonlardaki eşyanın karakterini haiz gösterge modüllerini içermez.
 
@@ -131769,6 +131925,8 @@ Bu pozisyondaki vakumlu elektrik süpürgeleri, yardımcı aletlerle (aksesuarla
 
 Aksam ve parçaların sınıflandırılmasına ilişkin genel hükümler **saklı kalmak **kaydıyla (XVI. Bölümün Genel Açıklama Notuna bakınız) bu pozisyonda yer alan aletlerin aksam ve parçaları da yine bu pozisyonda yer alır.
 
+> 🔥 **Çıkmış:** GM 2024/S45
+
 **85.09 -****	EV İŞLERİNDE KULLANILMAYA MAHSUS ****KENDİNDEN ****ELEKTRİK MOTORLU ELEKTRO-MEKANİK CİHAZLAR**** (85.08 POZİSYONUNDA YER ALAN VAKUMLU ****SÜPÜRGELER ****HARİÇ)**
 
 8509.40 - Gıda maddelerini öğütücüler ve karıştırıcılar; meyve ve sebze presleri
@@ -132095,6 +132253,8 @@ Fotoğrafçılıkta flaş ışığı meydana getiren cihazlar bu pozisyon
 **haricindedir** (**90.06 pozisyonu**).
 
 (b)   Lazer diyotu içeren lazer ibreleri. (**90.13 pozisyonu**)
+
+> 🔥 **Çıkmış:** GM 2025/S45
 
 **85.14 -****	SANAYİ VEYA LABORATUVARLARDA KULLANILAN ELEKTRİK OCAK VE FIRINLARI (ENDÜKSİYON VEYA DİELEKTRİK KAYBI YOLU İLE ÇALIŞANLAR DAHİL); ENDÜKSİYON VEYA DİELEKTRİK KAYBI YOLU İLE TERMİK İŞLEMLERDE KULLANILMAYA MAHSUS DİĞER SANAYİ VEYA LABORATUVAR CİHAZLARI**.
 
@@ -133833,6 +133993,8 @@ Aksam ve parçaların sınıflandırılmasına dair genel hükümler **saklı ka
 
 Yukarıda sözü edilen teçhizatın bir araya getirilmiş halde olanları (basit anahtarların bileşimleri **hariç**) bu pozisyon **haricinde kalır** (**85.37 pozisyonu**).
 
+> 🔥 **Çıkmış:** GM 2025/S46
+
 85.36 -	GERİLİMİ 1000 VOLTU GEÇMEYEN ELEKTRİK DEVRELERİNİN ANAHTARLAN-MASINA VEYA KORUNMASINA VEYA ELEKTRİK DEVRESİNE VEYA ELEKTRİK DEVRESİNDEN BAĞLANTI YAPMAYA MAHSUS ELEKTRİK TEÇHİZATI (ÖRNEĞİN; ANAHTARLAR, RÖLELER, SİGORTALAR, DALGA BASTIRICILAR, FİŞLER, PRİZLER VE SOKETLER, AMPUL DUYLARI VE DİĞER BAĞLAYICILAR, BAĞLANTI KUTULARI); OPTİK LİFLER, OPTİK LİF DEMETLERİ VEYA KABLOLARI İÇİN BAĞLAYICILAR.
 
 8536.10 - Eriyen iletkenli sigortalar
@@ -134796,6 +134958,8 @@ Aşağıdakiler bu pozisyon **haricindedir**:
 Granül veya toz halindeki grafitler veya diğer kömürler (**Fasıl 38**).
 
 Kömür rezistanslar (**85.33 pozisyonu**).
+
+> 🔥 **Çıkmış:** GM 2024/S47
 
 85.46 -	HER TÜR MADDEDEN ELEKTRİK İZOLATÖRLERİ.
 
@@ -136317,6 +136481,8 @@ Kaldırma teçhizatlı, tutma ve kaldırma ekipmanlarıyla donatılmış forklif
 
 Damperler (**87.04 pozisyonu**)
 
+> 🔥 **Çıkmış:** GM 2023/S18
+
 **87.10 -****	TANKLAR**** VE DİĞER ZIRHLI SAVAŞ TAŞITLARI**** (MOTORLU) (SİLAHLA DONATILMIŞ OLSUN OLMASIN) VE BUNLARIN AKSAM VE PARÇALARI**
 
 Bu pozisyon silahlandırılmış ya da silahlandırılmamış tanklar ve diğer motorlu zırhlı savaş taşıtları ve bu tür taşıtların parçalarını kapsar.
@@ -136822,6 +136988,8 @@ Aşağıdakiler bu pozisyona **haricindedir:**
 
 Doğru ölçülerde yapılan ya da yapılmayan, örneğin dekorasyonlar için kullanılan modeller (örn; **44.20 **veya** 83.06 pozisyonu**) ya da yalnız gösteri amaçlı modeller (**90.23 pozisyonu**).
 
+> 🔥 **Çıkmış:** GM 2022/S76
+
 Bu faslın 1 nolu notunda belirtilen insansız hava taşıtları **(88.06 pozisyonu).**
 
 Eğlence amaçlı model ya da oyuncaklar (**95.03 pozisyonu**).
@@ -137137,6 +137305,8 @@ o    o
 ** ****8903.92 Altpozisyonu**
 
 "Dıştan takma motorlular" 84.07 no.lu pozisyonun Açıklama Notunda belirtilmiştir.
+
+> 🔥 **Çıkmış:** GM 2024/S57
 
 **89.04 -****	RÖMORKÖRLER VE İTİCİ GEMİLER.**
 
@@ -140751,6 +140921,8 @@ Bu Fasıla dahil eşya herhangi bir maddeden (kıymetli metaller dahil) olabilec
 
 Diğer eşya ile (mobilya, lamba, hokka takımı, kağıt veya diğer evrak üzerine konulan ağırlıklar, bloknotlar, sigara kutuları, çakmaklar, el çantaları, pudra kutuları, sigara tablaları, kalemlikler, bastonlar, vb.) birleştirilmiş halde bulunan saatlerin tarifedeki yerleri, tarifenin tefsiri hakkındaki genel kurallara göre belirlenir. Bununla beraber, saatlerin içine konulan basit aydınlatma tertibatı bunların bu Fasılda kalmalarına mani teşkil etmez.
 
+> 🔥 **Çıkmış:** GM 2025/S40
+
 Bu Faslın pozisyonlarına ait açıklama notlarında belirtilen istisnalardan başka, diğerleri meyanında, aşağıda yazılı olanlar bu Fasıl **haricindedir**:
 
 Güneş saatleri ve kum saatleri (mamul olduğu madde rejimine göre sınıflandırılır).
@@ -141341,6 +141513,8 @@ FASIL 92
 
 2.-	92.02 veya 92.06 pozisyonlarındaki müzik aletlerinin çalınmasında kullanılan, bu aletlerle birlikte getirilen ve bu aletlerle kullanılmaya yetecek normal miktarda olup bunlarla birlikte kullanılacağı açık olan yay, baget ve benzeri eşya, ilgili olduğu alet ile aynı pozisyonda sınıflandırılır.
 
+> 🔥 **Çıkmış:** GM 2024/S49
+
 92.09 pozisyonundaki kart, disk ve rulolar bir müzik aletiyle beraber getirilmiş olsalar dahi bu müzik aletinin bir parçası olarak değil ayrı eşya olarak işlem görürler.
 
 **GENEL AÇIKLAMALAR**
@@ -141766,6 +141940,8 @@ FASIL 93
 XV. Bölümün 2 no.lu Notunda tanımlandığı üzere adi metallerden (Bölüm XV) genel kullanıma mahsus aksam ve parçalar veya plastikten benzeri eşya (Fasıl 39);
 
 Zırhlı savaş araçları (87.10 pozisyonu);
+
+> 🔥 **Çıkmış:** GM 2021/S92
 
 Silahlarda kullanılmaya mahsus teleskopik dürbünler ve diğer optik tertibat (silahlara takılmış olmaması veya takılacağı silahlarla birlikte gelmemiş olması şartıyla) (Fasıl 90);
 
@@ -142671,6 +142847,8 @@ FASIL 95
 
 (y) Raket telleri, çadırlar veya diğer kamp eşyası veya eldivenler, parmaksız eldivenler veya tek parmak eldivenler (mamul olduğu maddeye göre sınıflandırılır); veya
 
+> 🔥 **Çıkmış:** GM 2022/S87
+
 (z)  Sofra takımları, mutfak takımları, tuvalet eşyası, halılar ve diğer dokumaya elverişli maddelerden zemin kaplamaları, giyim eşyası, yatak örtüsü, masa örtüsü, tuvalet örtüleri, mutfak örtüleri ve benzeri fayda sağlayan eşyalar (mamul oldukları maddelere göre sınıflandırılırlar)
 
 2.-	Bu Fasıla, önemsiz sayılacak ölçüde tabii veya kültür incileri, kıymetli veya yarı kıymetli taşları (tabii, sentetik veya terkip yoluyla elde edilmiş), kıymetli metalleri veya kıymetli metallerle kaplanmış metalleri içeren eşya dahildir.
@@ -142678,6 +142856,8 @@ FASIL 95
 3.-	Yukarıda 1 no.lu Not hükmü saklı kalmak şartıyla, sadece veya esas itibariyle bu Fasıla giren eşya ile kullanılmaya elverişli olan aksam, parça ve aksesuar, ait oldukları eşyanın pozisyonunda sınıflandırılırlar.
 
 4.-  Yukarıda 1 no.lu Not hükmü saklı kalmak şartıyla, 95.03 pozisyonu diğerleri meyanında, Genel Yorum Kuralı 3(b) ye göre set olarak kabul edilmeyen ve ayrı geldiklerinde diğer pozisyonlarda sınıflandırılan eşyalarla birleştirilmiş bu pozisyona dahil eşyayı perakende satış için bir araya getirilmiş olmaları ve bir araya getirilen eşyaların oyuncağın mümeyyiz vasfını taşımaları şartıyla içerir.
+
+> 🔥 **Çıkmış:** GM 2026/S85
 
 5.- 95.03 pozisyonu biçimleri, şekilleri veya yapıldıkları maddeye dayanılarak sadece münhasıran hayvanlar için tasarlanmış olduğu anlaşılabilen eşyaları örneğin; “evcil hayvan oyuncaklarını” kapsamaz.
 
@@ -142724,6 +142904,8 @@ Sıvı pompaları (**84.13 pozisyonu**), sıvı veya gazların filtre edilmesine
 **[****95.01****]****	**
 
 **[95.02]**
+
+> 🔥 **Çıkmış:** GM 2023/S9
 
 95.03 -	ÜÇ TEKERLEKLİ BİSİKLETLER, SKUTERLER, PEDALLI ARABALAR VE BENZERİ TEKERLEKLİ OYUNCAKLAR; OYUNCAK BEBEKLER İÇİN ARABALARI; OYUNCAK BEBEKLER; DİĞER OYUNCAKLAR; KÜÇÜLTÜLMÜŞ (SCALE) MODELLER VE BENZERİ EĞLENCELİK MODELLER (HAREKETLİ OLSUN OLMASIN); HER TÜRLÜ BİLMECELER (PUZZLES).
 
@@ -143238,6 +143420,8 @@ FASIL 96
 (d)	XV. Bölümün 2 no.lu Notunda tanımlandığı üzere, adi metallerden (Bölüm XV) genel kullanıma mahsus aksam ve parçalar veya plastikten benzeri eşya (Fasıl 39);
 
 (e)	Saplarıyla veya oymaya ya da kalıp yapmaya mahsus maddelerden diğer aksam ve parçaları ile birlikte olan 82. Fasıldaki bıçakçı eşyası veya diğer eşya; bununla beraber bu eşyaya ait sap veya diğer aksam ve parçalar ayrı getirildikleri takdirde 96.01 veya 96.02 pozisyonlarında sınıflandırılır;
+
+> 🔥 **Çıkmış:** GM 2021/S95
 
 (f)	90. Fasıldaki eşya (örneğin, gözlük çerçeveleri (90.03 pozisyonu), teknik çizim kalemleri (90.17 pozisyonu), diş hekimliği veya tıbbi, cerrahi veya veterinerlik amaçları için kullanılmaya mahsus özel fırçalar (90.18 pozisyonu));
 
@@ -144041,6 +144225,8 @@ Aşağıdakiler bu pozisyona **dahil değildir**:
 
 (b)	Yapma bebekler ve oyuncaklar (**95.Fasıl**).
 
+> 🔥 **Çıkmış:** GM 2021/S93
+
 **96.19- **** ****HİJYENİK HAVLULAR VE TAMPONLAR, BEBEK BEZLERİ VE **
 
 **            ****BENZERİ EŞYA (HANGİ MADDEDEN OLURSA OLSUN)**
@@ -144094,6 +144280,8 @@ FASIL 97
 3.-	97.02 Pozisyonu anlamında "orijinal gravürler, estamplar ve litograflar" tabirinden, mekanik veya foto mekanik usuller hariç olmak üzere, kullanılan usul ve madde ne olursa olsun sanatkar tarafından tamamen el ile yapılmış bir veya daha fazla levhadan doğrudan doğruya elde edilen renkli veya siyah beyaz baskıları anlaşılır.
 
 4.-	Ticari karakterde seri halde üretilen kopyalar veya eserler, sanatçılar tarafından tasarlanmış, dizayn edilmiş veya yaratılmış olsalar bile 97.03 pozisyonu dışında kalır.
+
+> 🔥 **Çıkmış:** GM 2024/S50
 
 5.-	(A)	Yukarıdaki 1 ila 4 numaralı not hükümleri saklı kalmak şartıyla, bu fasılda yer alan eşya tarifenin diğer herhangi bir faslında değil bu fasılda sınıflandırılır;
 

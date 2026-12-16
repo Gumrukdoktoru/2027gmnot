@@ -5,6 +5,8 @@ Kaynak: kaçakçılık.pdf (38 sayfa)
 ## Sayfa 1
 
 KAÇAKÇILIKLA MÜCADELE KANUNU
+> 🔥 **Çıkmış:** GMY 2023/S51
+
 Kanun No.:5607
 Kabul -Tarihi : 21/3/2007
 AMAÇ – Md. 1
@@ -13,6 +15,8 @@ belirlemektir.
 TANIMLAR – Md.2
 • GÜMRÜK VERGİLERİ:Gümrük idaresi veya başka idarelerce, eşyanın ithali veya ihracına bağlı olarak uygulanan
 vergiler ile diğer malî yükümlülükler,
+> 🔥🔥 **Çıkmış:** GMY 2022/S21 · GMY 2025/S76
+
 • GÜMRÜKLENMİŞ DEĞER:Uluslararası kıymet sözleşmesine göre belirlenecek;
 • İTHAL eşyası için eşyanın CIF KIYMETİile GÜMRÜK VERGİLERİ TOPLAMI,
 • İHRAÇ eşyası için FOB KIYMETİile GÜMRÜK VERGİLERİ TOPLAMI,
@@ -20,6 +24,8 @@ vergiler ile diğer malî yükümlülükler,
 ürünleriile akaryakıt yerine kullanılanpetrol türevleri ve bunların karışımları ile akaryakıt yerine kullanılan diğer
 ürünler
 KAÇAKÇILIK SUÇLARI – Md.3
+> 🔥 **Çıkmış:** GM 2021/S48
+
 (1) Eşyayı, GÜMRÜK İŞLEMLERİNE TABİ TUTMAKSIZINülkeye sokan kişi,
 • BİR (1) YILDAN BEŞ (5) YILAkadar HAPİSve ON BİN (10.000) GÜNEkadar adlîPARA CEZASIile cezalandırılır.
 • Eşyanın, GÜMRÜK KAPILARI DIŞINDAN ÜLKEYE SOKULMASI HALİNDE, verilecek ceza ÜÇTE BİRİNDEN
@@ -29,9 +35,13 @@ ihraç veya bunlara teşebbüs edenlerle, bu tür eşyayı gümrük işlemlerini
 teşebbüs edenlerden,
 -Söz konusu eşyanın ithalata konu olması halindeCIF DEĞERİNİN ONDA BİRİoranında para cezası alınır.
 -İhracata konu olması halinde ise FOB DEĞERİNİN ONDA BİRİoranında para cezası alınır.
+> 🔥 **Çıkmış:** GMY 2022/S24
+
 (2) Eşyayı, ALDATICI İŞLEMve DAVRANIŞLARLAgümrük vergileriKISMENveya TAMAMEN ÖDENMEKSİZİNülkeye
 sokan kişi,
 • İKİ (2) YILDANBEŞ (5) YILAkadar HAPİSve ON BİN (10.000) GÜNEkadar adlîPARA CEZASIile cezalandırılır.
+> 🔥 **Çıkmış:** GMY 2023/S73
+
 (3) TRANSİT REJİMİ çerçevesinde taşınan serbest dolaşımda bulunmayan eşyayı, rejim hükümlerine aykırı olarak
 gümrük bölgesinde bırakan kişi,
 • BİR (1) YILDAN ÜÇ (3) YILAkadar HAPİSve BEŞ BİN (5.000)GÜNEkadar adlîPARA CEZASIile cezalandırılır.
@@ -42,6 +52,8 @@ gümrük bölgesinde bırakan kişi,
 oluşturan eşyayı,
 • Bu özelliğini bilerekve ticarî amaçlasatın alan, satışa arz eden, satan, taşıyanveya saklayankişi,
 • BİR (1) YILDAN ÜÇ (3) YILAkadar HAPİSve BEŞ BİN (5.000)GÜNEkadar adlîPARA CEZASIile cezalandırılır.
+> 🔥 **Çıkmış:** GMY 2022/S27
+
 (6) ÖZEL KANUNLARIgereğince gümrük vergilerinden kısmenveya tamamen muaf olarak ithal edilen eşyayı,
 • İthal amacı dışında başka bir kullanıma tahsis eden, satan veya devreden ya da bu özelliğini bilerek satın
 alanveya kabul edenkişi,
@@ -55,6 +67,8 @@ takdirde,
 • İKİ (2) YILDAN ALTI (6) YILAkadar HAPİSve YİRMİ BİN (20.000)GÜNEkadar adlîPARA CEZASIile cezalandırılır
 • İthali yasak eşyayı, bu özelliğini bilerek satın alan, satışa arz eden, satan, taşıyanveya saklayan kişi,
 • AYNI CEZA İLE CEZALANDIRILIR.
+> 🔥 **Çıkmış:** GMY 2026/S97
+
 NOT: Eşyanın GENEL DÜZENLEYİCİ İDARİ İŞLEMLERLEithalinin yasaklanmış olduğunun tespiti hâlinde KABAHAT olarak değerlendirilir
 ve Gümrük kanununa göre cezalandırılır.
 G.K 235/1. Gümrüklenmiş değerinin 4 katı idari para cezası yadadeğersiz artık veya atık madde olması halinde dökme halinde gelen
@@ -62,6 +76,8 @@ eşya için ton başına 30.000 TL, ambalajlı gelmesi halinde kap başına 600 
 (8) İHRACI KANUN GEREĞİ YASAK olan eşyayı ülkeden çıkaran kişi, fiil daha ağır cezayı gerektiren başka bir suç
 oluşturmadığı takdirde
 • BİR (1) YILDAN ÜÇ (3) YILAkadar HAPİSve BEŞ BİN (5.000)GÜNEkadar adlîPARA CEZASIile cezalandırılır.
+> 🔥 **Çıkmış:** GM 2026/S14
+
 NOT: Eşyanın GENEL DÜZENLEYİCİ İDARİ İŞLEMLERLEihracının yasaklanmış olduğunun tespiti hâlinde KABAHAT olarak değerlendirilir
 ve Gümrük kanununa göre cezalandırılır.
 G.K 235/2. Gümrüklenmiş değerinin 2 katı idari para cezası verilir.
@@ -74,10 +90,14 @@ cezalandırılır.
 • Beyanname ve eki belgelerde gösterilen ile gerçekte ihraç edilen eşya arasında %10’u AŞMAYAN bir fark
 bulunması halinde,
 • SADECE 4458 SAYILI GÜMRÜK KANUNU hükümlerine göre işlem yapılır.
+> 🔥🔥 **Çıkmış:** GMY 2021/S96 · GMY 2026/S99
+
 (10) Kaçakçılık suçunun konusunu oluşturan eşyanın AKARYAKIT ile TÜTÜN, TÜTÜN MAMULLERİ, MAKARON,
 YAPRAK SİGARA KÂĞIDI,ETİL ALKOL, METANOLve ALKOLLÜ İÇKİLERolması halinde,
 • Yukarıdaki fıkralara göre verilecek cezalar YARISINDAN İKİ KATINA kadar artırılır,
 • Ancak bu fıkranın uygulanması suretiyle verilecekcezaÜÇ (3) YILDAN AZ OLAMAZ
+> 🔥 **Çıkmış:** GMY 2025/S77
+
 (11) Ulusal MARKERuygulamasına tabi olup da,Enerji Piyasası Düzenleme Kurumunun belirlediği seviyenin altında
 ulusal marker içeren veya hiç içermeyen AKARYAKITI;
 • Ticari amaçla üreten, bulunduran veya nakleden, Satışa arz eden veya satan, Bu özelliğini bilerek ve ticari
@@ -108,6 +128,8 @@ düzenekveya ekipmanBULUNDURANLAR
 • İKİ (2) YILDAN BEŞ (5) YILAkadar HAPİSve YİRMİ BİN (20.000) GÜNEkadar adlîPARA CEZASIile cezalandırılır.
 • Ulusal markerinkimyasal özelliklerini taşımasa bile, bu maddeyerine kullanılmak amacıyla üretilen kimyasal
 terkipler hakkında da bu fıkra hükmü uygulanır.
+> 🔥 **Çıkmış:** GM 2023/S1
+
 (16) TÜTÜN MAMULLERİ, MAKARON, YAPRAK SİGARA KÂĞIDI, ETİL ALKOL, METANOL ve alkollü içkilerin
 ambalajlarına kamu kurumlarınca uygulanan BANDROL, ETİKET, HOLOGRAM, PUL, DAMGA veya benzeri
 işaretlerin taklitlerini imal eden veya ülkeye sokanlar ile bunları bilerek bulunduran, nakleden, satan ya da
@@ -132,6 +154,8 @@ amaçla satın alankişi
 cezalandırılır
 • Ancak, tütün mamullerinin, makaron, yaprak sigara kâğıdı, etil alkol, metanol ve alkollü içkilerin KAÇAK
 OLARAK YURDA SOKULDUĞUNUN ANLAŞILMASIhâlinde, 10.FIKRAhükmüne istinaden cezaya hükmolunur.
+> 🔥 **Çıkmış:** GM 2025/S84
+
 (20) TİCARİ AMAÇLA; makaron veya yaprak sigara kâğıdını, içine kıyılmış tütün, parçalanmış tütün ya da tütün harici
 herhangi bir madde doldurulmuş olarak satanlara, satışa arz edenlere, bulunduran ve nakledenlere
 • ÜÇ (3) YILDAN ALTI (6) YILA KADAR HAPİS CEZASI verilir. (Adli para cezası hükmü yok)(10.12.2022)
@@ -152,6 +176,8 @@ Altınsoy Gümrük Eğitim ve Danışmanlık Hizmetleri 350
 Eşyayı GÜMRÜK İŞLEMLERİNE TABİ TUTMAKSIZINülkeye sokmak suçu
 10.000güne kadar adlî para cezası
 1
+> 🔥 **Çıkmış:** GMY 2024/S65
+
 Eşyanın, GÜMRÜK KAPILARI DIŞINDANülkeye sokulması Üçte birinden yarısına kadar arttırılır.
 2yıldan 5yıla kadar hapis ve
 2 ALDATICI İŞLEM DAVRANIŞ
@@ -195,6 +221,8 @@ Tarım ve Orman Bakanlığından YETKİ BELGESİ ALMADAN TÜTÜN 2yıldan 5yıla
 21
 TİCARETİ YAPANLAR
 (Adli para cezası yok
+> 🔥 **Çıkmış:** GMY 2024/S66
+
 22 1 ila 21. fıkralarda tanımlanan fiiller, teşebbüs aşamasında kalmış olsa bile, tamamlanmış gibi cezalandırılır
 Yarısından bir katına kadar
 Eşyanın değerinin FAHİŞolması hali
@@ -207,11 +235,15 @@ Altınsoy Gümrük Eğitim ve Danışmanlık Hizmetleri 351
 ## Sayfa 5
 
 NİTELİKLİ HALLER – Md.4
+> 🔥🔥 **Çıkmış:** GMY 2022/S22 · GMY 2026/S98
+
 (1) Bu Kanunda tanımlanan SUÇLARIN, bir ÖRGÜTÜNfaaliyeti çerçevesinde işlenmesi halinde,
 • Verilecek cezaİKİ (2) KAT ARTIRILIR.
 (2) KAÇAK AKARYAKIT SATIŞININ, 3. maddenin on dördüncü fıkrasında belirtildiği şekilde SABİT ya da SEYYAR
 TANK, DÜZENEKveya EKİPMANkullanılarak gerçekleştirilmesi halinde
 • Verilecek cezalar İKİ (2) KAT ARTIRILIR.
+> 🔥🔥 **Çıkmış:** GM 2022/S20 · GMY 2021/S100
+
 (3) Bu Kanunda tanımlanan suçların, ÜÇ (3)veya DAHA FAZLA KİŞİtarafından birlikte işlenmesi halinde,
 • Verilecek ceza YARI ORANINDA ARTIRILIR.
 (4) Bu Kanunda tanımlanan SUÇLARIN,
@@ -221,15 +253,23 @@ tarafındanveya
 • Verilecek ceza YARI ORANINDA ARTIRILIR.
 (5) Bu Kanunda tanımlanan suçların, TÜZEL KİŞİNİN FAALİYETİçerçevesindeveya yararına olarak işlenmesi halinde,
 • Ayrıca BUNLARA ÖZGÜ GÜVENLİK TEDBİRLERİNEhükmolunur.
+> 🔥 **Çıkmış:** GM 2021/S44
+
 (6) Bu Kanunda tanımlanan suçların, BELGEDE SAHTECİLİKyapılarak işlenmesi halinde,
 • AYRICA BU SUÇTAN DOLAYI DACEZAYA HÜKMOLUNUR.
+> 🔥 **Çıkmış:** GM 2021/S43
+
 (7) Kaçakçılık fiillerini önlemek, izlemek ve araştırmakla görevli olup da bu Kanunda tanımlanan suçların işlenmesine
 KASTEN GÖZ YUMAN KİŞİ,
 • İşlenen SUÇUN MÜŞTEREKFAİLİ OLARAKSORUMLU TUTULUR.
+> 🔥 **Çıkmış:** GMY 2026/S100
+
 (8) Kaçakçılık suçunun konusunu oluşturan eşyanın, DEVLETİN SİYASÎ, İKTİSADÎ VEYA ASKERÎ GÜVENLİĞİNİ
 BOZACAKya da ÇEVRE veyaTOPLUM SAĞLIĞINI TEHDİT EDECEKnitelikte olması halinde,
 • Fiil daha ağır cezayı gerektiren bir suç oluşturmadığı takdirde,
 • Verilecek HAPİScezası ON (10) YILDAN AZ OLAMAZ.
+> 🔥🔥 **Çıkmış:** GM 2024/S89 · GMY 2021/S91
+
 (9) Tütün ve tütün mamulleri, alkollü içkiler, akaryakıt, uyuşturucu, silah ve mühimmat, elektronik eşya ve canlı
 hayvan, et, çay, şeker, zeytin gibi gıda maddeleri ile gerekli görülen hallerde diğer kaçakçılık türleri ile ilgili
 MAHKÛMİYET HÜKMÜ KESİNLEŞENLER,
@@ -263,12 +303,16 @@ sağlaması halinde CEZALANDIRILMAZ.
 ÜÇTE İKİ ORANINDA İNDİRİLİR.
 (2) Yedinci fıkrası hariç, 3. maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek suç
 konusu eşyanın GÜMRÜKLENMİŞ DEĞERİNİN İKİ (2) KATIkadar parayı Devlet Hazinesine;
+> 🔥 **Çıkmış:** GM 2022/S15
+
 a) SORUŞTURMA evresi sona erinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan kaçakçılık
 suçlarından dolayı verilecek ceza YARI ORANINDA, indirilir.
 b) KOVUŞTURMA evresinde hüküm verilinceye kadar ödediği takdirde, hakkında bu Kanunda tanımlanan
 kaçakçılık suçlarından dolayı verilecek CEZA ÜÇTE BİR ORANINDA, indirilir.
 Bu husus, SORUŞTURMAevresinde CUMHURİYET SAVCISItarafından ŞÜPHELİYEihtar edilir.
 Soruşturma evresinde ihtar yapılmaması hâlinde KOVUŞTURMAevresinde HÂKİMtarafından SANIĞAihtar yapılır.
+> 🔥 **Çıkmış:** GM 2023/S3
+
 (3) İkinci fıkra hükmü, AŞAĞIDAKİLER HAKKINDA UYGULANMAZ.
 • MÜKERRİRLERhakkında,
 • Suçun bir ÖRGÜTÜN FAALİYETİçerçevesinde işlenmesi hâlinde
@@ -305,9 +349,13 @@ ARAMA ve ELKOYMA – Md.9
 türlü kap, ambalaj veya taşımaya yarayan diğer araçlar ile kişilerin üzerlerinde yapılacak ARAMA ve
 ELKOYMALAR,
 • 5271 sayılı CEZA MUHAKEMESİ KANUNUuyarınca yerine getirilir.
+> 🔥 **Çıkmış:** GM 2024/S90
+
 (2) Gümrük salonları ve gümrük kapılarında kaçak eşya sakladığından kuşkulanılan KİŞİLERİN üzeri, eşyası, yükleri
 ve araçlarıgümrük kontrolü amacıyla gümrük görevlilerince ARANABİLİR.
 • Yapılan arama sonucunda tespit edilen kaçak eşyaya derhal ELKONULUR.
+> 🔥 **Çıkmış:** GMY 2021/S97
+
 (3) Gümrük bölgesine, Gümrük Kanunu gereğince belirlenen kapı ve yollardan başka yerlerdengirmek, çıkmakveya
 geçmekYASAKTIR.
 • Bu yerlerde rastlanacak kişi ve her nevi taşıma araçları yetkili memurlar tarafından durdurulur ve kişilerin
@@ -318,6 +366,8 @@ KAÇAK EŞYA NAKLİNDE KULLANILAN TAŞITA ELKOYMA – Md.10
 • CEZA MUHAKEMESİKanununun 128. maddesinin dördüncü fıkrasıhükmüne göre ELKONULUR.
 C.M.K –128/4Kara, deniz ve hava ulaşım araçları hakkında verilen ELKOYMA KARARI, bu araçların kayıtlı bulunduğu
 SİCİLE ŞERH VERİLMEK suretiyle icra olunur.
+> 🔥 **Çıkmış:** GM 2025/S85
+
 2.Aşağıdaki hallerde EL KONULAN TAŞIT elkoyma kararını veren mercilerceALIKONULUR.
 • Kaçak eşyanın, suçun işlenmesini kolaylaştıracak veya fiilin ortaya çıkmasını engelleyecek şekilde özel olarak
 hazırlanmış GİZLİ TERTİBATiçinde saklanmış veya taşınmış olması,
@@ -343,6 +393,8 @@ ve satışıiçin gerekli olan bütün masraflar karşılandıktan sonraKALAN M�
 Altınsoy Gümrük Eğitim ve Danışmanlık Hizmetleri 354
 
 ## Sayfa 8
+
+> 🔥 **Çıkmış:** GMY 2025/S78
 
 (5) İkinci fıkra hükmünün uygulanmasındaki DEĞERDEN, (TaşıtınDeğerikadar teminat hükmü)
 • KARAtaşıtlarındaKASKO DEĞERİanlaşılır.
@@ -396,18 +448,28 @@ Altınsoy Gümrük Eğitim ve Danışmanlık Hizmetleri 355
 ## Sayfa 9
 
 YASAK EŞYANIN GERİ GÖNDERİLMESİ – Md.12
+> 🔥 **Çıkmış:** GM 2021/S45
+
 (1) Yabancı ülkelerden gelen yasak eşya,
+> 🔥 **Çıkmış:** GM 2026/S13
+
 • Yüklemeveya taşıma belgelerindeBELİRTİLEREKgümrüğe getirilirse,
 • TEMİNAT ALTINDAve gerekli güvenlik tedbirleri alınarakGELDİĞİ YEREveya DİĞER BİR ÜLKEYEiade ve sevk
 olunur.
+> 🔥 **Çıkmış:** GMY 2022/S23
+
 (2) Kaçakçılık fiilinin konusunu,
 • TOPLUMve ÇEVRE SAĞLIĞI YÖNÜNDEN tehlikelive zararlı eşyaile atık maddeleroluşturması halinde,
 • İlgililer hakkında SORUŞTURMA işlemleri başlatılmakla birlikte,
 • Bunlar gümrük yetkilileri tarafından derhal GETİRİLDİĞİ ÜLKEYE İADE EDİLİR.
+> 🔥🔥 **Çıkmış:** GM 2023/S2 · GMY 2021/S98
+
 MÜSADERE – Md.13
 (1) Bu Kanunda tanımlanan SUÇLARLA İLGİLİolarak
 • 5237 sayılıTÜRK CEZA KANUNUNUNEŞYA VE KAZANÇ MÜSADERESİNEilişkin hükümleri uygulanır.
 (Arama ve El koymalar Ceza Muhakemesi Kanununa göre gerçekleştirilir)
+> 🔥 **Çıkmış:** GM 2024/S87
+
 • Ancak kaçak eşya taşımasında bilerek kullanılanveya kullanılmaya teşebbüs edilenher türlü TAŞIMA ARACININ
 MÜSADERE EDİLEBİLMESİiçin AŞAĞIDAKİ KOŞULLARDAN BİRİNİNgerçekleşmesi gerekir:
 a)Kaçak eşyanın, suçun işlenmesini kolaylaştıracak veya fiilin ortaya çıkmasını engelleyecek şekilde özel olarak
@@ -420,6 +482,8 @@ sağlığı açısındanzararlı maddelerden olması.
 KARAR VERİLMESİ,
 • Sadece suç konusu eşya ile ilgili olarakMÜSADERE HÜKÜMLERİNİN UYGULANMASINA ENGEL TEŞKİL ETMEZ.
 KAİM DEĞER – Md.15
+> 🔥 **Çıkmış:** GM 2026/S15
+
 (1) Bu Kanunda tanımlanan suçlar dolayısıyla müsadere yaptırımının konusunu oluşturan eşyanın KAİM
 DEĞERİNDEN, Bu eşyanın GÜMRÜKLENMİŞ DEĞERİanlaşılır.
 TASFİYE – Md.16
@@ -449,6 +513,8 @@ Gümrük idaresince genel bütçenin ilgili tertibinden karşılanarak hak sahib
 (3) Elkonulan EŞYANIN İADESİNE KARAR VERİLMESİhalinde, bu kararların uygulanmasında yürürlükte olan gümrük
 ve dış ticaret mevzuatı uyarınca işlem yapılır.
 (4) Bu Kanunun uygulamasında TASFİYE, Tasfiye idaresi tarafındangümrük kanunu hükümlerine göre yapılır.
+> 🔥 **Çıkmış:** GMY 2021/S92
+
 KAÇAK AKARYAKITIN TASFİYESİ – Md.16/A
 (1) Bu Kanun uyarınca el konulan kaçak akaryakıttanTEKNİK DÜZENLEMELERE UYGUN OLANLAR,
 • İL ÖZEL İDARELERİ, il özel idaresi bulunmayan yerde YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIKLARI
@@ -465,6 +531,8 @@ BÜTÇESİNEgelir kaydedilir. (09.11.2022)
 (2) SAHİPSİZ olarak yakalanan kaçak akaryakıtın ulusal marker saha ölçüm sonucunun, Enerji Piyasası Düzenleme
 Kurumu tarafından belirlenen şart ve seviyede olmaması halinde bahse konu ürünler analizi yapılmaksızın
 TEKNİK DÜZENLEMELERE AYKIRI KABUL EDİLİRve tasfiye edilir.
+> 🔥 **Çıkmış:** GM 2024/S88
+
 (3) Numune analiz sonuçlarıTEKNİK DÜZENLEMELERE UYGUN OLMAYANkaçak akaryakıt,
 • İl özel idaresi veya yatırım izleme ve koordinasyon başkanlığı tarafından EN YAKIN RAFİNERİCİYE SATILIR.
 • Bu satışta ÜRÜNLERİN SATIŞ BEDELİ,
@@ -519,15 +587,25 @@ YETKİLİ MERCİLER – Md.17
 (1) Bu Kanun kapsamına giren suçlar dolayısıyla açılan davalar,
 • ADALET BAKANLIĞININ TEKLİFİ ÜZERİNE Hakimler ve Savcılar Yüksek Kurulunca belirlenen ASLİYE CEZA
 Mahkemelerindegörülür.
+> 🔥 **Çıkmış:** GM 2022/S31
+
 • Ancak bu suçlarla bağlantılı olarak RESMÎ BELGEDE SAHTECİLİK suçunun işlenmesi halinde, görevli
 mahkeme AĞIR CEZAMahkemesidir.
+> 🔥 **Çıkmış:** GMY 2022/S26
+
 DAVAYA KATILMA – Md.18
+> 🔥 **Çıkmış:** GM 2021/S46
+
 (1) Bu Kanunda tanımlanan suçlar dolayısıyla açılan davalarda MAHKEME, iddianamenin bir örneğiniilgili GÜMRÜK
 İDARESİNEde gönderir.
 • Başvurusu üzerine, ilgili GÜMRÜK İDARESİaçılan davayaKATILANolarak kabul edilir.
 KAÇAKÇILIĞI ÖNLEME, İZLEME VE ARAŞTIRMAKLA GÖREVLİ OLANLAR – Md.19
+> 🔥🔥 **Çıkmış:** GMY 2022/S25 · GMY 2023/S22
+
 • Mülkî amirler,
 NOT:
+> 🔥 **Çıkmış:** GMY 2021/S93
+
 • Gümrük müsteşarlığıpersoneli , Deniz Kuvvetleri Komutanlığı yok
 Kara Kuvvetleri Komutanlığı yok
 • Emniyet Genel Müdürlüğüpersoneli,
@@ -556,6 +634,8 @@ MALVARLIĞI DEĞERLERİNİ AKLAMA SUÇUNU İHBAR EDENLER hakkında da bu fıkra 
 (05.04.2023)
 TUTANAKLAR – Md.20
 (1) Kaçakçılık fiillerinin izlenmesine ilişkin tutanakların;
+> 🔥 **Çıkmış:** GMY 2021/S94
+
 a) Tarih, yer, düzenleyenlerin unvan ve isimleri, hâkim kararının tarih ve sayısı ile Cumhuriyet savcısının yazılı
 emri ile yapılması durumunda emrin tarih ve sayısını,
 b) Olay ve kanıtlarını, suç konusu eşya ve taşıma araçlarının ayrıntılı olarak türü, kapsamı, miktar ve nitelikleri ile
@@ -742,6 +822,8 @@ Altınsoy Gümrük Eğitim ve Danışmanlık Hizmetleri 362
 
 ## Sayfa 16
 
+> 🔥 **Çıkmış:** GMY 2021/S99
+
 KMK YÖNETMELİKLERİNDE YER ALAN TANIMLAR
 ELKONULAN EŞYA VE ALIKONULAN ELKONULAN AKARYAKITIN TESLİMİ, İKRAMİYE ÖDENMESİ
 TAŞITLARA İLİŞKİN UYGULAMA MUHAFAZASI, TASFİYESİ VE MASRAFLARA HAKKINDA YÖNETMELİK
@@ -846,6 +928,8 @@ TANIMLAR – Md.3
 AKARYAKIT: Benzin, gaz yağı, jet yakıtı, motorin, fuel-oil, sıvılaştırılmış petrol gazları, doğal gaz gibi akaryakıt
 ürünleri ile akaryakıt yerine kullanılan petrol türevleri ve bunların karışımları ile akaryakıt yerine kullanılan diğer
 ürünler,
+> 🔥 **Çıkmış:** GM 2021/S42
+
 ALIKOYMA: 5607 sayılı Kanunun 10.maddesinin 2.fıkrası uyarınca taşıtın alıkonulması,
 DEPOLAMA YERİ: 5607 sayılı Kanun uyarınca elkonulan eşya veya alıkonulan aracın muhafaza edildiği yerler,
 ELKOYMA: 5607 sayılı Kanunun 9.maddesi uyarınca yakalanan akaryakıta elkonulması,
@@ -877,6 +961,8 @@ tasfiye ile ilgili kuruma bildirilir.
 (2) GÜMRÜĞE TERK EDİLENveya TERK EDİLMİŞ SAYILANakaryakıt için NUMUNE ALINMAZ.
 • Ancak niteliğinden şüphe duyulan akaryakıtın cinsinin tespiti için Türk Standartları Enstitüsü tarafından
 belirlenen ilgili standartlarda belirtildiği şekilde numune alınarak analiz yaptırılabilir.
+> 🔥 **Çıkmış:** GM 2021/S47
+
 (3) NUMUNELER gümrük idaresince saklanır.
 • Saklama süresince, mahkemece yeniden analize sevki veya tedbir alınması istenmeyen numuneler için
 mahkemesinden numunelerin tasfiye edilmesi için karar istenir.
@@ -1080,6 +1166,8 @@ tespit edilemez
 (2) Satış bedeli ilgili il özel idaresinin veya yatırım izleme ve koordinasyon başkanlığının bütçesine gelir olarak
 kaydedilir.(18.01.2024)
 TEKNİK DÜZENLEMELERE UYGUN OLMAYAN AKARYAKITIN RAFİNERİLERE TESLİMİ – Md.18
+> 🔥 **Çıkmış:** GM 2021/S41
+
 (1) Numune analiz sonuçları TEKNİK DÜZENLEMELERE UYGUN OLMAYANkaçak akaryakıt,
 • İl özel idaresiveya yatırım izleme ve koordinasyon başkanlığıtarafındanEN YAKIN RAFİNERİCİYE SATILIR.
 • Bu kapsamdaki kaçak akaryakıt, numune analiz raporu ile birlikte rafinericiye teslim edilir.
@@ -1132,6 +1220,8 @@ SONUNDA OLUŞAN HAM PETROL/DEVİR MALİYET FİYATINDAN,
 Rafinericiye satış bedeli üzerinden hesaplanacak bedelden VERGİLER DÜŞÜLDÜKTEN SONRAkalan tutar, elkoyma
 tarihinden kararın kesinleştiği tarihe kadar geçen süre için KANUNİ FAİZ İLAVE EDİLEREK ilgili il özel idaresi veya
 yatırım izleme ve koordinasyon başkanlığıbütçesinden hak sahibine ödenir.
+> 🔥 **Çıkmış:** GMY 2021/S95
+
 YETKİ – Md.21
 (1) Bu Yönetmelik ile yapılan düzenlemelere ilişkin öngörülmeyen durumların ortaya çıkması halinde bunları
 inceleyip sonuçlandırmaya, konusuna göre TİCARETveİÇİŞLERİ BAKANLIKLARIyetkilidir.(18.01.2024)
@@ -1151,6 +1241,8 @@ TANIMLAR – Md.3
 • DENİZtaşıtlarında, TEKNE VE MAKİNE SİGORTASINA esas teşkil eden değeri;
 • SİGORTASIZ TAŞITLARile HAVA ve DEMİRYOLUtaşıtlarında ise PİYASA DEĞERİ,
 • ALIKOYMA: 5607 sayılı Kanunun 10. maddesinin ikinci fıkrası uyarınca taşıtın alıkonması,
+> 🔥 **Çıkmış:** GM 2021/S49
+
 • ALKOLLÜ İÇKİ: Etil alkol, metanol ve alkollü içkiler,
 • BAKANLIK: Ticaret Bakanlığı,
 • DEPOLAMA YERİ: 5607 sayılı Kanun uyarınca elkonulan eşya veya alıkonulan taşıtın muhafaza edildiği yerler,
@@ -1211,6 +1303,8 @@ benzer eşyanın üretimini yapan kamu kurum ve kuruluşlarına,
 e) GIDA MADDELERİ, GIDA TAKVİYELERİ, HAYVANSAL ÜRÜNLER, BİTKİ VE HAYVAN SAĞLIĞINA İLİŞKİN
 İLAÇLAR, SU ÜRÜNLERİ VE CANLI HAYVANLAR; Tarım ve Orman Bakanlığının ilgili birimlerine, uygun tesise
 sahip kamu kurum ve kuruluşlarına,
+> 🔥 **Çıkmış:** GM 2021/S50
+
 f) KIYMETLİ MADEN ve TAŞLAR ile TÜRK LİRASI BANKNOTLAR, DÖVİZ, EFEKTİF, SAHTE PARALAR; Türkiye
 Cumhuriyet Merkez Bankası şubelerineveya mal müdürlüklerine,
 g) KÜLTÜR veTABİAT VARLIKLARI; işlemleri tamamlandıktan sonra Kültür ve Turizm Bakanlığına bağlı müzelere,

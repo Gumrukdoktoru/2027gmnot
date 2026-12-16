@@ -111,10 +111,14 @@ Ekli "İthalat Rejimi Kararında Değişiklik Yapılmasına İlişkin Karar"ın 
 | MLZ | : Malezya |
 | ÖTDÜ | : Özel Teşvik Düzenlemelerinden Yararlanacak Ülkeler |
 | SNG | : Singapur Cumhuriyeti |
+> 🔥 **Çıkmış:** GM 2024/S40
+
 | TPS-OIC | : İslam Konferansı Teşkilatı Üyesi Devletler Arasında Tercihli Ticaret Sistemi Çerçeve Anlaşması ve Tercihli Tarife Düzenlemesi Protokolü (PRETAS) kapsamındaki ülkeler (Bahreyn Krallığı, Bangladeş Halk Cumhuriyeti, Birleşik Arap Emirlikleri, Fas Krallığı, İran İslam Cumhuriyeti, Katar Devleti, Kuveyt Devleti, Malezya, Pakistan İslam Cumhuriyeti, Suudi Arabistan Krallığı, Umman Sultanlığı ve Ürdün Haşimi Krallığı) |
 | VNZ | :Bolivarcı Venezuela Cumhuriyeti |
 
 **II SAYILI LİSTE (25-97. FASILLAR) SÜTUN BAŞLIKLARI KISALTMALARI**
+
+> 🔥 **Çıkmış:** GM 2024/S36
 
 | 1 | :AB Üyesi Ülkeler, EFTA Üyesi Ülkeler, Serbest Ticaret Anlaşması Ülkeleri: Arnavutluk, Bolivarcı Venezuela Cumhuriyeti, Büyük Britanya ve Kuzey İrlanda Birleşik Krallığı, Bosna-Hersek, Fas, Faroe Adaları, Filistin, Gürcistan, Güney Kore, İsrail, Karadağ, Kosova, Kuzey Makedonya Cumhuriyeti, Malezya, Mısır Arap Cumhuriyeti, Morityus, Moldova, Sırbistan, Singapur Cumhuriyeti, Şili, Tunus, |
 |---|---|
@@ -125,6 +129,8 @@ Ekli "İthalat Rejimi Kararında Değişiklik Yapılmasına İlişkin Karar"ın 
 | 5 | : Özel Teşvik Düzenlemelerinden Yararlanacak Ülkeler |
 | 6 | : Gelişme Yolundaki Ülkeler |
 | 7 | : Diğer Ülkeler |
+
+> 🔥 **Çıkmış:** GMY 2024/S31
 
 **VI SAYILI LİSTE (NİHAİ KULLANIM UYGULAMASI KAPSAMINDA İNDİRİMLİ GÜMRÜK VERGİSİNDEN FAYDALANACAK SİVİL HAVA TAŞITLARINDA KULLANILMAYA MAHSUS ÜRÜNLER)**
 

@@ -1208,6 +1208,8 @@ b) Özel bir gereksinmeyi karşılamak veya belirli bir işlevi yerine getirmek 
 
 c) Yeniden paketlemeye gerek kalmadan doğrudan kullanıcılara satış için uygun biçimde hazırlanmış halde olmalıdır (örneğin; kutu veya mahfaza içinde, aynı palet üzerinde vb. gibi).
 
+> 🔥 **Çıkmış:** GM 2021/S97
+
 2) Bu rehberde düzenlenen kurallar;
 
 a) ilgili pozisyon metinlerinde "set, takım vb." olarak tanımlanmış bulunmasından ötürü doğrudan GYK 1 ve 6 uyarınca sınıflandırılan setlere [örneğin, 6308.00 alt pozisyon metninde geçen "… müteşekkil takımlar (aksesuarıyla birlikte olsun olmasın)…", 8206 tarife pozisyon metninde geçen "…sofra takımları…", 9503.00.70 tarife alt pozisyon metninde geçen "Diğer oyuncaklar (takım veya set halinde olanlar)" vb.],
@@ -2628,6 +2630,8 @@ Bu nedenle "perakende olarak satılacak hale getirilmiş takım halinde bulunan 
 
 16.02 pozisyonunda sınıflandırılırılar.
 
+> 🔥 **Çıkmış:** GM 2021/S94
+
 (b)	Bir karton kutuya konulmuş olarak spagetti yemeği hazırlanmasında kullanılması amaçlanan pişirilmemiş bir spagetti paketi (l9.02 pozisyonu) küçük bir poşet rendelenmiş peynir (04.06 pozisyonu) ve küçük bir teneke domates sosu (21.03 pozisyonu) içeren takımlar
 
 19.02 pozisyonunda sınıflandırılır.
@@ -3041,6 +3045,8 @@ ifade eder.
 | Eşya, yaklaşık olarak 0,15 x 0,02 x 3,7 m ölçülerinde ahşap kompozit zemin kaplamasıdır. Eşyanın kompozisyonu %60 atık ahşap lifleri, %30 geri kazanılmış plastik (HDPE) ile toplamda %10 plastik olmayan katkılar, dolgu maddeleri, UV stabilizatörü ve pigmentlerden oluşur. Eşya, ekstrüzyon (sıkıştırma) metoduyla üretilmiştir ve 1,20 g/cm³ yoğunluklu olup, dikdörtgen şeklindedir. Eşyanın üst yüzeyi damarlı bir görünümde ve tekstürize edilmişken alt yüzeyi yivlidir. Ürünün yan taraflarında da boylu boyunca oluklar mevcuttur. Eşya, ahşap dolgulu olmasına karşın; katı, esnek olmayan plastikten ürün karakteristikleri taşımaktadır. Söz konusu yer kaplama malzemeleri, ahşaptan olan türlerine alternatif olarak, örneğin güverte, yürüyüş yolu vb. yapımında kullanılmaktadır. | 3918.90.00 | Sınıflandırma Genel Yorum Kuralları 1, 3(b) ve 6 ile 39.18 ve 3918.90.00 KN kodlarının lafzına istinaden yapılmıştır. Eşyada ahşap lifleri yalnızca dolgu malzemesi olarak bulunduğu, ahşap liflerini bir arada tutan plastik madde ise eşyaya esas özelliğini verdiğinden, ürünün ahşaptan eşya olarak 44. Fasılda sınıflandırılması düşünülmemiştir. Buna göre eşya, plastikten yer kaplaması olarak değerlendirilmiş ve 3918.90.00 KN kodunda sınıflandırılmıştır. |
 | Yaklaşık olarak 580 mm çapında, 3 mm kalınlığında, poliüretandan mamul 2 yüzeyi olan; bir yüzüne makineyle yiv açılmış olup, diğer yüzünde ise sökülebilir, plastikten bir tabaka (polimerik ped olarak bilinir) ile korunan yapışkan bir tabaka bulunan disk şeklinde eşya. Eşya silikon ve yarı iletken devre levhası üretim makineleri ile birlikte kullanılır. Söz konusu makinelerin değiş tokuş edilebilir parçalarının taşıyıcı başlığına monte edilen eşya, levhaları düzleştirmeye (planarise) veya parlatmaya yarar. | 3919.90.00 | Sınıflandırma Genel Yorum Kuralları 1 ve 6 ile 39.19 ve 3919.90.00 KN kodlarının lafzına istinaden yapılmıştır. Eşyanın yalnızca veya esas olarak yarı iletken levha üretimine mahsus makinelerin aksam/parçası olmaması nedeniyle 84.86 tarife pozisyonunda sınıflandırılması düşünülmemiştir. Eşyanın kendinden yapışkanlı ve tükenir bir kısım ihtiva ettiği dikkate alınarak, eşya 3919.90.00 KN kodunda sınıflandırılmıştır. |
 | Polietilenden yapılmış kapaklı ve yuvarlak formda plastik şişe. Ürünün yüksekliği yaklaşık 20 cm ve kapasitesi 0,5 litredir. Ürün bisikletlerin şişe koymak için yapılmış tutma yerine takılmak üzere tasarlanmıştır ve içeceklerin taşınmasında kullanılmaktadır. (*) (1) no.lu Resme bakınız. (*) Resimler yalnızca bilgi amaçlıdır. | 3923.30.10 | Sınıflandırma Genel Yorum Kuralları 1 ve 6 ile 39.23, 3923.30 ve 3923.30.10 KN kodlarının lafzına istinaden yapılmıştır. Ürün ayrılabilir içme kapları gibi başka elemanlarla birlikte bulunmayan sadece kapaklı plastik bir şişeden oluştuğundan ve içeceklerin taşınması için kullanıldığından sofra, mutfak veya diğer ev eşyası olarak 39.24 pozisyonunda değerlendirilmemiştir. Ürün içeceğin taşınması veya ambalajlanması amacıyla kullanıldığından 39.23 pozisyonunda sınıflandırılmıştır. |
+> 🔥 **Çıkmış:** GM 2022/S78
+
 | Plastikten (polipropilen) mamul, ölçü çizgileri konulmuş bebek mama şişesi. (biberon) Ürün yaklaşık 20 cm yüksekliğe ve 300 ml kapasiteye sahiptir. Bebek mama şişesinin silikon memesi ve koruyucusu bulunmaktadır. (*) (2) no.lu Resme bakınız. (*) Resimler yalnızca bilgi amaçlıdır. | 3924.10.00 | Sınıflandırma Genel Yorum Kuralları 1 ve 6 ile 39.24 ve 3924.10.00 KN kodlarının lafzına dayanılarak belirlenmiştir. Ürün bebekleri beslemek için kullanıldığından taşıma veya ambalajlama amaçlı olarak değerlendirilemez, kullanılamaz. Dolayısıyla 39.23 tarife pozisyonu değerlendirme dışıdır. Malzemeye bakılmaksızın bebeklerin mama şişeleri genellikle sofra ve mutfak ürünü olarak kabul edilmektedir. Sonuç olarak bu eşya, 3924.90.00 alt pozisyonunda değil, 3924.10.00 KN kodunda sınıflandırılmıştır. |
 | Nikel kaplama, plastikten mamul duş başlığı. Eşya bir adet geri döndürmez (çek) valf ile mücehhez olup, bu valf suyun akışını kontrol etmemekte, yalnızca suyun geri tepmesini önlemektedir. Ürün esnek bir hortum ile musluğa bağlanır ve suyun duş başlığının ağzından akışını musluk düzenler. | 3924.90.00 | Sınıflandırma Genel Yorum Kuralları 1 ve 6 ile 39.24 ve 3924.90.00 KN kodlarının lafzına istinaden yapılmıştır. Eşya bitmiş duş başlığı olduğundan 84.81 tarife pozisyonunda valf vb. eşya olarak sınıflandırılması düşünülmemiştir. Eşyanın püskürtmeye, dağıtmaya yönelik bir mekanizması bulunmadığından, 84.24 tarife pozisyonunda sıvıları püskürtmeye, dağıtmaya veya pülverize etmeye mahsus mekanik cihazlar arasında da sınıflandırılmamıştır. Su duş başlığından, başlığın bağlı olduğu musluktan geldiği haliyle akmaktadır. Bu sebeplerle eşya, mamul olduğu maddeye göre 39. Fasılda sınıflandırılmıştır. Eşya; plastiklerden banyo küvetleri, duşlar, evyeler, lavabolar, bideler, alafranga tuvaletler, oturaklar veya su depoları gibi bir yere sabitlenen nitelikte eşyadan olmadığından 39.22 tarife pozisyonunda hijyenik eşya olarak sınıflandırılmamıştır. Sonuç olarak eşya, plastikten hijyen veya tuvalet eşyası olarak 39.24 tarife pozisyonunda sınıflandırılmıştır. |
 | Nikel kaplama, plastikten mamul duş başlığı. Eşyanın geri dönüşsüz (çek) valfi veya su jeti mekanizması bulunmamaktadır. Ürün esnek bir hortum ile musluğa bağlanır ve suyun duş başlığının ağzından akışını musluk düzenler. | 3924.90.00 | Sınıflandırma Genel Yorum Kuralları 1 ve 6 ile 39.24 ve 3924.90.00 KN kodlarının lafzına istinaden yapılmıştır. Eşyanın püskürtmeye, dağıtmaya yönelik bir mekanizması bulunmadığından, 84.24 tarife pozisyonunda sıvıları püskürtmeye, dağıtmaya veya pülverize etmeye mahsus mekanik cihazlar arasında da sınıflandırılmamıştır. Su duş başlığından, başlığın bağlı olduğu musluktan geldiği haliyle akmaktadır. Bu sebeplerle eşya, mamul olduğu maddeye göre 39. Fasılda sınıflandırılmıştır. Eşya; plastiklerden banyo küvetleri, duşlar, evyeler, lavabolar, bideler, alafranga tuvaletler, oturaklar veya su depoları gibi bir yere sabitlenen nitelikte eşyadan olmadığından 39.22 tarife pozisyonunda hijyenik eşya olarak sınıflandırılmamıştır. Sonuç olarak eşya plastikten hijyen veya tuvalet eşyası olarak 39.24 tarife pozisyonunda sınıflandırılmıştır. |
@@ -5655,9 +5661,13 @@ e) Savaş, deprem, sel, salgın hastalık, kıtlık ve benzeri afet durumlarınd
 
 **İhracat destekleri **
 
+> 🔥 **Çıkmış:** GM 2026/S4
+
 **MADDE 6 -** (1) Bedelsiz ihracata konu mal, ihracatta uygulanan desteklerden yararlandırılmaz.
 
 **Standart ve teknik uygulamalar **
+
+> 🔥 **Çıkmış:** GM 2022/S40
 
 **MADDE 7 -** (1) Bu Tebliğ kapsamında yapılacak bedelsiz ihracat, standartlar ve ürünlere ilişkin teknik mevzuat hükümlerine tabi değildir.
 
@@ -5829,9 +5839,13 @@ e) Belge süresi sonu: Belge süresi bitiminin rastladığı ayın son gününü
 
 f) Dahilde işleme izin belgesi: İhraç amacıyla gümrük muafiyetli ithalata ve/veya yurt içi alımlara imkan sağlayan Bakanlıkça düzenlenen belgeyi,
 
+> 🔥 **Çıkmış:** GMY 2023/S56
+
 g) Dahilde işleme izni: İhraç amacıyla gümrük muafiyetli ithalata imkan sağlayan ve gümrük idaresince verilen izni,
 
 ğ) Değişmemiş eşya: İşlem görmemiş ithal eşyasını,
+
+> 🔥 **Çıkmış:** GMY 2025/S57
 
 h) Döviz kullanım oranı: Dahilde işleme izin belgesi/dahilde işleme izni kapsamındaki CIF ithal (yurt içi alımlar hariç) tutarının FOB ihraç tutarına (ikincil işlem görmüş ürünün serbest dolaşıma giriş rejimi hükümlerine göre ithalatının yapılması halinde bu ürünün gümrük kıymeti dahil) olan yüzde oranını,* (15.10.2010 tarih ve 27730 sayılı R.G. İhracat 2010/13 tebliğ ile değişik)*
 
@@ -5877,6 +5891,8 @@ aa) Onaylanmış kişi statü belgesi: Gümrük mevzuatı çerçevesinde Bakanl�
 
 bb) Önceden ihracat: İthal eşyasının şartlı muafiyet sisteminde ithal edilmesinden önce, eşdeğer eşyadan elde edilmiş işlem görmüş ürünün ihraç edilmesini,
 
+> 🔥 **Çıkmış:** GM 2026/S6
+
 cc) Önceden ithalat: İşlem görmüş ürünün ihracından önce bu ürünün elde edilmesinde kullanılacak eşyanın ithalini,
 
 çç) Pan-Avrupa Menşe kümülasyonu: Avrupa'da, aynı menşe kurallarını havi Serbest Ticaret Anlaşmaları ile birbirlerine bağlanmış ülkeler arasında oluşturulan ve taraf ülkeler menşeli eşya kullanılarak elde edilen işlem görmüş ürünün Kümülasyona tabi bir diğer ülkeye tercihli rejim kapsamında ithaline imkan sağlayan ticaret sistemini,
@@ -5921,6 +5937,8 @@ ifade eder.
 
 **Dahilde işleme tedbirleri**
 
+> 🔥 **Çıkmış:** GMY 2025/S54
+
 **MADDE 4 -** (1) Dahilde işleme tedbirleri:
 
 I- Şartlı Muafiyet Sistemi,
@@ -5932,6 +5950,8 @@ oluşur.
 **I-Şartlı muafiyet sistemi**
 
 **Şartlı muafiyetin kapsamı **
+
+> 🔥 **Çıkmış:** GMY 2025/S58
 
 **MADDE 5 -** (1) Şartlı muafiyet sistemi; dahilde işleme izin belgesi/dahilde işleme izni kapsamında ihracı taahhüt edilen işlem görmüş ürünün elde edilmesinde kullanılan (belge/izin sahibi firma ve/veya yan sanayici firma tarafından) ve serbest dolaşımda bulunmayan hammadde, yardımcı madde (katalizör olarak kullanılanlar dahil), yarı mamul, mamul ile değişmemiş eşya, ambalaj ve işletme malzemesinin, Türkiye Gümrük Bölgesinde (serbest bölgeler hariç) yerleşik firmalarca, ticaret politikası önlemlerine tabi tutulmaksızın, vergisi teminata bağlanmak suretiyle bedelli ve/veya bedelsiz ithal edilmesi ve ihracat taahhüdünün gerçekleşmesini müteakip, alınan teminatın iade edilmesidir.
 
@@ -6097,6 +6117,8 @@ b) Kıymetli maden ve taşların,  Türk Parası Kıymetini Koruma Hakkında Kar
 
 c) Eşyanın korunması, görünüş ya da satış kalitesinin iyileştirilmesi, yeniden dağıtım veya yeniden satış için hazırlanmasına yönelik işlemler,
 
+> 🔥 **Çıkmış:** GMY 2025/S59
+
 ç) Eşyanın montajı, kurulması, diğer eşyayla birleştirilmesi, bir araya getirilmesi veya ihraç edilecek eşyanın tamamlanması dahil olmak üzere işçiliğe tabi tutulması,
 
 d) Eşyanın yenilenmesi ve düzenli hale getirilmesi dahil olmak üzere tamir edilmesi veya boyanması, * de atıf yapılmıştır)*
@@ -6215,6 +6237,8 @@ aranmaz.* **(15.10.2010 tarih ve 27730 sayılı R.G. İhracat 2010/13 tebliğ il
 
 **MADDE 20 -** (1) Dahilde işleme izin belgesinin/dahilde işleme izninin süresi sektörüne göre azami 12 (oniki) aya kadar tespit edilebilir.
 
+> 🔥 **Çıkmış:** GM 2026/S10
+
 (2) Ancak, gemi inşaa, komple tesis v.b. ile üretim süreci 12 (oniki) ayı aşan ürünler ve savunma sanayi alanına giren ürünlerin ihracına ilişkin düzenlenen belgenin/iznin süresi, proje süresi kadar tespit edilebilir.
 
 (3) Sürenin başlangıcı, dahilde işleme izin belgesinin/dahilde işleme izninin tarihidir. Süre sonu ise, belge/izin süresi (ek süre, haklı ve mücbir sebep ile fevkalade hallere ilişkin süreler dahil) bitiminin rastladığı ayın son günüdür.
@@ -6281,6 +6305,8 @@ müracaat etmeleri gerekir.* (25.07.2007 tarih ve 26593 sayılı R.G. - İhracat
 
 a) Deprem, sel, don, fırtına, kasırga vb. tabii afetler ve yangın (Çevre ve Şehircilik Bakanlığı, Gıda, Tarım ve Hayvancılık Bakanlığı il müdürlükleri, itfaiye müdürlükleri veya ilgili diğer kurumlardan alınacak yazı ile),
 
+> 🔥 **Çıkmış:** GMY 2024/S53
+
 b) Ülkemiz veya ithalatçı ülkede; devletçe konulan yasaklar, harp ve abluka hali veya genel salgın hastalık (ilgili kamu kurumundan alınacak yazı ile),* (14.09.2022 / 31953 sayılı R.G. 2022/6 Tebliğ ile değişik)*
 
 c) Yükümlü firmanın faaliyetinin kamu otoritelerince kısıtlanması, durdurulması veya firmaya el konulması (İlgili kamu kurumundan alınacak yazı ile),
@@ -6298,6 +6324,8 @@ e) Grev ve lokavt (İl çalışma müdürlüklerinden alınacak yazı ile).
 **MADDE 26 -** (1) Firmaların mücbir sebep ile fevkalade hallerden yararlanabilmesi için;
 
 a) Dahilde işleme izin belgesi ile ilgili olarak, en geç belge süresi sonundan itibaren 3 (üç) ay içerisinde elektronik ortamda Bakanlığa,* **(09.10.2013 tarihli ve 28790 sayılı R.G. İhracat 2013/6 Tebliğ ile değişik)*
+
+> 🔥 **Çıkmış:** GM 2024/S66
 
 b) Dahilde işleme izni ile ilgili olarak, izne ilişkin ithalat beyannamesi bilgisi, tevsik edici bilgi ve belgelerle birlikte en geç izin süresi sonundan itibaren 2 (iki) ay içerisinde ilgili gümrük idaresine,
 
@@ -6335,7 +6363,11 @@ b) Belge/izin sahibi firmanın üretim tesisinin kullanılamaz hale gelmesi duru
 
 **MADDE 28 -** (1) İhracatın gerçekleştirilmesi, dahilde işleme izin belgesinde/dahilde işleme izninde ihracı taahhüt edilen işlem görmüş ürünün, bu Tebliğ ile ihracat rejimi ve gümrük mevzuatı hükümleri çerçevesinde Türkiye Gümrük Bölgesi dışına veya serbest bölgelere ihraç edilmesidir.
 
+> 🔥 **Çıkmış:** GM 2026/S5
+
 (2) Ancak, birinci fıkra hükmüne istinaden şartlı muafiyet sistemi çerçevesinde belge/izin süresi içerisinde serbest bölgelere gerçekleştirilen ihracata konu eşyanın en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde; serbest bölgelerden başka bir ülkeye satışının yapıldığının, Yatırım Teşvik Belgesi veya bir başka belge/izin kapsamında Türkiye Gümrük Bölgesine ithalatının yapıldığının, serbest bölgelerde bulunan tesislerin yapımında kullanıldığının, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanıldığının, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapıldığının, serbest bölgelerden gümrüksüz satış mağazalarına satışının yapıldığının veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapıldığının tevsiki kaydıyla, belge/izin ihracat taahhüdü kapatılır.
+
+> 🔥 **Çıkmış:** GM 2026/S5
 
 (3) Ayrıca, birinci fıkra hükmüne istinaden geri ödeme sistemi çerçevesinde belge/izin süresi içerisinde serbest bölgelere gerçekleştirilen ihracata konu eşyanın en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde; serbest bölgelerden başka bir ülkeye satışının yapıldığının (bu Tebliğin 11, 12 ve 13 üncü maddesi hükümleri çerçevesinde), serbest bölgelerde bulunan tesislerin yapımında kullanıldığının, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanıldığının, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapıldığının, serbest bölgelerden gümrüksüz satış mağazalarına satışının yapıldığının veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapıldığının tevsiki kaydıyla, belge/izin ihracat taahhüdü kapatılır.
 
@@ -6455,7 +6487,11 @@ b) 1/2007 sayılı Türkiye-AT Ortaklık Konseyi Kararı kapsamı dışında ger
 
 (5) Şartlı muafiyet sistemi kapsamında, işlem görmüş ürünlerin A.TR dolaşım belgesi eşliğinde veya menşe ispat belgeleri eşliğinde Avrupa Topluluğuna üye ülkelere ihracatında; işlem görmüş ürünün elde edilmesinde kullanılan üçüncü ülke menşeli hammadde, yardımcı madde, yarı mamul, mamul ile değişmemiş eşyaya ilişkin verginin aynı ithal eşyası için Toplulukta uygulanan vergiden yüksek olması halinde, tarım ürünleri ile 1/95 sayılı Avrupa Topluluğu-Türkiye Ortaklık Konseyi Kararı kapsamı ürünler hariç olmak üzere, Toplulukta uygulanan vergi ödenir.* (30.05.2008 tarihli ve 26891 sayılı R.G. İhracat 2008/4 Tebliğ ile değişik)*
 
+> 🔥 **Çıkmış:** GM 2022/S42
+
 (6) Şartlı muafiyet sistemi kapsamında serbest bölgelere gerçekleştirilen ihracata konu eşyanın en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde; serbest bölgelerden A.TR dolaşım belgesi eşliğinde Avrupa Topluluğuna üye ülkelere veya menşe ispat belgeleri eşliğinde Avrupa Topluluğuna üye ülkelere, Pan-Avrupa Menşe Kümülasyonuna taraf ülkelere, Pan-Avrupa-Akdeniz Menşe Kümülasyonuna taraf ülkelere veya Serbest Ticaret Anlaşması imzalanmış bir ülkeye satışı halinde; birinci, ikinci, üçüncü, dördüncü ve beşinci fıkralardaki hükümler çerçevesinde telafi edici verginin tahsili aranır.
+
+> 🔥🔥 **Çıkmış:** GM 2025/S63 · GM 2026/S7 · GMY 2024/S54
 
 (7) Bu madde hükmü çerçevesinde ödenmesi gereken vergi, serbest bölgelerden gerçekleştirilen satışlar dahil ihracata ilişkin gümrük beyannamesinin tescil tarihindeki Türkiye Cumhuriyet Merkez Bankası döviz satış kuru ve bu tarihte ithalat rejiminde belirtilen gümrük vergisi ve varsa toplu konut fonu üzerinden hesaplanarak ihracat esnasında ödenir. Ancak, belge kapsamında önceden ihracat işleminden sonra ithalat yapılması durumunda, bu vergi serbest bölgelerden gerçekleştirilen satışlar dahil önceden ihracata ilişkin gümrük beyannamesinin tescil tarihindeki Türkiye Cumhuriyet Merkez Bankası döviz satış kuru ve bu tarihte ithalat rejiminde belirtilen gümrük vergisi ve varsa toplu konut fonu üzerinden hesaplanarak, önceden ihracata tekabül eden ithalatın yapılması esnasında ödenir. Tahsil edilen telafi edici vergi bütçeye irat kaydedilir.
 
@@ -6534,6 +6570,8 @@ sunmaları zorunludur.
 (5) Şartlı muafiyet sistemi çerçevesindeki dahilde işleme izin belgesi/dahilde işleme izni kapsamında, A.TR dolaşım belgesi eşliğinde Avrupa Topluluğuna üye ülkelere veya menşe ispat belgeleri eşliğinde Avrupa Topluluğuna üye ülkelere, Pan-Avrupa Menşe Kümülasyonuna taraf ülkelere, Pan-Avrupa-Akdeniz Menşe Kümülasyonuna taraf ülkelere veya Serbest Ticaret Anlaşması imzalanmış bir ülkeye işlem görmüş ürünün ihraç edilmesi halinde, bu ürünün elde edilmesinde kullanılan eşyaya ilişkin varsa telafi edici verginin bu Tebliğin  maddesi hükmü çerçevesinde her bir ihracata ilişkin gümrük beyannamesi bazında ödendiğine dair makbuzun tevsiki aranır. Belge/izin kapsamında ödenen telafi edici vergiye ait makbuz üzerine, ihracatçı birlikleri genel sekreterliklerince/gümrük idaresince belge/izin kapsamında kullanılan tutar belirtilmek suretiyle meşruhat düşülür. Telafi edici verginin fazla ödendiği ihracata ilişkin gümrük beyannameleri ile telafi edici verginin eksik ödendiği ihracata ilişkin gümrük beyannamelerinin birlikte bulunduğu durumlarda; eksik ödenen ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri dikkate alınarak hesaplanan telafi edici vergiye ilişkin kısmın, 4458 sayılı Gümrük Kanununun  inci maddesi saklı kalmak kaydıyla, fazla ödenen telafi edici vergiye ilişkin kısımdan düşülmesi suretiyle belge/izin taahhüt kapatma işlemi tekemmül ettirilir. Belge ihracat taahhüdünün kapatılması için yapılacak müracaat sırasında ibraz edilen ve ek-8'deki telafi edici vergi tablosunda yer alan bilgilerin ilgili ihracatçı birlikleri genel sekreterliğince doğruluğu kontrol edilir. Belge kapsamındaki mahsup işleminde; ilgili firma tarafından mahsup işlemine ilişkin hesaplamalara  yer alan telafi edici vergi tablosunda yer verilmiş olması kaydıyla, tescil tarihi itibarıyla telafi edici verginin fazla ödendiği gümrük beyannamesinin telafi edici verginin eksik ödendiği gümrük beyannamesinden önceki tarihli olması durumunda, telafi edici verginin eksik ödendiği gümrük beyannamesinin tescil tarihi esas alınır; telafi edici verginin eksik ödendiği gümrük beyannamesinin telafi edici verginin fazla ödendiği gümrük beyannamesinden önceki tarihli olması durumunda ise, telafi edici verginin fazla ödendiği gümrük beyannamesinin tescil tarihi esas alınır ve eksik ödenen telafi edici vergiye ilişkin kısım 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri dikkate alınarak hesaplanır. Ancak, belge sahibi firma tarafından talep edilmesi halinde, belge kapsamında ihracat taahhüt kapatma işleminde kullanılmak istenilen ve tescil tarihi itibarıyla, telafi edici verginin eksik yatırıldığı tespit edilen en son tarihli ihracata ilişkin gümrük beyannamesinin tescil tarihi, mahsup işleminde esas alınabilir. Mahsup işlemini müteakip halen ödenmesi gereken telafi edici verginin bulunduğu durumda, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri dikkate alınarak hesaplanan telafi edici vergiye ilişkin eksik kısmın ilgili gümrük beyannamesi itibarıyla yatırıldığına ilişkin bilgi ve belgelerin tevsiki kaydıyla belge taahhüt kapatma işlemi tekemmül ettirilir.* (24.12.2008 tarih ve 27090 sayılı R.G. İhracat 2008/15 ile değişik)*
 
 (6) Şartlı muafiyet sistemi çerçevesindeki dahilde işleme izin belgesi/dahilde işleme izni kapsamında, ihracatın A.TR dolaşım belgesi eşliğinde Topluluk üyesi ülkelere yapılması durumunda, işlem görmüş ürünlerin elde edilmesinde kullanılan eşyaya ilişkin ithal lisansı (kota) ve/veya gözetim belgeleri bu Tebliğin 32 nci maddesi hükmü çerçevesinde aranır. Aksine bir durumun izin kapsamında tespiti halinde, gümrük idaresince gümrük mevzuatı çerçevesinde işlem yapılır; belge kapsamında tespiti halinde ise bu durum, gümrük idaresince gümrük mevzuatı çerçevesinde değerlendirilmesini teminen, ihracatçı birlikleri genel sekreterlikleri tarafından taahhüt kapatma yazısında belirtilir.
+
+> 🔥 **Çıkmış:** GM 2026/S2
 
 (7) Şartlı muafiyet sistemi çerçevesinde dahilde işleme izin belgesi/dahilde işleme izni kapsamında ithal edilen eşya, asıl işlem görmüş ürün ve/veya ithal edildiği şekliyle belge/izin süresi içerisinde, ticaret politikası önlemlerinin uygulanması, eşyanın gümrük idaresince yerinde tespiti (eşyanın muayenesine ilişkin gümrük mevzuatı hükümleri saklı kalmak kaydıyla, bu Tebliğin 9 uncu maddesinin birinci fıkrasının (a) ve (b) bentlerinde sayılan koşulları haiz firmaların eşyaları hariç olmak üzere), eşyanın ithali için öngörülen dış ticarette teknik düzenlemeler ve standardizasyon mevzuatı dahil diğer işlemlerin tamamlanması ve kanunen ödenmesi gereken vergilerin tahsili kaydıyla 4458 sayılı Gümrük Kanununun 114 üncü maddesinin birinci fıkrası ile 207 nci maddesi hükmüne göre serbest dolaşıma girebilir. Bu durumda serbest dolaşıma giren eşyaya tekabül eden ihracatın gerçekleşmesi aranmaz.* (02.05.2018 tarihli, 30409 Mükerrer Sayılı R.G. İhracat 2018/1 Tebliğ ile değişik. *
 
@@ -6617,7 +6655,11 @@ ilgili firmaya iade edilir.
 
 (2) Bu Tebliğin 32 nci maddesi hükmü saklı kalmak kaydıyla, şartlı muafiyet sistemi çerçevesinde dahilde işleme izin belgesi/dahilde işleme izni kapsamında ithal edilen ancak belge/izin süresi içerisinde işlem görmüş ürün olarak belge/izin şartlarına uygun şekilde Türkiye Gümrük Bölgesi dışına ihracatı gerçekleştirilemeyen veya serbest bölgelere ihraç edildiği halde en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde serbest bölgelerden başka bir ülkeye satışı yapılmayan ithal eşyasına ilişkin alınmayan vergi, bu Tebliğin 45 inci maddesi hükmüne göre tahsil edilir.
 
+> 🔥 **Çıkmış:** GM 2026/S5
+
 (3) Ancak, ikinci fıkra hükmü çerçevesinde serbest bölgelere gerçekleştirilen ihracata konu eşyanın en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde; serbest bölgelerden Yatırım Teşvik Belgesi veya bir başka belge/izin kapsamında Türkiye Gümrük Bölgesine ithalatının yapıldığının, serbest bölgelerde bulunan tesislerin yapımında kullanıldığının, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanıldığının, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapıldığının, serbest bölgelerden gümrüksüz satış mağazalarına satışının yapıldığının veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapıldığının tevsik edilmesi hallerinde, bu Tebliğin 45 inci maddesi hükmü uygulanmaz.
+
+> 🔥 **Çıkmış:** GM 2026/S5
 
 (4) Geri ödeme sistemi kapsamında ithal edilen ancak belge/izin süresi içerisinde işlem görmüş ürün olarak belge şartlarına uygun şekilde Türkiye Gümrük Bölgesi dışına veya serbest bölgelere (serbest bölgelere gerçekleştirilen ihracata konu eşyanın en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde; serbest bölgelerden başka bir ülkeye satışının yapıldığının (bu Tebliğin 11, 12 ve 13 üncü maddeleri çerçevesinde), serbest bölgelerde bulunan tesislerin yapımında kullanıldığının, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanıldığının, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapıldığının, serbest bölgelerden gümrüksüz satış mağazalarına satışının yapıldığının veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapıldığının tevsik edilememesi halinde) ihracatı gerçekleştirilemeyen ithal eşyasına ilişkin alınan vergi iade edilmez.
 
@@ -6641,6 +6683,8 @@ ilgili firmaya iade edilir.
 
 **MADDE 45 -***(02.05.2018 tarihli, 30409 Mükerrer Sayılı R.G. İhracat 2018/1 Tebliğ ile değişik * (1) Dahilde işleme tedbirlerini, dahilde işleme rejimi ve belgede/izinde belirtilen esas ve şartlara uygun olarak yerine getirmeyenlerden;
 
+> 🔥 **Çıkmış:** GM 2024/S68
+
 a) Şartlı muafiyet sistemi kapsamında ithal edilen ve Türkiye Gümrük Bölgesi dışına veya serbest bölgelere ihracatı gerçekleştirilmeyen eşyanın ithali esnasında alınmayan vergi,
 
 b) Şartlı muafiyet sistemi kapsamında ithal edilen ve serbest bölgelere gerçekleştirilen ihracata konu eşyanın, belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde başka bir ülkeye satışının yapılmaması, Yatırım Teşvik Belgesi veya bir başka belge/izin kapsamında Türkiye Gümrük Bölgesine ithalatının yapılmaması, serbest bölgelerde bulunan tesislerin yapımında kullanılmaması, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanılmaması, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapılmaması, serbest bölgelerden gümrük hattı dışı eşya satış mağazalarına satışının yapılmaması veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapılmaması durumunda, bu kapsamdaki ithalat esnasında alınmayan vergi,
@@ -6656,6 +6700,8 @@ e) Geri ödeme sistemi çerçevesinde düzenlenen belge/izin kapsamında A.TR do
 f) Dahilde işleme izin belgesinin/dahilde işleme izninin iptal edilmesi halinde, belge/izin kapsamında varsa alınmayan vergi,
 
 g) Dahilde işleme izin belgesi/dahilde işleme izni kapsamında ithal edilen eşyanın ihraç edilen işlem görmüş ürünün bünyesinde kullanıldığına ilişkin şartların yerine getirildiğinin Bakanlıkça belirlenen şekilde tevsik edilememesi ve bu şartların yerine getirildiğinin belge için İhracat Genel Müdürlüğünce bu maddenin altıncı fıkrasında belirlenen, izin için Gümrükler Genel Müdürlüğünce belirlenen diğer şekillerde de tevsik edilememesi halinde eşyanın ithalinde alınmayan vergi,
+
+> 🔥 **Çıkmış:** GM 2026/S8
 
 ithal tarihi itibarıyla 4458 sayılı Gümrük Kanunu ile 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre tahsil edilir. Ayrıca, ithal edilen ve süresi içerisinde ihracatı gerçekleştirilmeyen eşya için 4458 sayılı Gümrük Kanununun 238 inci maddesi hükmü çerçevesinde müeyyide uygulanır. Dahilde işleme izin belgesinin ihracat taahhüdünün müeyyideli olarak kapatılmasına ilişkin yazıda, bu maddenin hangi fıkrası ve bendine istinaden müeyyide uygulanacağına ilişkin bilgiye, ayrıca tespit edilmesi halinde müeyyide uygulanması öngörülen ithal eşyasının, ithal edildiği şekliyle ve/veya işlem görmüş ürün olarak ihraç edildiğine, serbest dolaşıma sokulduğuna, gümrük gözetiminde imha edildiğine, gümrüğe terk edildiğine ya da mahrece iade edildiğine yönelik bilgiye de yer verilir.
 
@@ -7312,6 +7358,8 @@ Mülga 1; (11) İhracat taahhüdü kapatılan dahilde işleme izin belgeleri, Ba
 
 **MADDE 45 -** (1) *(01.10.2014 tarihli, 29136 sayılı R.G. İhracat 2014/5 Tebliğ ile değişik)* Dahilde işleme tedbirlerini, dahilde işleme rejiminde ve belgede/izinde belirtilen esas ve şartlara uygun olarak yerine getirmeyenlerden;
 
+> 🔥 **Çıkmış:** GM 2024/S68
+
 a) Şartlı muafiyet sistemi kapsamında ithal edilen ve Türkiye Gümrük Bölgesi dışına veya serbest bölgelere ihracatı gerçekleştirilmeyen eşyanın ithali esnasında alınmayan vergi,
 
 b) Şartlı muafiyet sistemi kapsamında ithal edilen ve serbest bölgelere gerçekleştirilen ihracata konu eşyanın en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde; serbest bölgelerden başka bir ülkeye satışının yapılmaması, Yatırım Teşvik Belgesi veya bir başka belge/izin kapsamında Türkiye Gümrük Bölgesine ithalatının yapılmaması, serbest bölgelerde bulunan tesislerin yapımında kullanılmaması, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanılmaması, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapılmaması, serbest bölgelerden gümrüksüz satış mağazalarına satışının yapılmaması veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapılmaması durumunda, bu kapsamdaki ithalat esnasında alınmayan vergi,
@@ -7719,6 +7767,8 @@ f) "Dökme olmayan eşya" deyimi levha, kangal, profil, kütük, firkete, her t�
 a) Dökme eşyanın,
 
 b) Getirildiği mahalde bulunan geçici depolama yeri ve antrepoya konulamayacak ağırlıkta ve hacimdeki dökme olmayan eşya veya konulması halinde boşaltılması ve teslimi sırasında gümrük idaresi, işletici ve yükümlü açısından külfet doğurabilecek ağırlıkta ve hacimde ya da kırılabilir, telef ve zayi olabilir nitelikte dökme olmayan eşyayla boşaltılması ve taşınması özel düzenekli araç ve taşıt gerektiren eşyanın,*(31.12.2002 tarihli, 24980 sayılı R.G. ile yayımlanan Gümrük İşleri Seri No 23 Tebliğ ile değişik)*
+
+> 🔥 **Çıkmış:** GM 2026/S12
 
 c) Getirildiği mahalde konulmasına ve korunmasına yönelik özel düzenek ve yapı bulunmayan petrol ürünleri ile yanıcı, parlayıcı ve patlayıcı, yanmayı artırıcı, tehlikeli ve zararlı kimyasal maddeler ile gıda maddelerinin,
 
@@ -8856,14 +8906,20 @@ Yatırım Teşvik Belgesi Sayısı:
 | MADDE | YASAL DAYANAK |
 | 1-Kültür ve tabiat varlıkları (Eski eserler) | 23/07/1983 tarih ve 18113 sayılı Resmi Gazete'de yayımlanmış bulunan 2863 sayılı 'Kültür ve Tabiat Varlıklarını Koruma Kanunu' |
 | 2-Hint keneviri | 24/06/1933 tarih ve 2435 sayılı Resmi Gazete'de yayımlanmış bulunan 2313 sayılı 'Uyuşturucu Maddelerin Murakabesi Hakkında Kanun' |
+> 🔥 **Çıkmış:** GM 2022/S35
+
 | 3-Tütün tohumu ve fidesi | 04/12/2002 tarih ve 24956 sayılı Resmi Gazete'de yayımlanmış bulunan 'Tütün Üretimi, Üretici Tütünlerinin Pazarlanması, İç ve Dış Ticareti, Denetimi ve Tütün Eksperliği ile İlgili Usul ve Esaslar Hakkında Yönetmelik' |
 | 4-İhracı ön izne bağlı mallar listesinde yer alan türler hariç bütün av ve yaban hayvanları (canlı ve cansız olarak ve tanınabilir en küçük parçaları ile bunlardan mamul konfeksiyon) | 13/4/1990 tarih ve 20491 sayılı Resmi Gazete'de yayımlanmış bulunan 08/03/1990 tarih ve 90/234 sayılı Bakanlar Kurulu Kararı |
 | 5-Ceviz, dut, kiraz, armut, erik, porsuk, dışbudak, karaağaç ve ıhlamur adlı ağaç türlerinin kütük, tomruk, kereste, kalas ve taslak olarak ihracı İhr.044 Tasarruflu Yazılar 1 2 | 11/05/1974 tarih ve 14883 sayılı Resmi Gazete'de yayımlanmış bulunan 24/4/1974 tarih ve 7/8186 sayılı Bakanlar Kurulu Kararı |
 | 6-Doğadan toplanan doğal çiçek soğanları 004 | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
+> 🔥 **Çıkmış:** GM 2026/S48
+
 | 7- Odun (10.11.2010 tarih ve 27755 sayılı R.G. İhracat 2010/16 ile değişik) | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
 | 8-Sığla (liquidambar orientalis) | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
 | 9-Yalankoz (pterocarya carpinifolia) | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
 | 10-Datça hurması (Phoenix the ophrasti crenter) | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
+> 🔥 **Çıkmış:** GM 2021/S54
+
 | 11-Zeytin (tescili yapılmış ve Milli Çeşit Listesi'nde yayımlanmış olan çeşitlerinin yurt içinde sertifikalandırılmış olanları hariç), incir (tescili yapılmış ve Milli Çeşit Listesi'nde yayımlanmış olan çeşitlerinin yurt içinde sertifikalandırılmış olanları hariç), fındık, antep fıstığı, asma (sultani çekirdeksiz) fidanları (17.05.2011 tarihli ve 27937 sayılı R.G. İhracat 2011/8 Tebliğ ile değişik) | 06/01/1996 tarihli ve 22515 sayılı Resmî Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
 | 12- Salep (toz, tablet ve her türlü formda) (19.09.2009 / 27354 sayılı R.G. Düzeltme ile eklenmiştir) 2018/49 | 06/01/1996 tarih ve 22515 sayılı Resmî Gazete'de yayımlanmış bulunan İhracat Rejimi Kararı |
 
@@ -8875,6 +8931,8 @@ Yatırım Teşvik Belgesi Sayısı:
 |---|---|---|
 | MADDE | İZNİ VEREN KURUM | YASAL DAYANAK |
 | 1-Kontrole Tabi Tutulacak Harp Araç ve Gereçleri ile Silah, Mühimmat ve Bunlara Ait Yedek Parçalar, Askeri Patlayıcı Maddeler, Bunlara Ait Teknolojiler Transit Geçişi ve Yeniden İhracatı hakkında CK 2026-11068 Genelgeler 1 Tasarruflu Yazılar 1 | Milli Savunma Bakanlığı | 03/07/2004 tarih ve 25511 sayılı Resmi Gazete'de yayımlanmış bulunan 5201 sayılı 'Harp Araç ve Gereçleri ile Silah, Mühimmat ve Patlayıcı Madde Üreten Sanayi Kuruluşlarının Denetimi Hakkında Kanun'un 4üncü maddesi gereği her yıl revize edilerek Resmi Gazete'de yayımlanan 'Kontrole Tabi Tutulacak Harp Araç ve Gereçleri ile Silah, Mühimmat ve Bunlara Ait Yedek Parçalar, Askeri Patlayıcı Maddeler, Bunlara Ait Teknolojilere İlişkin Liste' |
+> 🔥 **Çıkmış:** GM 2025/S61
+
 | 2-Afyon ve haşhaş kellesi Genelgeler 1 2 | Sağlık Bakanlığı | 24/06/1933 tarih ve 2435 sayılı Resmi Gazete'de yayımlanmış bulunan 2313 sayılı 'Uyuşturucu Maddelerin Murakabesi Hakkında Kanun' PcGK Not: Afyon ve haşhaş ithalatı/ihracatı hakkında 3298 s.k. ve yönetmelik de bulunmaktadır. |
 | 3-Uyuşturucu maddeler ve 1972 tarihli Protokolle değiştirilen 1961 tarihli Uyuşturucu Maddeler Tek Sözleşmesi, 1971 tarihli Psikotrop Maddelere İlişkin Sözleşme ve 1988 tarihli Uyuşturucu ve Psikotrop Maddelerin Yasadışı Trafiğinin Önlenmesine İlişkin Birleşmiş Milletler Sözleşmesi kapsamındaki mallar. | Sağlık Bakanlığı Genelgeler 1 2 T.Yazılar 1 2 3 | 24/06/1933 tarih ve 2435 sayılı Resmi Gazete'de yayımlanmış bulunan 2313 sayılı 'Uyuşturucu Maddelerin Murakabesi Hakkında Kanun' ve 1972 tarihli Protokolle değiştirilen 1961 tarihli 'Uyuşturucu Maddeler Tek Sözleşmesi', 1971 tarihli 'Psikotrop Maddelere İlişkin Sözleşme' ve 1988 tarihli 'Uyuşturucu ve Psikotrop Maddelerin Yasadışı Trafiğinin Önlenmesine İlişkin Birleşmiş Milletler Sözleşmesi' |
 | 4-Tehlikeli Atıkların Sınırlarötesi Taşınımının ve Bertarafının Kontrolüne İlişkin Basel Sözleşmesi Kapsamındaki mallar Tasarruflu Yazılar 1 Genelgeler 1 | Çevre ve Orman Bakanlığı | 15/5/1994 tarih ve 21935 sayılı Resmi Gazete'de yayımlanmış bulunan 07/03/1994 tarih ve 94/5419 sayılı Bakanlar Kurulu Kararı ile onaylanmış 'Tehlikeli Atıkların Sınırlarötesi Taşınımının ve Bertarafının Kontrolüne İlişkin Basel Sözleşmesi' |
@@ -8981,14 +9039,20 @@ Yatırım Teşvik Belgesi Sayısı:
 | MADDE | YASAL DAYANAK |
 | 1-Kültür ve tabiat varlıkları (Eski eserler) | 23/07/1983 tarih ve 18113 sayılı Resmi Gazete'de yayımlanmış bulunan 2863 sayılı 'Kültür ve Tabiat Varlıklarını Koruma Kanunu' |
 | 2-Hint keneviri | 24/06/1933 tarih ve 2435 sayılı Resmi Gazete'de yayımlanmış bulunan 2313 sayılı 'Uyuşturucu Maddelerin Murakabesi Hakkında Kanun' |
+> 🔥 **Çıkmış:** GM 2022/S35
+
 | 3-Tütün tohumu ve fidesi | 04/12/2002 tarih ve 24956 sayılı Resmi Gazete'de yayımlanmış bulunan 'Tütün Üretimi, Üretici Tütünlerinin Pazarlanması, İç ve Dış Ticareti, Denetimi ve Tütün Eksperliği ile İlgili Usul ve Esaslar Hakkında Yönetmelik' |
 | 4-İhracı ön izne bağlı mallar listesinde yer alan türler hariç bütün av ve yaban hayvanları (canlı ve cansız olarak ve tanınabilir en küçük parçaları ile bunlardan mamul konfeksiyon) | 13/4/1990 tarih ve 20491 sayılı Resmi Gazete'de yayımlanmış bulunan 08/03/1990 tarih ve 90/234 sayılı Bakanlar Kurulu Kararı |
 | 5-Ceviz, dut, kiraz, armut, erik, porsuk, dışbudak, karaağaç ve ıhlamur adlı ağaç türlerinin kütük, tomruk, kereste, kalas ve taslak olarak ihracı İhr.044 Tasarruflu Yazılar 1 2 | 11/05/1974 tarih ve 14883 sayılı Resmi Gazete'de yayımlanmış bulunan 24/4/1974 tarih ve 7/8186 sayılı Bakanlar Kurulu Kararı |
 | 6-Doğadan toplanan doğal çiçek soğanları 004 | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
+> 🔥 **Çıkmış:** GM 2026/S48
+
 | 7- Odun (10.11.2010 tarih ve 27755 sayılı R.G. İhracat 2010/16 ile değişik) | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
 | 8-Sığla (liquidambar orientalis) | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
 | 9-Yalankoz (pterocarya carpinifolia) | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
 | 10-Datça hurması (Phoenix the ophrasti crenter) | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
+> 🔥 **Çıkmış:** GM 2021/S54
+
 | 11-Zeytin (tescili yapılmış ve Milli Çeşit Listesi'nde yayımlanmış olan çeşitlerinin yurt içinde sertifikalandırılmış olanları hariç), incir (tescili yapılmış ve Milli Çeşit Listesi'nde yayımlanmış olan çeşitlerinin yurt içinde sertifikalandırılmış olanları hariç), fındık, antep fıstığı, asma (sultani çekirdeksiz) fidanları (17.05.2011 tarihli ve 27937 sayılı R.G. İhracat 2011/8 Tebliğ ile değişik) | 06/01/1996 tarihli ve 22515 sayılı Resmî Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
 | 12- Salep (toz, tablet ve her türlü formda) (19.09.2009 / 27354 sayılı R.G. Düzeltme ile eklenmiştir) 2018/49 | 06/01/1996 tarih ve 22515 sayılı Resmî Gazete'de yayımlanmış bulunan İhracat Rejimi Kararı |
 
@@ -9000,6 +9064,8 @@ Yatırım Teşvik Belgesi Sayısı:
 |---|---|---|
 | MADDE | İZNİ VEREN KURUM | YASAL DAYANAK |
 | 1-Kontrole Tabi Tutulacak Harp Araç ve Gereçleri ile Silah, Mühimmat ve Bunlara Ait Yedek Parçalar, Askeri Patlayıcı Maddeler, Bunlara Ait Teknolojiler Transit Geçişi ve Yeniden İhracatı hakkında CK 2026-11068 Genelgeler 1 Tasarruflu Yazılar 1 | Milli Savunma Bakanlığı | 03/07/2004 tarih ve 25511 sayılı Resmi Gazete'de yayımlanmış bulunan 5201 sayılı 'Harp Araç ve Gereçleri ile Silah, Mühimmat ve Patlayıcı Madde Üreten Sanayi Kuruluşlarının Denetimi Hakkında Kanun'un 4üncü maddesi gereği her yıl revize edilerek Resmi Gazete'de yayımlanan 'Kontrole Tabi Tutulacak Harp Araç ve Gereçleri ile Silah, Mühimmat ve Bunlara Ait Yedek Parçalar, Askeri Patlayıcı Maddeler, Bunlara Ait Teknolojilere İlişkin Liste' |
+> 🔥 **Çıkmış:** GM 2025/S61
+
 | 2-Afyon ve haşhaş kellesi Genelgeler 1 2 | Sağlık Bakanlığı | 24/06/1933 tarih ve 2435 sayılı Resmi Gazete'de yayımlanmış bulunan 2313 sayılı 'Uyuşturucu Maddelerin Murakabesi Hakkında Kanun' PcGK Not: Afyon ve haşhaş ithalatı/ihracatı hakkında 3298 s.k. ve yönetmelik de bulunmaktadır. |
 | 3-Uyuşturucu maddeler ve 1972 tarihli Protokolle değiştirilen 1961 tarihli Uyuşturucu Maddeler Tek Sözleşmesi, 1971 tarihli Psikotrop Maddelere İlişkin Sözleşme ve 1988 tarihli Uyuşturucu ve Psikotrop Maddelerin Yasadışı Trafiğinin Önlenmesine İlişkin Birleşmiş Milletler Sözleşmesi kapsamındaki mallar. | Sağlık Bakanlığı Genelgeler 1 2 T.Yazılar 1 2 3 | 24/06/1933 tarih ve 2435 sayılı Resmi Gazete'de yayımlanmış bulunan 2313 sayılı 'Uyuşturucu Maddelerin Murakabesi Hakkında Kanun' ve 1972 tarihli Protokolle değiştirilen 1961 tarihli 'Uyuşturucu Maddeler Tek Sözleşmesi', 1971 tarihli 'Psikotrop Maddelere İlişkin Sözleşme' ve 1988 tarihli 'Uyuşturucu ve Psikotrop Maddelerin Yasadışı Trafiğinin Önlenmesine İlişkin Birleşmiş Milletler Sözleşmesi' |
 | 4-Tehlikeli Atıkların Sınırlarötesi Taşınımının ve Bertarafının Kontrolüne İlişkin Basel Sözleşmesi Kapsamındaki mallar Tasarruflu Yazılar 1 Genelgeler 1 | Çevre ve Orman Bakanlığı | 15/5/1994 tarih ve 21935 sayılı Resmi Gazete'de yayımlanmış bulunan 07/03/1994 tarih ve 94/5419 sayılı Bakanlar Kurulu Kararı ile onaylanmış 'Tehlikeli Atıkların Sınırlarötesi Taşınımının ve Bertarafının Kontrolüne İlişkin Basel Sözleşmesi' |
@@ -9478,6 +9544,8 @@ Buna göre, (II) sayılı listede yer alan bir malın, G.T.İ.P. numarasının v
 
 **1. İthalat **
 
+> 🔥 **Çıkmış:** GM 2023/S59
+
 Özel Tüketim vergisi Kanununun 2 nci maddesinin (1) numaralı fıkrasının (a) bendinde, verginin konusuna giren malların Türkiye Cumhuriyeti Gümrük Bölgesine girişi "ithalat" olarak tanımlanmıştır.
 
 Bu kapsamda, 27/10/1999 tarihli ve 4458 sayılı Gümrük Kanununun6 geçici ithalat ve hariçte işleme rejimleri ile geri gelen eşyaya ilişkin hükümleri uyarınca Türkiye Cumhuriyeti Gümrük Bölgesine giren mallar da ithal edilmiş sayılır.
@@ -9487,6 +9555,8 @@ Bu kapsamda, 27/10/1999 tarihli ve 4458 sayılı Gümrük Kanununun6 geçici ith
 Özel Tüketim vergisi Kanununa ekli (II) sayılı listede yer alan mallardan kayıt ve tescile tabi olanlarda verginin konusuna giren işlem, bunların ilk iktisabıdır.
 
 Kanunun 2 nci maddesinin (1) numaralı fıkrasının (b) bendine göre "ilk iktisap", (II) sayılı listedeki mallardan Türkiye'de kayıt ve tescil edilmemiş olanların, kullanılmak üzere ithali veya motorlu araç ticareti yapanlardan ya da müzayede yoluyla satışını gerçekleştirenlerden iktisabını, motorlu araç ticareti yapanlar tarafından kullanılmaya başlanmasını, aktife alınmasını veya adlarına kayıt ve tescil ettirilmesini ifade eder.
+
+> 🔥🔥 **Çıkmış:** GM 2022/S53 · GM 2023/S78
 
 Bu çerçevede ilk iktisap, Türkiye'de henüz kayıt ve tescil edilmemiş taşıtların iktisabı ile ilgili bir kavram olup, kapsama giren taşıtların müzayede yoluyla veya motorlu araç ticareti yapanlardan kullanılmak ve/veya kayıt ve tescil ettirilmek üzere edinilmesidir. Taşıtların kullanılmak üzere ithalatı da ilk iktisaptır. Bu taşıtların getirildiği ülkede kayıt ve tescile tabi tutulmuş veya kullanılmış olması, ithalatı sırasında vergi uygulanmasını engellemez. Ancak taşıtların motorlu araç ticareti yapanlarca satılmak üzere ithal edilmesi halinde bu safhada vergi uygulanmaz.
 
@@ -11996,6 +12066,8 @@ Buna göre, (III) sayılı listede yer alan bir malın, G.T.İ.P. numarasının 
 
 **1. İthalat **
 
+> 🔥 **Çıkmış:** GM 2023/S59
+
 Özel Tüketim Vergisi Kanununun 2 nci maddesinin (1) numaralı fıkrasının (a) bendinde, verginin konusuna giren malların Türkiye Cumhuriyeti Gümrük Bölgesine girişi "ithalat" olarak tanımlanmıştır.
 
 Bu kapsamda, 27/10/1999 tarihli ve  sayılı Gümrük Kanununun2 geçici ithalat ve hariçte işleme rejimleri ile geri gelen eşyaya ilişkin hükümleri uyarınca Türkiye Cumhuriyeti Gümrük Bölgesine giren mallar da ithal edilmiş sayılır.
@@ -12465,6 +12537,8 @@ oluşmaktadır.
 a) (A) cetvelindeki mallardan, 2203.00 G.T.İ.P. numaralı mallar için bir litredeki her bir alkol derecesi, 22.04, 22.05 (2205.10.90.00.12 hariç) ve 2206.00 G.T.İ.P. numaralı mallar için her bir litre, diğer mallar için içerdiği alkolün her bir litresi itibarıyla,
 
 b) (B) cetvelindeki mallar için asgari maktu vergi tutarının perakende satışa sunulan sigaraların ve makaronların birim ambalajı içinde yer alan her bir sigara veya her bir makaron, diğer tütün mamullerinin birim ambalajı içindeki mamulün her bir gramı itibarıyla, maktu vergi tutarının ise 20 adet sigaradan, 50 adet makarondan veya 50 gram tütünden oluşan birim ambalaj itibarıyla (birim ambalajların farklı adet veya gramdan oluşması halinde vergi tutarının, anılan adet veya grama göre oranlanarak),
+
+> 🔥 **Çıkmış:** GM 2022/S93
 
 •	 (5) numaralı fıkrasında, (III) sayılı listenin (A) cetvelindeki mallar için asgari maktu vergi tutarlarına göre hesaplanacak vergi tutarından az olmamak üzere, yalnızca nispi vergi; (B) cetvelindeki mallar için maktu vergi ile birlikte, asgari maktu vergi tutarına göre hesaplanacak vergi tutarından az olmamak üzere nispi vergi
 
@@ -13080,11 +13154,15 @@ I- MÜKELLEFİYET
 
 Özel Tüketim Vergisi Kanununun 1 inci maddesinin (1) numaralı fıkrası uyarınca, bu Kanuna ekli (IV) sayılı listede yer alan malların ithali veya imal edenler tarafından teslimi ile ÖTV uygulanmadan önce müzayede yoluyla satışı bir defaya mahsus olmak üzere ÖTV'ye tabidir.
 
+> 🔥 **Çıkmış:** GM 2025/S9
+
 ÖTV, konusuna giren her mal için bir kez uygulandığından, (IV) sayılı listedeki malların vergi uygulandıktan sonraki el değiştirmeleri vergiye tabi değildir. Örneğin, (IV) sayılı liste kapsamındaki saç spreyinin, imalatçısı tarafından pazarlama şirketine teslimi ÖTV'ye tabidir. Ancak, pazarlama şirketinin ve sonraki safhaların perakende veya toptan teslimi aşamalarında ÖTV aranmaz.
 
 (IV) sayılı liste kapsamındaki mallardan daha önce ÖTV'ye tabi tutulmamış olanların, mahkeme satış memurlukları ve icra daireleri dâhil olmak üzere, resmî veya özel kuruluşlarca müzayede yoluyla satışı ÖTV'ye tabidir. Ancak, daha önce ÖTV uygulanmış malların müzayede yoluyla satışlarında ÖTV uygulanmaz. Örneğin, televizyon imalatçısının, ürettiği ve stoklarında bulunan televizyonlarının icra yoluyla satılması halinde, bu satış vergiye tabidir. Bununla birlikte, bu mükellefin ÖTV'sini ödeyerek ithal ettiği televizyonların icra yoluyla satılması halinde, ÖTV uygulanmaz.
 
 **2. (IV) Sayılı Listenin Kapsamı**
+
+> 🔥🔥 **Çıkmış:** GM 2023/S60 · GM 2024/S16
 
 Özel Tüketim Vergisi Kanununa ekli (IV) sayılı listede, genel itibarıyla, havyar ve havyar yerine kullanılan ürünler, kozmetik ürünleri, kürkler ve kürkten giyim eşyası, muzır neşriyat, sofra, mutfak, tuvalet, yazıhane, ev tezyinatı ve benzeri işler için bazı cam eşyalar, manikür ve pedikür takım ve aletleri, altın veya gümüş kaplama kaşık, çatal ve kaşık-çatal takımları, klimalar, ısıtıcılar, beyaz eşyalar, elektrik motorlu araçların motorunu çalıştırmaya mahsus araç pilleri, küçük ev aletleri, cep telefonu, telsiz-telefon cihazları, mikrofon, hoparlör, kulaklık, amplifikatörler, ses kayıt ve çalma cihazları, televizyon, projektör, kamera, ses ve görüntü cihazları, infrared ile çalışan uzaktan kumanda cihazı, inci ve kıymetli taşlardan mamul saat kayışları, tabancalar ve diğer ateşli silahlar ile sürgülü silahlar, kristal avizeler, bazı oyun eşyaları, hayvansal maddelerden süs eşyaları gibi mallar yer almaktadır.
 
@@ -13113,6 +13191,8 @@ Buna göre, (IV) sayılı listede yer alan bir malın, G.T.İ.P. numarasının v
 Özel Tüketim Vergisi Kanununun 2 nci maddesinde yer alan tanımlardan, (IV) sayılı liste uygulamasına ilişkin olanlara yönelik açıklamalar aşağıdadır.
 
 **1. İthalat**
+
+> 🔥 **Çıkmış:** GM 2023/S59
 
 Özel Tüketim Vergisi Kanununun 2 nci maddesinin (1) numaralı fıkrasının (a) bendinde, verginin konusuna giren malların Türkiye Cumhuriyeti Gümrük Bölgesine girişi "ithalat" olarak tanımlanmıştır.
 
@@ -15906,6 +15986,8 @@ Bu uygulama kapsamında düzenlenmiş olan dağıtım izin belgelerinin şartlar
 
 *Tasarruflu **Yazılar***	**
 
+> 🔥 **Çıkmış:** GM 2025/S7
+
 Özel Tüketim Vergisi Kanununa ekli (I) sayılı listenin (A) cetvelinde yer alan 2710.12.31.00.00 G.T.İ.P. numaralı uçak benzini, 2710.12.70.00.00 G.T.İ.P. numaralı benzin tipi jet yakıtı ve 2710.19.21.00.00 G.T.İ.P. numaralı jet yakıtı (kerosen) isimli hava yakıtları olarak bilinen malların ÖTV tutarları son olarak adı geçen Kanunda birimi itibariyle 2,5000 TL/Litre olarak belirlenmiştir. *(07.04.2018 tarih ve 30384 sayılı R.G. ÖTV I Sayılı Genel Tebliği Seri No 3 ile değişik)*
 
 Bununla birlikte, Özel Tüketim Vergisi Kanununun yürürlüğe girdiği 1/8/2002 tarihinden günümüze kadar bahsi geçen yakıtlar için bu Kanunda belirtilen vergi tutarları, söz konusu Kanunun 12 nci maddesinin (2) numaralı fıkrasının (a) bendinin Bakanlar Kuruluna vermiş olduğu yetki kapsamında yayımlanan Bakanlar Kurulu Kararları ile sıfır olarak uygulanmaktadır.* (07.04.2018 tarih ve 30384 sayılı R.G. ÖTV I Sayılı Genel Tebliği Seri No 3 ile değişik)*
@@ -18340,6 +18422,8 @@ c) T.C. kimlik numarası/Vergi kimlik numarası veya cep telefonu numarası bulu
 
 **MADDE 13-** (1) Basitleştirilmiş gümrük beyannamesi kapsamında ihraç edilmiş eşyanın tamamen veya kısmen geri gelmesi halinde 10 uncu maddenin yedinci fıkrasında bahsi geçen ağırlık ve kıymet sınırlamaları dâhilinde işlem yapılır.
 
+> 🔥 **Çıkmış:** GM 2026/S19
+
 (2) İhraç edildikten sonra geri gelen eşyanın gümrük vergilerinden muaf olarak serbest dolaşıma girebilmesi için ihracat nedeniyle yararlanılan hak ve menfaat varsa bunların iade edildiğini gösteren belgenin gümrük müdürlüğüne ibrazı gerekir. İhracat nedeniyle katma değer vergisi ve özel tüketim vergisi iadesinden veya istisnasından yararlanan eşyanın katma değer vergisi ve özel tüketim vergisi tahsil edilir.
 
 (3) Gönderinin yanlışlıkla Türkiye'ye gelmesi halinde yurt dışı edilmesine,  gereken gönderinin geldiği ülkeye gitmesine operatörün beyanı doğrultusunda izin verilir.
@@ -19996,6 +20080,8 @@ Ekli "Dahilde İşleme Rejimi Kararı"nın yürürlüğe konulması; Yüksek Pla
 
 **Amaç**
 
+> 🔥 **Çıkmış:** GMY 2022/S97
+
 **Madde 1-** Bu Karar; Dünya piyasa fiyatlarında hammadde temin etmek suretiyle ihracatı artırmak, ihraç ürünlerine uluslararası piyasalarda rekabet gücü kazandırmak, ihraç pazarlarını geliştirmek ve ihraç ürünlerini çeşitlendirmek amacıyla hazırlanmıştır.
 
 **Kapsam**
@@ -20310,7 +20396,11 @@ Mücbir sebep ile fevkalade haller nedeniyle; dahilde işleme izin belgesi/dahil
 
 **MADDE 13 - ***(23.09.2006 Tarihli 26298 Sayılı R.G. - 2006/10866 s.BKK ile değişik. Mülga Madde **)*** **(1) İhracatın gerçekleştirilmesi, dahilde işleme izin belgesinde/dahilde işleme izninde ihracı taahhüt edilen işlem görmüş ürünün, bu Karar ile ihracat rejimi ve gümrük mevzuatı hükümleri çerçevesinde Türkiye Gümrük Bölgesi dışına veya serbest bölgelere ihraç edilmesidir.
 
+> 🔥 **Çıkmış:** GM 2026/S5
+
 (2) Ancak, birinci fıkra hükmüne istinaden şartlı muafiyet sistemi çerçevesinde belge/izin süresi içerisinde serbest bölgelere gerçekleştirilen ihracata konu eşyanın, belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde serbest bölgelerden başka bir ülkeye satışının yapıldığının, Yatırım Teşvik Belgesi veya bir başka belge/izin kapsamında Türkiye Gümrük Bölgesine ithalatının yapıldığının, serbest bölgelerde bulunan tesislerin yapımında kullanıldığının, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanıldığının, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapıldığının, serbest bölgelerden gümrük hattı dışı eşya satış mağazalarına satışının yapıldığının veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapıldığının tevsiki kaydıyla, belge/izin ihracat taahhüdü kapatılır.
+
+> 🔥 **Çıkmış:** GM 2026/S5
 
 (3) Ayrıca, birinci fıkra hükmüne istinaden geri ödeme sistemi çerçevesinde belge/izin süresi içerisinde serbest bölgelere gerçekleştirilen ihracata konu eşyanın, belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde serbest bölgelerden başka bir ülkeye satışının yapıldığının (bu Kararın 8 inci maddesi hükümleri çerçevesinde), serbest bölgelerde bulunan tesislerin yapımında kullanıldığının, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanıldığının, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapıldığının, serbest bölgelerden gümrük hattı dışı eşya satış mağazalarına satışının yapıldığının veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapıldığının tevsiki kaydıyla, belge/izin ihracat taahhüdü kapatılır.
 
@@ -20347,6 +20437,8 @@ Ancak, dahilde işleme izin belgesi/dahilde işleme izni kapsamında A.TR dolaş
 (5) Şartlı muafiyet sistemi kapsamında, işlem görmüş ürünlerin A.TR dolaşım belgesi eşliğinde veya menşe ispat belgeleri eşliğinde Avrupa Topluluğuna üye ülkelere ihracatında; işlem görmüş ürünün elde edilmesinde kullanılan üçüncü ülke menşeli hammadde, yardımcı madde, yarı mamul, mamul ile değişmemiş eşyaya ilişkin verginin aynı ithal eşyası için Toplulukta uygulanan vergiden yüksek olması halinde, tarım ürünleri ile 1/95 sayılı Avrupa Topluluğu-Türkiye Ortaklık Konseyi Kararı kapsamı ürünler hariç olmak üzere, Toplulukta uygulanan vergi ödenir.* **(08.04.2008 tarihli, 26841 sayılı R.G. - 2008/13417 s.BKK ile değişik)*
 
 (6) Şartlı muafiyet sistemi kapsamında serbest bölgelere gerçekleştirilen ihracata konu eşyanın belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde serbest bölgelerden A.TR dolaşım belgesi eşliğinde Avrupa Topluluğuna üye ülkelere veya menşe ispat belgeleri eşliğinde Avrupa Topluluğuna üye ülkelere, Pan-Avrupa Menşe Kümülasyonuna taraf ülkelere, Pan-Avrupa-Akdeniz Menşe Kümülasyonuna taraf ülkelere veya Serbest Ticaret Anlaşması imzalanmış bir ülkeye satışı halinde; birinci, ikinci, üçüncü, dördüncü ve beşinci fıkralardaki hükümler çerçevesinde telafi edici verginin tahsili aranır.
+
+> 🔥🔥 **Çıkmış:** GM 2025/S63 · GM 2026/S7 · GMY 2024/S54
 
 (7) Bu madde hükmü çerçevesinde ödenmesi gereken vergi, serbest bölgelerden gerçekleştirilen satışlar dahil ihracata ilişkin gümrük beyannamesinin tescil tarihindeki Türkiye Cumhuriyet Merkez Bankası döviz satış kuru ve bu tarihte ithalat rejiminde belirtilen gümrük vergisi ve varsa toplu konut fonu üzerinden hesaplanarak ihracat esnasında ödenir. Ancak, belge kapsamında önceden ihracat işleminden sonra ithalat yapılması durumunda, bu vergi serbest bölgelerden gerçekleştirilen satışlar dahil önceden ihracata ilişkin gümrük beyannamesinin tescil tarihindeki Türkiye Cumhuriyet Merkez Bankası döviz satış kuru ve bu tarihte ithalat rejiminde belirtilen gümrük vergisi ve varsa toplu konut fonu üzerinden hesaplanarak, önceden ihracata tekabül eden ithalatın yapılması esnasında ödenir. Tahsil edilen telafi edici vergi bütçeye irat kaydedilir.
 
@@ -20404,7 +20496,11 @@ Dahilde işleme izin belgesi sahibi firmalar, kendilerine tebliğ edilen taahhü
 
 **İhracatın Gerçekleştirilmemesi **
 
+> 🔥 **Çıkmış:** GM 2026/S5
+
 **MADDE 20 - ***(23.09.2006 Tarihli 26298 Sayılı R.G. - 2006/10866 s.BKK ile değişik. Mülga **)*** **(1) Bu Kararın 15 inci maddesi hükümleri saklı kalmak kaydıyla, şartlı muafiyet sistemi kapsamında ithal edilen ancak belge/izin süresi içerisinde işlem görmüş ürün olarak belge/izin şartlarına uygun şekilde Türkiye Gümrük Bölgesi dışına veya serbest bölgelere (belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde serbest bölgelerden başka bir ülkeye satışının yapıldığının, Yatırım Teşvik Belgesi veya bir başka belge/izin kapsamında Türkiye Gümrük Bölgesine ithalatının yapıldığının, serbest bölgelerde bulunan tesislerin yapımında kullanıldığının, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanıldığının, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapıldığının, serbest bölgelerden gümrük hattı dışı eşya satış mağazalarına satışının yapıldığının veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapıldığının tevsik edilememesi halinde) ihracatı gerçekleştirilemeyen ithal eşyasına ilişkin olarak  madde hükümleri uygulanır. *(16.08.2025 / 32988 R.G. ** s.CK. Geçici **)*
+
+> 🔥 **Çıkmış:** GM 2026/S5
 
 (2) Geri ödeme sistemi kapsamında ithal edilen ancak belge/izin süresi içerisinde işlem görmüş ürün olarak belge/izin şartlarına uygun şekilde Türkiye Gümrük Bölgesi dışına veya serbest bölgelere (belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde serbest bölgelerden başka bir ülkeye satışının yapıldığının (bu Kararın 8 inci maddesi hükümleri çerçevesinde), serbest bölgelerde bulunan tesislerin yapımında kullanıldığının, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanıldığının, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapıldığının, serbest bölgelerden gümrük hattı dışı eşya satış mağazalarına satışının yapıldığının veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapıldığının tevsik edilememesi halinde) ihracatı gerçekleştirilemeyen ithal eşyasına ilişkin alınan vergi iade edilmez.
 
@@ -20426,6 +20522,8 @@ Dahilde işleme izin belgesi sahibi firmalar, kendilerine tebliğ edilen taahhü
 
 **MADDE 22-** *(26.11.2017 tarih ve 30252 sayılı R.G. 2017/10973 s.BKK ile değişik **Mülga** **)* Dahilde işleme tedbirlerini, dahilde işleme rejimi ve belgede/izinde belirtilen esas ve şartlara uygun olarak yerine getirmeyenlerden;
 
+> 🔥 **Çıkmış:** GM 2024/S68
+
 a) Şartlı muafiyet sistemi kapsamında ithal edilen ve Türkiye Gümrük Bölgesi dışına veya serbest bölgelere ihracatı gerçekleştirilmeyen eşyanın ithali esnasında alınmayan vergi,
 
 b) Şartlı muafiyet sistemi kapsamında ithal edilen ve serbest bölgelere gerçekleştirilen ihracata konu eşyanın, belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde başka bir ülkeye satışının yapılmaması, Yatırım Teşvik Belgesi veya bir başka belge/izin kapsamında Türkiye Gümrük Bölgesine ithalatının yapılmaması, serbest bölgelerde bulunan tesislerin yapımında kullanılmaması, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanılmaması, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapılmaması, serbest bölgelerden gümrük hattı dışı eşya satış mağazalarına satışının yapılmaması veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapılmaması durumunda, bu kapsamdaki ithalat esnasında alınmayan vergi,
@@ -20443,6 +20541,8 @@ f) Dahilde işleme izin belgesinin/dahilde işleme izninin iptal edilmesi halind
 g) Belge/izin kapsamında ithal edilen eşyanın ihraç edilen işlem görmüş ürünün bünyesinde kullanıldığına ilişkin şartların yerine getirildiğinin Bakanlıkça belirlenen şekilde tevsik edilememesi ve bu şartların yerine getirildiğinin Bakanlıkça belirlenecek diğer şekillerde de tevsik edilememesi halinde eşyanın ithalinde alınmayan vergi,
 
 ğ) İhraç edilen ürün bünyesinde taahhüt edilenden daha az ithal ürün kullanılması nedeniyle gerçeği yansıtmadığı tespit edilen gümrük beyannamesi kapsamında ihracı gerçekleşmediği tespit edilen ithal eşyasına ilişkin alınmayan vergi, *(16.08.2025 / 32988 R.G. ** s.CK ile eklenmiştir. Geçici **)*
+
+> 🔥 **Çıkmış:** GM 2026/S8
 
 ithal tarihi itibarıyla 4458 sayılı Gümrük Kanunu ile 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre tahsil edilir. Ayrıca, ithal edilen ve süresi içerisinde ihracatı gerçekleştirilmeyen eşya için 4458 sayılı Gümrük Kanununun 238 inci maddesi hükmü çerçevesinde müeyyide uygulanır.
 
@@ -20724,6 +20824,8 @@ MADDE 29 - (1) Bu Karar hükümlerini Ticaret Bakanı yürütür.* *
 
 ***MADDE 22 - ****(23.09.2006 Tarihli 26298 Sayılı R.G. 2006/10866 s.BKK ile değişik.)**** ****(1) Dahilde işleme tedbirlerini, dahilde işleme rejimi ve belgede/izinde belirtilen esas ve şartlara uygun olarak yerine getirmeyenlerden; *
 
+> 🔥 **Çıkmış:** GM 2024/S68
+
 *a) Şartlı muafiyet sistemi kapsamında ithal edilen ve Türkiye Gümrük Bölgesi dışına veya serbest bölgelere ihracatı gerçekleştirilmeyen eşyanın ithali esnasında alınmayan vergi,*
 
 *b) **Şartlı muafiyet sistemi kapsamında ithal edilen ve serbest bölgelere gerçekleştirilen ihracata konu eşyanın, belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde başka bir ülkeye satışının yapılmaması, Yatırım Teşvik Belgesi veya bir başka belge/izin kapsamında Türkiye Gümrük Bölgesine ithalatının yapılmaması, serbest bölgelerde bulunan tesislerin yapımında kullanılmaması, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa **kayıtlı eşya veya bunların parçası olarak kullanılmaması, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapılmaması, serbest bölgelerden gümrük hattı dışı eşya satış mağazalarına satışının yapılmaması veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapılmaması durumunda, bu kapsamdaki ithalat esnasında alınmayan vergi,*
@@ -20987,6 +21089,8 @@ ifade eder.
 **VERGİ, RESİM VE HARÇ İSTİSNASI**
 
 # Vergi, Resim ve Harç İstisnasının Kapsamı
+
+> 🔥 **Çıkmış:** GM 2024/S20
 
 **Madde 4-** İhracat, ihracat sayılan satış ve teslimler, döviz kazandırıcı hizmet ve faaliyetler ile transit ticaretin finansmanında kullanılmak kaydıyla kredi kuruluşlarınca kullandırılan her türlü krediler (Türk Eximbank'ın fon temini işlemleri, bu banka tarafından aracı bankalar vasıtası ile kullandırılan krediler ve Türkiye Cumhuriyet Merkez Bankası'nca Türk Eximbank'a ve diğer bankalara açılan senet reeskont kredileri ile Türk Parasının kıymetinin korunması hakkındaki mevzuat uyarınca ihracat taahhüdüne bağlı olarak kullandırılan altın kredileri dahil) ve firmaların sağladıkları prefinansmanlar ile bunların geri ödenmesi, ihracatla ilgili işlem yapan kuruluşların ihracat, ihracat sayılan satış ve teslimler ile döviz kazandırıcı hizmet ve faaliyetlerle ilgili olarak yapmış oldukları bütün hizmet ve muameleler dolayısıyla kendi lehlerine her ne nam ile olursa olsun nakden veya hesaben aldıkları paralar ve kambiyo işlemleri, Dahilde İşleme Rejimi kapsamında yapılan ithalat ve/veya yurt içi alımlar ile ilgili işlemler ve bunların finansmanı amacıyla kullanılan krediler, ihracat karşılığı yapılacak her türlü ödemeler, ihracat, ihracat sayılan satış ve teslimler, döviz kazandırıcı hizmet ve faaliyetler ile transit ticaretle ilgili işlemler ve bu işlemler sebebiyle düzenlenen kağıtlar; 6802 sayılı Gider Vergileri Kanunu ile ihdas edilen banka ve sigorta muameleleri vergisinden,  sayılı Kanun ile ihdas edilen damga vergisinden, 2/7/1964 tarihli ve  sayılı Harçlar Kanunu gereğince alınan harçlar ve diğer kanunlarda yer alan vergi, resim ve harçlar ile 5957 sayılı Sebze ve Meyveler ile Yeterli Arz ve Talep Derinliği Bulunan Diğer Malların Ticaretinin Düzenlenmesi Hakkında Kanunun 8 inci maddesine göre alınan hal rüsumundan müstesnadır.* (31.12.2019 tarih ve 30995 sayılı 4. Mükerrer R.G. 1963 CK ile değişik)** (05.09.2026 / 33361 R.G. ** Karar)*
 
@@ -21260,6 +21364,8 @@ Ekli "İthalatta İlave Gümrük Vergisi Uygulanmasına İlişkin Karar"ın yür
 
 (6) İlave gümrük vergisine ilişkin sütunlarda belirtilen ülke ve ülke grupları İthalat Rejimi Kararında tanımlanan ülke ve ülke gruplarıdır. İthalat Rejimi Kararına ekli II ve III sayılı listelerde yer alan sütun başlıklarında yapılacak değişiklikler bu Karar için de geçerli olur.
 
+> 🔥 **Çıkmış:** GMY 2024/S36
+
 (7) Bu Kararın uygulanmasında eşyanın menşeinin doğru beyan edilmesinden ithalatçı sorumludur.
 
 (8) İlave gümrük vergisine tabi eşyanın Türk Gümrük Tarife Cetvelinde yer alan tarife pozisyonunda ve/veya tanımında yapılacak değişiklikler bu Karar hükümlerinin uygulanmasına engel teşkil etmez.* **(31.12.2022 / 32060 sayılı 3. mükerrer R.G.** ** Karar ile eklenmiştir)*
@@ -21277,6 +21383,8 @@ Ekli "İthalatta İlave Gümrük Vergisi Uygulanmasına İlişkin Karar"ın yür
 (3) Bu Karar kapsamındaki eşyanın aynı zamanda İthalat Rejimi Kararına ekli V veya VI sayılı listede yer alması durumunda ilave gümrük vergisi uygulanmaz.
 
 (4) İthalat Rejimi Kararında nihai kullanım mevzuatı kapsamında ithal edilmesi halinde gümrük vergisi '0' (sıfır) olarak uygulanan eşyaya, bu Karar kapsamında da aynı amaçla ithal edilmesi halinde ilave gümrük vergisi uygulanmaz.
+
+> 🔥 **Çıkmış:** GM 2026/S59
 
 (5) Tarife kontenjanı kapsamında "0" (sıfır) ya da indirimli gümrük vergisi ile ithal edilen eşyaya ilave gümrük vergisi uygulanmaz.* (31.12.2022 / 32060 sayılı 3. mükerrer R.G.** ** Karar ile eklenmiştir)*
 
@@ -21456,6 +21564,8 @@ ile yürürlüğe konulan 'İthalat Rejimi Kararına Ek Kararlar' yürürlükten
 
 4) Kayda bağlı ihracatta, İhracatçı Birlikleri Genel Sekreterliğince kaydın verilmiş olmasını,
 
+> 🔥 **Çıkmış:** GM 2023/S32
+
 5) Konsinye ihracat ile yurt dışı müteahhitlik ve teknik müşavirlik kapsamındaki ihracatta, iznin verilmiş olmasını,
 
 6) Müsaadeye bağlı ihracatta müsaadenin verilmiş olmasını,
@@ -21522,13 +21632,19 @@ ifade eder.
 
 *Genelgeler***	**
 
+> 🔥 **Çıkmış:** GM 2025/S60
+
 **MADDE 9-** (1) Konsinye ihracat başvuruları ilgili İhracatçı Birlikleri Genel Sekreterliğine yapılır ve doğrudan İhracatçı Birlikleri Genel Sekreterliğince sonuçlandırılır.
+
+> 🔥 **Çıkmış:** GM 2022/S10
 
 (2) İhracatçı Birlikleri Genel Sekreterliğince konsinye ihracat olarak onaylanmış gümrük beyannamelerinin otuz gün içinde gümrük idarelerine sunulması gerekir.
 
 (3) İhracatçılar, konsinye olarak gönderilen malların kesin satışının yapılmasından sonraki yüz yirmi gün içinde durumu, kendileri tarafından düzenlenmiş kesin satış faturası veya örneği ve gerekli diğer belgeler ile birlikte izni veren İhracatçı Birlikleri Genel Sekreterliğine ve aracı bankaya bildirir.
 
 (4) İhracatçı Birlikleri Genel Sekreterliği, verdikleri konsinye ihracat izinlerine ait bilgileri, malın kesin satışının kendilerine bildirilmesinden itibaren beş gün içinde aracı bankaya ve konsinye ihracata ilişkin gümrük beyannamesinin tescil edildiği gümrük idaresine bildirir.
+
+> 🔥 **Çıkmış:** GM 2024/S63
 
 (5) Konsinye olarak gönderilen malın ihraç tarihinden itibaren bir yıl içinde kesin satışının yapılması gerekir. Bu süre, haklı ve zorunlu nedenlere istinaden müracaat edilmesi halinde, izni veren İhracatçı Birlikleri Genel Sekreterliğince iki yıl daha uzatılabilir.
 
@@ -21562,6 +21678,8 @@ ifade eder.
 
 **Serbest bölgelere yapılacak ihracat**
 
+> 🔥 **Çıkmış:** GM 2025/S58
+
 **MADDE 12 -** (1) Serbest bölgelere yapılacak ihracat, ihracat mevzuatı hükümlerine tabidir. Ancak, Dahilde İşleme Rejimi, KDV uygulamaları ve Türkiye İhracat Kredi Bankası uygulamalarına dair mevzuat hükümleri saklıdır.
 
 **Diğer ihracat şekilleri ve transit ticaret ***(12.07.2008 tarih ve 26934 sayılı R.G. ile değişik)*
@@ -21569,6 +21687,8 @@ ifade eder.
 *Tasarruflu Yazılar***	**
 
 **MADDE 13 -** (1) Kayda bağlı ihracat, bedelsiz ihracat, savunma sanayii dışındaki alanlarda offset kapsamında yapılacak ihracat ile yurt dışı müteahhitlik ve teknik müşavirlik kapsamında yapılacak ihracata ilişkin usul ve esaslar ***(…)*** Bakanlıkça belirlenir.
+
+> 🔥🔥 **Çıkmış:** GM 2022/S45 · GM 2024/S72
 
 (2) Ticari kiralama yoluyla yapılacak ihracat gümrük mevzuatı hükümlerine tabidir.*(Yürürlük 12.09.2008)*
 
@@ -21656,6 +21776,8 @@ ifade eder.
 
 **Madde 4'ün 06.05.2025 / **** sayılı R.G. ile değişmeden önceki hali**
 
+> 🔥 **Çıkmış:** GM 2021/S68
+
 ***MADDE 4 -**** (1) Bu Yönetmelikte geçen;*
 
 *a) Bağlı Muamele: İkiden fazla taraf arasında yapılan takas işlemini,*
@@ -21719,6 +21841,8 @@ ifade eder.
 *(3) İhracatçı Birlikleri Genel Sekreterliğince konsinye ihracat olarak onaylanmış gümrük beyannamelerinin otuz gün içinde gümrük idarelerine sunulması gerekir.*
 
 *(4) İhracatçılar, konsinye olarak gönderilen malların kesin satışının yapılmasından sonraki otuz gün içinde durumu, kendileri tarafından düzenlenmiş kesin satış faturası veya örneği ve **gerekli diğer belgeler ile birlikte izni veren İhracatçı Birlikleri Genel Sekreterliğine bildirir.*
+
+> 🔥 **Çıkmış:** GM 2024/S63
 
 *(5) Konsinye olarak gönderilen malın ihraç tarihinden itibaren bir yıl içinde kesin satışının yapılması gerekir. Bu süre, haklı ve zorunlu nedenlere istinaden müracaat edilmesi halinde, izni veren İhracatçı Birlikleri Genel Sekreterliğince iki yıl daha uzatılabilir.*
 
@@ -21811,6 +21935,8 @@ Revize Bölgesel Konvansiyon'da 50-63 üncü fasıllar arasındaki ürünlerin b
 ifade eder.
 
 **1-Avrupa Birliği'ne A.TR Dolaşım Belgesi ile Sanayi Ürünlerinin İhracatı:**
+
+> 🔥 **Çıkmış:** GMY 2024/S40
 
 Avrupa Birliği (AB) ile ülkemiz arasındaki gümrük birliği ilişkisini tesis eden 1/95 Sayılı Ortaklık Konseyi Kararı çerçevesinde Türkiye ile AB arasındaki tercihli tarife ilişkisi "*menşe*" değil "*serbest dolaşım ilkesi*" üzerine kurulmuştur. Bu itibarla, Türkiye'den AB'ye A.TR dolaşım belgesi ile ihraç edilen sanayi ürünü eşya -eşyanın Türk menşei kazanıp kazanmadığına bakılmaksızın- bünyesindeki üçüncü ülke (Gümrük Birliğine taraf olmayan ülke) menşeli girdiler için Gümrük Kanunu'nun 194 üncü maddesi ve  sayılı İthalat Rejimi Kararı'nın  maddesi hükümleri çerçevesinde TEV doğması yönündeki uygulama herhangi bir değişiklik olmadan devam etmektedir.
 
@@ -23326,7 +23452,7 @@ DAHİLDE İŞLEME REJİMİ HAKKINDA GENELGE
 
 (2008/2)
 
-*(PcGK Not: 01.01.2026 tarihinden itibaren** **TEV uygulamasındaki değişikliklerin **27.03.2027 / 120421282 dağıtımlı** ** incelenmesi gerektiği ile iş bu genelgenin revize edilmesi gerektği mütalaa olunmaktadır.*
+*(PcGK Not: 01.01.2026 tarihinden itibaren** **TEV uygulamasındaki değişikliklerin **27.03.2026 / 120421282 dağıtımlı** *(⚠️ Eski PAAMK TEV genelgesidir; 01.01.2026 itibarıyla Revize PEM'e geçen ülkelerle EUR.1 ihracatında TEV doğmaz — bu dosyadaki güncel 27.03.2026 yazısına bakınız)* ** incelenmesi gerektiği ile iş bu genelgenin revize edilmesi gerektği mütalaa olunmaktadır.*
 
 TELAFİ EDİCİ VERGİ UYGULAMASI
 
@@ -23376,6 +23502,8 @@ AT'ye üye olan bu ülkeler, aynı zamanda Türkiye Cumhuriyeti ile AKÇT arası
 
 AT ile ilişkilerimizde ise;
 
+> 🔥 **Çıkmış:** GMY 2022/S35
+
 **-** Tarım ürünleri,** **İthalat Rejimi Kararının I ve IV sayılı listelerinde yer alan ve toprakta veya yeni üretim teknikleri ve teknolojileri kullanarak topraksız ortamda yetiştirilen bitkisel ürünler, hayvancılık, balıkçılık ile diğer su ürünleri ve bunların ilk işleme tabi tutulmuş şekilleridir.
 
 **- **İşlenmiş tarım ürünleri, İthalat Rejimi Kararının III sayılı listesinde yer alan ve bünyesinde temel tarım ürünlerini (hububat, şeker ve süt) bulunduran ürünlerdir.
@@ -23386,13 +23514,19 @@ AT ile ilişkilerimizde ise;
 
 Bu itibarla; belge sahibi ihracatçılar tarafından A.TR dolaşım belgesi veya menşe ispat belgeleri (EUR.1 dolaşım sertifikası, fatura beyanı, EUR-MED dolaşım sertifikası veya EUR-MED fatura beyanı) talep edilmişse;
 
+> 🔥🔥 **Çıkmış:** GM 2022/S13 · GM 2024/S3 · GMY 2025/S34
+
 Sanayi ürünleri ve işlenmiş tarım ürünlerinin AT'ye ihracatında, A.TR dolaşım belgesi,
 
 AKÇT kapsamı ürünlerin AT'ye ihracatında, menşe ispat belgeleri (EUR.1 dolaşım sertifikası veya fatura beyanı),
 
+> 🔥 **Çıkmış:** GM 2026/S64
+
 Tarım ürünlerinin AT'ye ihracatında, menşe ispat belgeleri (EUR.1 dolaşım sertifikası, fatura beyanı, EUR-MED dolaşım sertifikası veya EUR-MED fatura beyanı),
 
 STA imzalanan ancak PAAMK Sistemi'ne dahil olmayan ülkelere yapılan ihracatta, menşe ispat belgeleri (EUR.1 dolaşım sertifikası veya fatura beyanı) (****),
+
+> 🔥 **Çıkmış:** GM 2026/S75
 
 PAAMK Sistemi'ne dahil ülkeler arasında aynı menşe kurallarına sahip STA'lar kapsamında yapılan ihracatta, menşe ispat belgeleri (EUR.1 dolaşım sertifikası, fatura beyanı, EUR-MED dolaşım sertifikası veya EUR-MED fatura beyanı) (*****)
 
@@ -24202,6 +24336,8 @@ Kurabiye kırıntıları buğday unu, şeker, kanola yağı, kakao % 5-10 (alkal
 **1902.20****	**1.Karidesli Çin Mantısı (Wonton) ve konsantre çorbadan oluşan **müstahzar.** Müstahzar dondurulmuştur ve plastik bir kasede perakende satışa sunulmaktadır. Tüketimden önce su ilave edilerek mikro dalga fırında pişirilmesi gerekmektedir.
 
 **1 ve 6 no.lu Genel Yorum Kuralları uygulanmaktadır.**
+
+> 🔥 **Çıkmış:** GM 2021/S100
 
 **1902.20** 	 2. Karidesli Çin Mantısı (Wonton) ve küçük bir kese çorba tozundan oluşan **set.** Set
 

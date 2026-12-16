@@ -263,8 +263,12 @@ korunması, rekabet, devlet yardımları, kamu ihaleleri, etkili vergi ve tedbir
 vergilendirme),
 GÜMRÜKLER,
 (GÜMRÜK HÜKÜMLERİ)
+> 🔥 **Çıkmış:** GM 2025/S2
+
 1. Bu Kararın yürürlüğe girdiği tarihte, Türkiye, Topluluk Gümrük Kodu'nu ihdas eden 12 Ekim 1992 tarih ve (EEC) 2913/92
 sayılı Konsey Yönetmeliği ile onun uygulama hükümlerini belirleyen 2 Temmuz 1993 tarih ve (EEC) 2454/93 sayılı
+> 🔥 **Çıkmış:** GM 2023/S85
+
 Komisyon Yönetmeliğini temel alan aşağıdaki konulara ait hükümleri kabul eder.
 Malların menşei Malların gümrük değeri
 Malların dolaşımı Serbest dolaşıma giriş
@@ -341,6 +345,8 @@ resimleri tahsil edilmiş, bu vergi ve resimleri tam veya kısmi bir iadeden yar
 
 ## Sayfa 10
 
+> 🔥 **Çıkmış:** GMY 2023/S42
+
 A.TR DOLAŞIM BELGESİ: Türkiye veya Topluluk’ta serbest dolaşımda bulunan eşyanın Gümrük Birliği çerçevesinde tercihli
 rejimden yararlanabilmesini sağlamak üzere, gümrük idaresince ya da bu idare tarafından yetki verilmiş kişi ve
 kuruluşlarca düzenlenip gümrük idaresince vize edilen belge,
@@ -353,6 +359,8 @@ dolaşıma girmesi usulü,
 GERİ GELEN EŞYA: Gümrük Birliği Gümrük Bölgesi’nin bir parçasında serbest dolaşımda olup, ait olduğu gümrük
 bölgesinden ihraç edildikten sonra Gümrük Birliği Gümrük Bölgesi’nin diğer parçasına ÜÇ (3) YIL içinde geri gelen ve
 serbest dolaşıma giren eşya,
+> 🔥 **Çıkmış:** GM 2025/S96
+
 INF 2 BİLGİ FORMU: Hariçte işleme rejimi kapsamında üçgen trafik kullanımına izin veren gümrük idaresi tarafından
 düzenlenen ve Gümrük Birliği Gümrük Bölgesi’nin bir parçasından geçici olarak ihraç edilerek üçüncü ülkede işlem görmüş
 ürünlerin, Gümrük Birliği Gümrük Bölgesi’nin diğer parçasında kısmi veya tam gümrük vergisi muafiyetiyle serbest
@@ -424,6 +432,8 @@ vasıtasıyla bastırabilirler. Belgelerin söz konusu matbaalara bastırılmas�
 onay belgesine atıf yapılır. Her formda matbaanın adı ve adresi veya matbaa sahibinin kimliğini belirten bir işaret
 bulunur. Basım sırasında her belgeye ayrı bir seri numarası verilir.
 A.TR DOLAŞIM BELGESİNİN DÜZENLENECEĞİ HALLER – Md.5
+> 🔥 **Çıkmış:** GM 2025/S27
+
 (1) A.TR Dolaşım Belgesi, Gümrük Birliği Gümrük Bölgesi’nin iki parçası arasında DOĞRUDAN NAKLEDİLEN; Avrupa
 Kömür ve Çelik Topluluğu’nu (AKÇT) Kuran Anlaşma Kapsamı Ürünlerin Ticaretine İlişkin Türkiye ile AKÇT Arasındaki
 Anlaşma kapsamındaki ürünler hariç olmak üzere;
@@ -554,6 +564,8 @@ A.TR DOLAŞIM BELGELERİNİN SONRADAN VERİLMESİ – Md.12
 (1) Eşyanın ihracı sırasında unutulma, yanlışlık, ihmal gibi nedenlerle A.TR Dolaşım Belgesi düzenlenmemesi veya teknik
 nedenlerle reddi ya da özel şartlar nedeniyle, EŞYANIN İHRACINDAN SONRA DA A.TR Dolaşım Belgesi düzenlenebilir.
 (2) A.TR Dolaşım Belgeleri;
+> 🔥🔥 **Çıkmış:** GM 2022/S37 · GM 2026/S49
+
 a) A.TR Dolaşım Belgesinin HATA, UNUTULMA, İHMAL ya da ÖZEL DURUMLAR nedeniyle ihracat yapılırken
 düzenlenmemiş olması,
 b) A.TR Dolaşım Belgesinin DÜZENLENMİŞ, ANCAK TEKNİK NEDENLERLE ithalatçı ülke gümrük idaresince kabul
@@ -1266,6 +1278,8 @@ bir gelir veya fiyat desteği şeklindeki faydaların tutarını,
 BENZER MAL: Dampinge veya sübvansiyona konu mal ile aynı özellikleri taşıyan bir malı, böyle bir malın
 bulunmaması halinde ise benzer özellikleri taşıyan başka bir malı,
 YÖNETMELİK: İthalatta Haksız Rekabetin Önlenmesi Hakkında Yönetmeliği,
+> 🔥 **Çıkmış:** GM 2021/S58
+
 ZARAR: Bir üretim dalında maddî zararı, maddî zarar tehdidini veya bir üretim dalının kurulmasının fizikî olarak
 gecikmesini,
 BAKANLIK: İthalat Genel Müdürlüğünün bağlı olduğu Bakanlığı,
@@ -1304,6 +1318,8 @@ b) Soruşturma açılıp açılmayacağı hususunda Kurula teklif sunmak,
 c) Soruşturma açılması halinde, soruşturmayı yürütmek ve önlemlerle ilgili olarak Kurula teklif sunmak,
 d) Kurulun sekreterlik hizmetlerini yürütmek ve Kurulca verilecek diğer görevleri yapmak.
 İTHALATTA HAKSIZ REKABETİ DEĞERLENDİRME KURULU VE GÖREVLERİ – Md.6
+> 🔥 **Çıkmış:** GM 2021/S65
+
 ➢ KURULUN GÖREVLERİ şunlardır:
 a) Soruşturma açılıp açılmamasına veya açılmış bir soruşturmanın durdurulmasına karar vermek,
 b) Soruşturma sırasında yeterli delil olması halinde geçici önlem kararını Bakanlığın onayına sunmak,
@@ -1343,6 +1359,8 @@ SORUŞTURMA – Md.10
 Re'sen veya şikâyet üzerine yapılan inceleme sonucunda dampinge veya sübvansiyona konu olan ithalatın ve bu
 ithalattan kaynaklanan zararın varlığı konusunda yeterli delillerin bulunması durumunda soruşturma açılır.
 Soruşturmanın usul ve esasları Bakanlıkça çıkarılacak Yönetmelik ile tespit edilir.
+> 🔥 **Çıkmış:** GM 2022/S26
+
 SORUŞTURMANIN AÇILMASI – YÖNT.-20: Genel Müdürlük, şikâyet üzerine veya re'sen yapacağı incelemeyi azami 45 GÜN içinde
 tamamlayarak, soruşturma açılıp açılmaması hususunda Kurula teklifte bulunur.
 İHMAL EDİLEBİLİR ORANLAR – Yönt.-28
@@ -1992,6 +2010,8 @@ Genel Müdürlük, bir soruşturmanın başlatılabilmesi için yeterli delil ol
 beraberinde sunulan delillerin doğruluğunu ve yeterliliğini inceler. İnceleme süresi içerisinde şikâyetin geri çekilmesi
 halinde, şikâyet yapılmamış sayılır.
 SORUŞTURMANIN AÇILMASI – Md.20
+> 🔥 **Çıkmış:** GM 2022/S26
+
 Genel Müdürlük, şikâyet üzerine veya re'sen yapacağı incelemeyi azami 45 GÜN İÇİNDE tamamlayarak, soruşturma açılıp
 açılmaması hususunda Kurula teklifte bulunur.
 Soruşturma açılabilmesi için; şikâyetin üretim dalı tarafından veya üretim dalı adına yapıldığının tespit edilmesi ve
@@ -2292,6 +2312,8 @@ TANIMLAR – Md.2
 BAKANLIK: Ticaret Bakanlığı (26.01.2023)
 GENEL MÜDÜRLÜK: Ticaret Bakanlığı İthalat Genel Müdürlüğü, (26.01.2023)
 KURUL: "İthalatta Korunma Önlemlerini Değerlendirme Kurulu",
+> 🔥 **Çıkmış:** GMY 2022/S43
+
 TARİFE KONTENJANI: Belirli bir dönem itibarıyla gümrük vergisinde ve/veya diğer mali yüklerde indirim yapılan ya da
 muafiyet sağlanan ithalatın miktar veya değeri,
 YERLİ ÜRETİCİLER: Yurtiçinde faaliyet gösteren ve benzer veya doğrudan rakip malların tamamını veya önemli bir kısmım
@@ -2405,6 +2427,8 @@ Soruşturma sonucunda KORUNMA ÖNLEMİ ALINMASINA KARAR VERİLMESİ halinde, TEM
 TUTAR Hazineye İRAT KAYDEDİLİR.
 − KORUNMA ÖNLEMİNİN, geçici koruruna önleminden DAHA DÜŞÜK belirlenmesi halinde ARADAKİ FARK
 İLGİLİYE İADE EDİLİR.
+> 🔥 **Çıkmış:** GM 2022/S12
+
 − KORUNMA ÖNLEMİNİN, geçici korunma önleminden DAHA YÜKSEK olması halinde ise ARADAKİ FARK
 TAHSİL EDİLMEZ.
 Korunma önlemi alınmasına GEREK OLMADIĞINA KARAR VERİLMESİ durumunda, geçici korunma önlemi
@@ -3290,6 +3314,8 @@ Türkiye’de kanuni yerleşim yeri bulunan gerçek ve tüzel kişileri;
 çıkmak üzere Ticaret Bakanlığınca tesbit edilen giriş ve çıkış kapılarına gelen kişileri,
 ➢ TÜRK PARASI: Türkiye Cumhuriyeti kanunlarına göre Türkiye'de tedavülde bulunan veya tedavülden kaldırılmış
 olsa bile değiştirme süresi dolmamış olan paraları,
+> 🔥 **Çıkmış:** GM 2022/S19
+
 ➢ TÜRK PARASI İLE ÖDEMEYİ SAĞLAYAN BELGELER: Türk parası ile ödemede bulunmayı sağlayan ticari ve adi
 senetler, kredi mektubu, kredi kartı, seyahat çekleri, havale, mektup gibi her türlü belge ve vasıtaları,
 ➢ MENKUL KIYMETLER: Sermaye ve para piyasalarında işlem gören her türlü Türk ve yabancı menkul kıymetleri,
@@ -3313,8 +3339,12 @@ kazandırıcı hizmet ve faaliyetlerden elde edilen gelirleri,
 ➢ KREDİ BAKİYESİ: Yurt içinden ve yurt dışından temin edilen nakit döviz kredisi borçlarının geri ödemesi
 yapılmamış toplamını,
 ➢ DARPHANE: Hazine ve Maliye Bakanlığı Darphane ve Damga Matbaası Genel Müdürlüğü,
+> 🔥 **Çıkmış:** GM 2024/S37
+
 ➢ EFEKTİF: BANKNOT şeklindeki bütün yabancı ülkeler paralarını,
 ➢ DÖVİZ (KAMBİYO): Efektif dahil yabancı parayla ödemeyi sağlayan her nev'i hesap, belge ve vasıtaları,
+> 🔥 **Çıkmış:** GM 2024/S5
+
 ➢ KIYMETLİ MADENLER: Her tür ve şekilde ALTIN, GÜMÜŞ, PLATİN ve PALADYUMU,
 ✓ STANDART İŞLENMEMİŞ ALTIN: En az 995/1000 SAFLIKTA, nitelikleri Bakanlıkça belirlenen barlar veya
 külçeler halindeki altını,
@@ -3350,6 +3380,8 @@ ziynet altınlarını ve Darphane tarafından üretilen diğer kıymetli madenle
 ağırlıklarda kesilmesi suretiyle oluşturulan herhangi bir saflık ayarını haiz kıymetli madenleri, (15.03.2025)
 ✓ RAFİNERİ: Bakanlıkça ilgili mevzuat çerçevesinde kıymetli maden rafinaj faaliyetinde bulunmak üzere faaliyet
 izni verilen tüzel kişileri, (15.03.2025)
+> 🔥 **Çıkmış:** GM 2023/S49
+
 ➢ KIYMETLİ TAŞLAR: ELMAS, PIRLANTA, YAKUT, ZÜMRÜT, TOPAZ, SAFİR, ZEBERCET ve İNCİ,
 ➢ KIYMETLİ EŞYA: Kıymetli madenler veya kıymetli taşlardan yapılmış ya da bunları içeren eşyaları, İfade eder.
 KIYMETLİ TAŞLAR KIYMETLİ MADENLER TARİFE CETVELİ – 71. FASIL NOTU
@@ -3454,6 +3486,8 @@ işlemlerin tespit edilmesi halinde Bakanlığa bildirimde bulunulur.
 (11) Merkez Bankası bünyesinde bulunan döviz ve efektif piyasalarının kuruluş, katılım ve işlem esasları Bankaca
 belirlenir.
 KIYMETLİ MADENLER, TAŞLAR VE EŞYALAR – Md. 7
+> 🔥 **Çıkmış:** GM 2025/S31
+
 (1) KIYMETLİ MADENLER, TAŞLAR ve EŞYALARIN Dış Ticaret Rejimi esasları dahilinde Türkiye’den İHRACI
 SERBESTTİR.
 (2) Standart ve Standart Dışı İŞLENMEMİŞ kıymetli MADENLERİN ithali ve ihracı aşağıdaki esaslar dâhilinde
@@ -3468,6 +3502,8 @@ ve Teslimler ile Döviz Kazandırıcı Hizmet ve Faaliyetlerde Vergi, Resim ve H
 (İhracat: 2017/4) ile 2005/8391 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Dahilde İşleme Rejimi
 Kararı ve bunlara dayanılarak yayımlanan düzenlemeler UYGULANABİLİR.
 − Bu talepleri inceleyip sonuçlandırmaya TİCARET BAKANLIĞI YETKİLİDİR.
+> 🔥🔥🔥 **Çıkmış:** GM 2022/S1 · GM 2023/S51 · GM 2025/S37 · GM 2026/S69
+
 b) Standart ve Standart Dışı İŞLENMEMİŞ kıymetli madenlerin İTHALİ
 − Yalnızca, MERKEZ BANKASI ile Kendi mevzuatlarındaki hükümler saklı kalmak kaydıyla kıymetli madenler
 ARACI KURULUŞLARI tarafından yapılır.
@@ -3493,6 +3529,8 @@ nam ve hesaplarına gümrük ANTREPOLARINA KONULMASI MÜMKÜNDÜR.
 madenler aracı kuruluşu tarafından BORSAYA YAZILI OLARAK BİLGİ VERİLMESİ ZORUNLUDUR.
 − Bakanlık işlenmemiş kıymetli madenlerin yurt dışından antrepolara konulmasına ilişkin istisnaları
 belirlemeye yetkilidir.
+> 🔥 **Çıkmış:** GM 2023/S50
+
 f) Standart ve Standart Dışı İŞLENMEMİŞ kıymetli madenlerin yurt dışından 3218 sayılı Serbest Bölgeler Kanunu
 ve ilgili mevzuatı çerçevesinde SERBEST BÖLGEYE GETİRİLMESİ MÜMKÜNDÜR.
 − İŞLENMEMİŞ kıymetli madenleri yurt dışından serbest bölgeye getirenler tarafından ÜÇ (3) İŞ GÜNÜ içinde
@@ -3634,6 +3672,8 @@ sonuçlandırılır.
 
 MENKUL KIYMETLER – Md. 15
 1) MENKUL KIYMETLERİN ve diğer sermaye piyasası araçlarının yurda girişi ve çıkışı SERBESTTİR.
+> 🔥 **Çıkmış:** GM 2021/S63
+
 2) Kamu kurum ve kuruluşları hariç olmak üzere, TÜRKİYE'DE YERLEŞİK TÜZEL KİŞİLERCE ihraç veya halka arz
 olunacak SERMAYE PİYASASI ARAÇLARININ, sermaye piyasası mevzuatı çerçevesinde SERMAYE PİYASASI
 KURULUNA KAYDETTİRİLMESİ KOŞULUYLA yurt dışında satışı SERBESTTİR.
@@ -3875,6 +3915,8 @@ DAYANAK – Md. 2
 (1) Türkiye’de yerleşik kişiler tarafından gerçekleştirilen İHRACAT İŞLEMLERİNE İLİŞKİN BEDELLER, ithalatçının
 ödemesini müteakip doğrudan ve gecikmeksizin ihracata aracılık eden bankaya transfer edilir veya getirilir.
 − BEDELLERİN YURDA GETİRİLME SÜRESİ fiili ihraç tarihinden itibaren 180 GÜNÜ GEÇEMEZ.
+> 🔥🔥 **Çıkmış:** GM 2021/S52 · GM 2026/S47
+
 (2) İhracat işlemlerine ilişkin BEDELLER AŞAĞIDAKİ ÖDEME ŞEKİLLERİNDEN BİRİNE GÖRE YURDA GETİRİLEBİLİR.
 a) Akreditifli Ödeme, b) Vesaik Mukabili Ödeme, c) Mal Mukabili Ödeme,
 d) Kabul Kredili Akreditifli Ödeme, e) Peşin Ödeme.
@@ -3897,6 +3939,8 @@ MERKEZ BANKASI İHRACAT GENELGESİ- İHRACATÇININ SERBEST KULLANIMINA BIRAKILAN
 hesaplanarak yapılan satış, mikro ihracat ve serbest bölge işlem formu kapsamında gerçekleştirilen 5.000 ABD doları veya karşılığı
 döviz ya da Türk lirasını geçmeyen tutardaki ihracat işlemlerinde BEDELLERİN TAMAMININ; tasarrufu SERBESTTİR
 EK:3'TE YER ALAN ülkelere yapılan ihracat işlemlerinde ise bedellerin YÜZDE ELLİSİNİN tasarrufu SERBESTTİR
+> 🔥 **Çıkmış:** GM 2023/S33
+
 İHRACAT BEDELİNİN YURDA GETİRİLMESİNDE İHRACAT BEDELİNİN YÜZDE ELLİSİNİN (%50)
 İSTİSNA TANINAN ÜLKELER TASARRUFUNUN SERBEST BIRAKILDIĞI ÜLKELER
 Afganistan Gana Liberya Venezuela 1 Azerbaycan
@@ -3923,6 +3967,8 @@ Prefinansman hükümlerine tabi hale gelen peşin dövizlerin, ihracat taahhüt 
 çerçevesinde uzatılması halinde, alıcının muvafakat etmesi kaydıyla kullanım süreleri de verilen ek süre kadar
 uzatılmış sayılır.
 ÖZELLİĞİ OLAN İHRACAT – Md. 5
+> 🔥 **Çıkmış:** GM 2023/S34
+
 (1) Yurt dışına MÜTEAHHİT FİRMALARCA yapılacak ihracatın bedelinin 365 GÜN içinde yurda getirilmesi zorunludur.
 (2) KONSİNYE YOLUYLA yapılacak ihracatta bedellerin kesin satışı müteakip; uluslararası fuar, sergi ve haftalara
 bedelli olarak satılmak üzere gönderilen malların bedellerinin ise gönderildikleri fuar, sergi veya haftanın bitimini
@@ -3933,6 +3979,8 @@ tarihinden itibaren 90 GÜN içinde yurda getirilmesi zorunludur.
 (4) Yürürlükteki İhracat Rejimi ve FİNANSAL KİRALAMA (leasing) Mevzuatı çerçevesinde kredili veya kiralama
 yoluyla yapılan ihracatta, ihracat bedelinin kredili satış veya kiralama sözleşmesinde belirlenen vade tarihlerini
 izleyen 90 GÜN içinde yurda getirilmesi zorunludur.
+> 🔥 **Çıkmış:** GM 2025/S62
+
 (5) İhracat işlemlerine ait sözleşmelerde bedellerin tahsili için fiili ihraç tarihinden itibaren 180 GÜNDEN FAZLA
 VADE öngörülmesi durumunda, bedellerin vade bitiminden itibaren 90 GÜN içinde yurda getirilmesi zorunludur.
 PEŞİN DÖVİZ karşılığında ihracat 24 ay
@@ -4078,6 +4126,8 @@ TÜRK PARASI VE DÖVİZ – Md. 3
 (4) Türkiye’de yerleşik kişilerce ilgili transferlerin bankalar ve PTT aracılığıyla yapılması kaydıyla, yurt dışında
 bulunan bankalar ile bulunduğu ülkenin mevzuatına göre döviz alım satımına yetkili bulunan kuruluşlardan döviz
 alınması ve bunlara döviz satılması serbesttir.
+> 🔥 **Çıkmış:** GM 2025/S59
+
 (5) Yolcu beraberi yapılan 185.000 TL’yi aşan Türk parası ve Türk parası ile ödemeyi sağlayan belge çıkışlarında
 gümrük idarelerine Ticaret Bakanlığı tarafından yayımlanan NAKİT BEYAN FORMU ile beyanda bulunulur.
 (6) Yolcu beraberi yapılan 185.000 TL’yi aşan Türk parası ve Türk parası ile ödemeyi sağlayan belge çıkışlarında
@@ -4643,6 +4693,8 @@ a) YABANCI YATIRIMCI: Türkiye`de doğrudan yabancı yatırım yapan,
 1) Yabancı ülkelerin vatandaşlığına sahip olan gerçek kişiler ile yurt dışında ikamet eden Türk vatandaşlarını
 2) Yabancı ülkelerin kanunlarına göre kurulmuş tüzel kişileri ve uluslararası kuruluşları,
 b) DOĞRUDAN YABANCI YATIRIM: Yabancı yatırımcı tarafından,
+> 🔥 **Çıkmış:** GM 2021/S66
+
 1) YURT DIŞINDAN GETİRİLEN;
 - Türkiye Cumhuriyet Merkez Bankasınca alım satımı yapılan konvertibl para şeklinde nakit sermaye,
 - Şirket menkul kıymetleri (Devlet tahvilleri hariç),
@@ -5273,6 +5325,8 @@ neticesinde, yerli üretim imkanları, teknolojik kazanım, ihracat katkısı kr
 görülmesi halinde, KULLANILMIŞ KOMPLE TESİSİN teşvik belgesi kapsamında ithaline izin verilebilir.
 ✓ Ekspertiz işleminin ulaşım giderleri yatırımcı tarafından karşılanır.
 (2) Teşvik belgesi kapsamında SERBEST BÖLGELERDEN KULLANILMIŞ komple tesis İTHALİNE İZİN VERİLMEZ.
+> 🔥 **Çıkmış:** GM 2023/S40
+
 (3) EK-4’TE YER ALAN ve KULLANILMIŞ KOMPLE TESİS kapsamında ithali uygun görülen kullanılmış veya yenileştirilmiş
 makine ve teçhizat
 ✓ KDV istisnası ve gümrük vergisi muafiyeti SAĞLANMAKSIZIN ithal edilerek sabit yatırım tutarına dahil edilebilir.
@@ -6065,6 +6119,8 @@ Müdürlük ile kalkınma ve yatırım bankaları arasında imzalanan protokol i
 ## Sayfa 126
 
 BAŞLAMIŞ İŞLEMLER VE MAHRECE İADE – Md.13
+> 🔥 **Çıkmış:** GM 2022/S4
+
 (1) Yatırım süresi içinde ilgili kambiyo mevzuatında yer alan ÖDEME ŞEKİLLERİNDEN HERHANGİ BİRİ İLE İTHALAT
 İŞLEMLERİNE BAŞLANILMIŞ veya BEDELİ KISMEN ya da TAMAMEN ÖDENMİŞ ANCAK İTHALATI
 GERÇEKLEŞTİRİLEMEMİŞ makine ve teçhizatın ithaline,
@@ -6338,6 +6394,8 @@ Tebliğin 11/1 inci maddesi
 işlemlerine başlanılmış veya bedeli kısmen ya da tamamen ödenmiş ancak ithalatı gerçekleştirilememiş makine
 ve teçhizatın ithaline, gümrük idarelerince belge kapsamında sağlanan destek unsurları uygulanmak suretiyle
 izin verilir.” şeklinde değiştirilmiştir.
+> ⚠️ **[MÜLGA UYARISI]:** Aşağıdaki 2014 tarihli yazı, 29.05.2025 tarihli **2025/9903 sayılı CB Kararı** ile yürürlükten kaldırılan **2012/3305 sayılı Karar** ve **2012/1 sayılı Tebliğ** dönemine aittir; güncel hükümler için bu kitaptaki 2025/9903 Karar ve 2025/1 Tebliğ metinlerini esas alınız.
+
 İlgide kayıtlı yazımızla, Yatırımlarda Devlet Yardımları Hakkında 2012/3305 sayılı Karar'ın 19.06.2012 tarihli 28328
 sayılı Resmî Gazete'de ve bu Karar'ın uygulanmasına ilişkin 2012/1 sayılı Tebliğin ise 20.06.2012 tarihli ve 28329
 sayılı Resmî Gazetede yayımlanarak yürürlüğe girdiği bildirilmişti.
@@ -7656,6 +7714,8 @@ Bu gibi sebeplerle fazla veya yersiz hesaplanan ve Hazineye ödenen vergi, Maliy
 esaslara göre işlemi yapan mükellefe iade edilir. Şu kadar ki söz konusu iadenin yapılabilmesi için işlemle ilgili
 beyanların düzeltilmesi ve fazla veya yersiz hesaplanan verginin satıcı tarafından alıcıya geri verilmesi şarttır.
 VERGİ SORUMLUSU – Md.9
+> 🔥 **Çıkmış:** GM 2023/S63
+
 1. Mükellefin Türkiye içinde ikametgâhının, işyerinin, kanunî merkezi ve iş merkezinin bulunmaması hallerinde ve gerekli
 görülen diğer hallerde Maliye Bakanlığı, vergi alacağının emniyet altına alınması amacıyla, vergiye tabi işlemlere taraf
 olanları verginin ödenmesinden sorumlu tutabilir.
@@ -8097,15 +8157,27 @@ karşılığında her ne suretle olursa olsun alınan veya bunlarca borçlanıla
 ile temsil edilebilen menfaat, hizmet ve değerler toplamını ifade eder.
 3. Belli bir tarifeye göre fiyatı tespit edilen işler ile bedelin biletle tahsil edildiği hallerde tarife ve bilet bedeli Katma Değer
 Vergisi dahil edilerek tespit olunur ve vergi müşteriye ayrıca intikal ettirilmez.
+> 🔥🔥 **Çıkmış:** GM 2021/S87 · GM 2022/S90 · GM 2025/S12
+
 İTHALATTA MATRAH – Md.21
+> 🔥 **Çıkmış:** GM 2023/S73
+
 ➢ İTHALATTA VERGİNİN MATRAHI aşağıda gösterilen unsurların toplamıdır:
+> 🔥🔥 **Çıkmış:** GM 2024/S25 · GM 2026/S36
+
 a) İthal edilen malın GÜMRÜK VERGİSİ TARHINA ESAS OLAN KIYMETİ,
 − Gümrük vergisinin kıymet esasına göre alınmaması veya Malın gümrük vergisinden muaf olması halinde
 SİGORTA VE NAVLUN BEDELLERİ DAHİL (CIF) DEĞERİ,
 − Bunun belli olmadığı hallerde MALIN GÜMRÜKÇE TESPİT EDİLECEK DEĞERİ,
+> 🔥🔥🔥 **Çıkmış:** GM 2021/S90 · GM 2023/S82 · GM 2024/S10 · GM 2026/S29 · GM 2026/S38
+
 b) İthalat sırasında ödenen HER TÜRLÜ VERGİ, RESİM, HARÇ ve PAYLAR,
+> 🔥 **Çıkmış:** GM 2026/S31
+
 c) Gümrük beyannamesinin tescil tarihine kadar yapılan diğer giderler ve ödemelerden VERGİLENDİRİLMEYENLER ile
 − Mal bedeli üzerinden hesaplanan FİYAT FARKI, KUR FARKI gibi ödemeler.
+> 🔥🔥 **Çıkmış:** GM 2025/S15 · GM 2026/S43
+
 ç) 4760 sayılı Kanunun 16 ncı maddesinin (4) numaralı fıkrası uyarınca teminat karşılığı ithal edilen malın teminatının
 hesaplanmasına esas özel tüketim vergisi tutarı. (24.07.2025) (ÖTV I sayılı listedeki malların ithalinde teminata
 bağlanan ÖTV tutarı)
@@ -8123,6 +8195,8 @@ karşılığında alınan bedel ile bu mahallerde yapılan teslim ve hizmetlerin
 d) GÜMRÜK DEPOLARINDA ve MÜZAYEDE mahallerinde yapılan satışlarda kesin satış bedeli ile 5300 sayılı Tarım
 Ürünleri Lisanslı Depoculuk Kanunu kapsamında düzenlenen ÜRÜN SENETLERİNİN, senedin temsil ettiği ürünü
 depodan çekecek olanlara tesliminde, senedin en son işlem gördüğü borsada oluşan değeri.
+> 🔥 **Çıkmış:** GM 2022/S50
+
 e) Altından mamül veya altın ihtiva eden ziynet eşyaları ile sikke altınların teslim ve ithalinde matrah, KÜLÇE ALTIN
 BEDELİ DÜŞÜLDÜKTEN SONRA KALAN MİKTARDIR.
 f) İKİNCİ EL MOTORLU KARA TAŞITI VEYA TAŞINMAZ TİCARETİYLE İŞTİGAL EDEN MÜKELLEFLERCE, katma değer
@@ -8449,9 +8523,13 @@ TESPİTİNE İLİŞKİN KARAR
 Karar Sayısı: 2007/13033
 KATMA DEĞER VERGİSİ ORANLARI – Md.1
 (1) Mal teslimleri ile hizmet ifalarına uygulanacak katma değer vergisi oranları;
+> 🔥 **Çıkmış:** GM 2026/S35
+
 a) EKLİ LİSTELERDE YER ALANLAR HARİÇ olmak üzere, vergiye tabi işlemler için, %20
 b) EKLİ (I) SAYILI LİSTEDE yer alan teslim ve hizmetler için, %1
 c) EKLİ (II) SAYILI LİSTEDE yer alan teslim ve hizmetler için, %10 Olarak tespit edilmiştir.
+> 🔥 **Çıkmış:** GM 2025/S10
+
 2) (I) sayılı listenin” B) DİĞER MAL VE HİZMETLER” bölümünün 16. ve 17. sıralarında sayılan işlemler hariç olmak üzere
 − FİNANSAL KİRALAMA İŞLEMLERİNDE, işleme konu olan malın tabi olduğu katma değer vergisi oranı uygulanır.
 (3) (I) sayılı listenin “A) GIDA MADDELERİ” bölümünde yer alan ürünlerden ÖZEL TÜKETİM VERGİSİNE TABİ OLANLARIN
@@ -8493,6 +8571,8 @@ b) 1704.90.30.00.00 pozisyonunda yer alan mallar,
 
 15- 19 no.lu faslında yer alan mallar,
 16- 20 no.lu faslında yer alan mallar,
+> 🔥 **Çıkmış:** GM 2024/S8
+
 17- 21 no.lu faslında yer alan mallar,
 18- 22 no.lu faslında yer alan mallardan yalnız;
 a) 22.01, 2202.10.00.00.19, 2202.90, 2204.30, 2209.00.91.00.00, 2209.00.99.00.00 pozisyonlarında yer alanlar,
@@ -8654,6 +8734,8 @@ pozisyonunda yer alan mallar
 Kanun No. 4760 Kabul Tarihi: 6.6.2002
 VERGİNİN KONUSU – Md.1
 1. Bu Kanuna ekli;
+> 🔥 **Çıkmış:** GM 2026/S34
+
 − (I) SAYILI listedeki malların ithalatçıları veya rafineriler dahil imal edenler tarafından TESLİMİ,
 − (II) SAYILI listedeki mallardan KAYIT ve TESCİLE TABİ OLANLARIN İLK İKTİSABI,
 − (II) SAYILI listedeki mallardan KAYIT ve TESCİLE TABİ OLMAYANLAR ile (III) ve (IV) sayılı listelerdeki malların
@@ -8661,6 +8743,8 @@ VERGİNİN KONUSU – Md.1
 − (I), (III) ve (IV) SAYILI listelerdeki mallar ile (II) SAYILI listedeki mallardan kayıt ve tescile tabi olmayanların
 özel tüketim vergisi uygulanmadan önce MÜZAYEDE YOLUYLA SATIŞI,
 BİR DEFAYA MAHSUS olmak üzere ÖZEL TÜKETİM VERGİSİNE TABİDİR.
+> 🔥 **Çıkmış:** GM 2024/S17
+
 2. Kanuna ekli listelerde yer alan mallar Türk Gümrük Tarife Cetvelinde tanımlanan eşyalardır.
 − Bu malların tarife numaralarında veya tanımlarında bu KANUNA EKLİ LİSTELER DIŞINDA YAPILACAK
 DEĞİŞİKLİKLER Özel Tüketim Vergisi Kanununun uygulanmasında HÜKÜM İFADE ETMEZ.
@@ -8768,7 +8852,11 @@ TÜRKİYE DIŞINA götürdükleri malların teslimi anında KDV
 tahsil edilir. Ancak gümrükten malın çıkışı anında fatura
 istisnası UYGULANMAZ.
 veya belgenin ibrazında tahsil edilen KDV İADE OLUNUR
+> 🔥 **Çıkmış:** GM 2025/S8
+
 DİPLOMATİK İSTİSNA – Md.6
+> 🔥 **Çıkmış:** GM 2026/S28
+
 ➢ Bu Kanuna ekli (I), (II) ve (III) sayılı listelerde yer alan malların, (Dikkat: IV sayılı listede diplomatik istisna yok)
 − KARŞILIKLI OLMAK KAYDIYLA yabancı devletlerin Türkiye'deki diplomatik temsilcilikleri, konsoloslukları ve
 uluslararası anlaşmalarla vergi muafiyeti tanınan uluslararası kuruluşlar ve bunların diplomatik haklara sahip
@@ -8954,6 +9042,8 @@ büyüklükleri de dikkate alınarak kap, ambalaj veya adet olarak uygulanabilir
 ## Sayfa 182
 
 NOT:
+> 🔥 **Çıkmış:** GM 2022/S55
+
 I Sayılı listedeki mallarda vergiyi doğuran olay mal tesliminde gerçekleştiğinden ithalat aşamasında ÖTV ÖDENMEZ.
 ÖTV tutarının TEMİNATA bağlanması gerekmektedir.
 A cetvelindeki mallar için TEMİNAT TİCARET BAKANLIĞI ADINA düzenlenmesi ve gümrüğe verilmesi gerekir. (EK:11)
@@ -8985,6 +9075,8 @@ oranlanarak hesaplanır.),
 − HESAPLANACAK ÖTV HARİÇ, KDV MATRAHINI OLUŞTURAN unsurlardan teşekkül eder.
 4. (III) sayılı listenin (B) CETVELİNDEKİ mallar için VERGİNİN MATRAHI;
 − Bunların NİHAİ TÜKETİCİLERE PERAKENDE SATIŞ FİYATIDIR.
+> 🔥 **Çıkmış:** GM 2022/S57 · GM 2022/S97
+
 5. (III) SAYILI listenin (A) CETVELİNDEKİ MALLAR için
 − Asgari maktu vergi tutarlarına göre hesaplanacak vergi tutarından az olmamak üzere YALNIZCA NİSPİ VERGİ
 UYGULANIR.
@@ -9284,6 +9376,8 @@ d) KABUL KREDİLİ, VADELİ AKREDİTİF ve MAL MUKABİLİ ÖDEME şekline göre 
 Oranında yatırılacak tutar.
 ➢ İhracatın, finansmanı amacıyla kullanılan krediler ve İHRACATI TEŞVİK BELGESİ ile DAHİLDE İŞLEME İZİN
 BELGESİ kapsamında yapılan ithalatta yukarıdaki oranlar %0 OLARAK UYGULANIR.
+
+> ⚠️ **[2026 Güncelleme — KKDF %0 Krediler]:** **CB Kararı 11205 (Nisan 2026)** ile Asya Kalkınma Bankası (ADB) ve **CB Kararı 12027 (R.G. 27.11.2026 / 33443)** ile Asya Altyapı Yatırım Bankası (AIIB) kaynaklı kredilerde KKDF kesintisi **%0** olarak belirlenmiştir.
 e) TCMB'nın belirlediği kanuni karşılık oranları ile diğer rasyoları eksik tesis eden bankalara tahakkuk ettirdiği
 CEZAİ FAİZLER,
 f) Devlet Planlama Teşkilatı Müsteşarlığı'nca Yatırımları ve Döviz Kazandırıcı Hizmetleri Teşvik Fonu'ndan
@@ -9392,8 +9486,12 @@ taahhüdün mücbir sebep halleri nedeniyle gerçekleşmediğine karar verilen k
 ➢ Bu madde esaslarına göre Fon'a yatırılacak tutarların ve bunlara tahakkuk ettirilecek cezai faizlerin tahsilinde
 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri uygulanır.
 88/12944 SAYILI KARARNAMEYE İLİŞKİN KAYNAK KULLANIMINI DESTEKLEME FONU HAKKINDA 6 SAYILI TEBLİĞ
+> 🔥 **Çıkmış:** GM 2022/S2
+
 − KABUL KREDİLİ, VADELİ AKREDİTİF ve MAL MUKABİLİ ödeme şekillerine göre yapılan İTHALATTA %6 oranında
 KKDF kesintisi yapılır.
+> 🔥 **Çıkmış:** GM 2022/S5
+
 − İTHALAT TUTARININ, fon kesintisinin yatırıldığı tarihteki gösterge niteliğindeki Türkiye Cumhuriyet Merkez Bankası
 DÖVİZ ALIŞ KURU esas alınarak bulunacak Türk Lirası karşılığı üzerinden hesaplanarak, malın fiili ithalinden önce
 bankalara veya özel finans kurumlarına yatırılır.
@@ -9644,6 +9742,8 @@ süresi kaldığı yerden devam eder.
 Bu süre içinde EKSİKLİKLERİN TAMAMLANMAMASI HALİNDE EK-13’te yer alan kontrol ve değerlendirme tablosunun
 ilgili bölümü doldurularak statü belgesi talebi reddedilir.
 (4) Başvuru reddedildikten sonra yapılacak başvurular yeni bir başvuru gibi değerlendirilir.
+> 🔥 **Çıkmış:** GM 2022/S62
+
 STATÜ BELGESİNİN GEÇERLİLİK SÜRESİ VE YENİLENMESİ – Md.13
 (1) Statü belgesinin geçerlilik süresi İKİ (2) YILDIR.
 (2) Statü belgesinin yenilenebilmesi için, 9. maddede belirtilen şekilde başvuruda bulunulur
@@ -9880,6 +9980,8 @@ vermeye yetkili bankalar veya özel finans kurumları tarafından verilen, Gümr
 örneğe uygun, SÜRESİZ TEMİNAT MEKTUPLARI teminat olarak kabul olunur.
 TEMİNAT TUTARININ BELİRLENMESİ – Md.34
 (1) Götürü teminat uygulamasından yararlanmak isteyen statü belgesi sahibi tarafından verilmesi gereken teminat tutarı,
+> 🔥 **Çıkmış:** GM 2022/S6
+
 götürü teminat yetkisinin tanınması, güncellenmesi veya kapsamının değiştirilmesine ilişkin başvurunun yetkili bölge
 müdürlüğü genel evrak kaydına alındığı ayın ilk gününden GERİYE DÖNÜK BİR YIL İÇERİSİNDE gerçekleştirdiği gümrük
 işlemlerine ilişkin olarak TEMİNATA KONU OLAN GÜMRÜK VERGİLERİ VE SAİR VERGİLERİN TOPLAM KIYMETİNİN
@@ -10268,6 +10370,8 @@ FATURA BEYANI; İhracatçı tarafından fatura, teslimat notu veya herhangi bir 
 Ek-5’te yer alan, usulüne uygun olarak yapılan beyanı,
 FAYDALANAN ÜLKE: Genelleştirilmiş Tercihler Sistemi kapsamında İthalat Rejim Kararının 3 sayılı Ekinde yer verilmek
 suretiyle tercihli tarife tanınan ülkeyi,
+> 🔥 **Çıkmış:** GMY 2024/S41
+
 FORM A MENŞE BELGESİ: Menşeli ürünlerin Türkiye’ye ithalatında, Genelleştirilmiş Tercihler Sistemi kapsamında tercihli
 rejimden yararlanabilmesini sağlamak üzere gümrük idarelerince veya diğer yetkili resmi idarelerce usulüne uygun olarak
 düzenlenen ve bir örneği Ek-4’te yer alan menşe ispat belgesini,
@@ -10328,6 +10432,8 @@ tarihte ya da sonrasında ithal edilmesi halinde tercihli rejimden faydalanır.
 ülkeler listesine yeni bir ülkenin eklenmesi halinde, söz konusu ülke menşeli eşya tercihli rejimden, eşyanın Faydalanan
 Ülkeden İthalat Rejim Kararında yapılan ilgili değişikliğin Resmî Gazetede yayımlandığı tarihte veya sonrasında ihraç
 edilmesi şartıyla yararlanır.
+> 🔥 **Çıkmış:** GM 2023/S58
+
 (6) BİR MENŞE İSPAT BELGESİ ihracatçı ülkede düzenlendiği tarihten itibaren ON (10) AY GEÇERLİ olup, ithalatçı ülke
 gümrük idaresine bu süre içerisinde sunulur.
 
@@ -11568,16 +11674,20 @@ tarafından imzalanmış STA’ların içeriğini aynen kabul etme yükümlülü
 sanayi ve ticaret politikası önceliklerimiz ile ülkemiz hassasiyetleri göz önüne alınmaktadır.
 Bugüne kadar, ülkemizce 38 STA İMZALANMIŞ olup bunlardan Merkezi ve Doğu Avrupa ülkeleriyle akdedilmiş olan 11 STA, bu
 ülkelerin AB’ne üyelikleri nedeniyle feshedilmiştir.
+> 🔥 **Çıkmış:** GM 2025/S97
+
 Geriye kalanlardan 25 STA (EFTA, İsrail, Makedonya, Bosna ve Hersek, Filistin, Tunus, Fas, Mısır, Arnavutluk, Gürcistan,
 Karadağ, Sırbistan, Şili, Morityus, Güney Kore, Malezya, Moldova, Faroe Adaları, Singapur, Kosova, Venezuela, Birleşik
 Krallık, Birleşik Arap Emirlikleri, Katar ve Ukrayna) hâlihazırda yürürlüktedir.
-Lübnan, Sudan ve Katar STA'ları iç onay süreçlerinin tamamlanmasını müteakip yürürlüğe girecektir.
+Lübnan ve Sudan STA'ları iç onay süreçlerinin tamamlanmasını müteakip yürürlüğe girecektir. *(Düzeltme: Katar üst satırda yürürlükte sayılmıştır; ayrıca **CB Kararı 11992, R.G. 18.11.2026 / 33434** ile **Türkiye–Ukrayna STA** 01.10.2026'da yürürlüğe girmiş olup ürün listelerindeki gümrük vergisi indirimleri **01.01.2027**'den itibaren uygulanacaktır.)*
 Diğer taraftan; 13 ÜLKE/ÜLKE GRUBU ile resmi olarak başlatılmış bulunan STA müzakereleri kapsamında 3 ülke (Japonya,
 Tayland ve Endonezya) ile müzakereler aktif bir şekilde sürdürülmektedir.
 Müzakere sürecinde olan diğer ülke/ülke grupları (Meksika, Peru, Kolombiya, Ekvator, Somali, MERCOSUR, Kamerun, KİK,
 Seyşeller ve Cibuti) ile de söz konusu süreçlerin hızlandırılmasına ilişkin çalışmalar yürütülmektedir.
 Ayrıca, 9 ülke/ülke grubu (ABD, Kanada, Hindistan, Vietnam, Orta Amerika Ülkeleri, Afrika Karayip Pasifik Ülkeleri, Libya, Cezayir
 ve Güney Afrika Cumhuriyeti) nezdinde de STA müzakerelerine başlama girişiminde bulunulmuştur.
+> 🔥 **Çıkmış:** GM 2022/S23
+
 İRAN, AZERBAYCAN, PAKİSTAN, ÖZBEKİSTAN VE MALDİVLER ile olmak üzere yürürlükte 5 TERCİHLİ TİCARET
 ANLAŞMAMIZ (TTA) bulunmaktadır. Maldivler TTA 19 Aralık 2025 itibarıyla yürürlüğe girmiştir.
 Türkiye ile Suriye Arasında Serbest Ticaret Alanı Tesis Eden Ortaklık Anlaşması 6 Aralık 2011 tarihinde askıya alınmıştır.
@@ -11669,9 +11779,13 @@ uluslararası ticaret örgütüdür.
 ✓ 2000'de Avusturya – İsveç – Finlandiya bu örgütü terk etmiştir.
 ➢ EFTA'nın TEMEL AMACI üye ülkelerin ekonomilerinin liberalleşmesini sağlamak, gıda maddeleri dışındaki maddeler
 için aralarındaki gümrük duvarlarını kaldırarak sanayi malları alanında serbest bir ticaret bölgesi oluşturmaktır
+> 🔥 **Çıkmış:** GM 2025/S26
+
 ➢ ÜYE ÜLKELER: Norveç, İsviçre, İzlanda ve Liechtenstein'dir.
 ➢ Tercihli rejimden yararlanabilmek için kullanılan belgeler:
 ✓ EUR.1 Dolaşım Belgesi- Fatura Beyanı
+> 🔥 **Çıkmış:** GM 2025/S34
+
 ➢ EUR.1 DOLAŞIM BELGESİ İhracatçı ülkede VİZE tarihinden itibaren 4 AY süreyle geçerli olur
 ➢ FATURA BEYANI, ihracatçı tarafından HAZIRLANIŞ tarihinden itibaren 4 AY geçerli olur.
 ➢ SONRADAN KONTROL cevap verme süresi 10 AY
@@ -11842,6 +11956,8 @@ EŞYANIN TERCİHLİ MENŞEİNİN TESPİTİ HAKKINDA YÖNETMELİK
 
 ## Sayfa 241
 
+> 🔥 **Çıkmış:** GM 2025/S36
+
 TÜRKİYE İLE ÖZBEKİSTAN ARASINDAKİ TERCİHLİ TİCARET ANLAŞMASI ÇERÇEVESİNDEKİ
 TİCARETTE EŞYANIN TERCİHLİ MENŞEİNİN TESPİTİ HAKKINDA YÖNETMELİK
 ➢ Tercihli rejimden yararlanabilmek için kullanılan belgeler:
@@ -11851,6 +11967,8 @@ TİCARETTE EŞYANIN TERCİHLİ MENŞEİNİN TESPİTİ HAKKINDA YÖNETMELİK
 İSLAM KONFERANSI TEŞKİLATI ÜYESİ DEVLETLER ARASINDA TERCİHLİ TİCARET SİSTEMİ (TPS-
 OIC) MENŞE KURALLARI ANLAŞMASI ÇERÇEVESİNDEKİ TİCARETTE EŞYANIN TERCİHLİ
 MENŞEİNİN TESPİTİ HAKKINDA YÖNETMELİK
+> 🔥 **Çıkmış:** GM 2023/S100
+
 ➢ Taraf olan ülkeler Bahreyn, Bangladeş, Birleşik Arap Emirlikleri, Fas, İran, Katar, Kuveyt, Malezya, Pakistan, Suudi
 Arabistan, Umman ve Ürdün
 ➢ Tercihli rejimden yararlanabilmek için kullanılan belgeler:
@@ -11908,6 +12026,8 @@ FAROE ADALARI EUR.1/ EUR.MED 4 AY 10 AY 6.000 EUR 500 EUR 1.200 EUR YASAK (TEV+)
 MAKEDONYA EUR.1 4 AY 10 AY 6.000 EUR 500 EUR 1.200 EUR YASAK (TEV+)
 FİLSTİN- GÜRCİSTAN EUR.1 4 AY 10 AY 6.000 EUR 500 EUR 1.200 EUR YASAK (TEV+)
 ŞİLİ EUR.1 10 AY 10 AY 6.000 EUR 500 EUR 1.200 EUR YASAK (TEV+)
+> 🔥 **Çıkmış:** GM 2026/S60
+
 MORİTYUS EUR.1 10 AY 10 AY 6.000 EUR 500 EUR 1.200 EUR VARDIR (TEV-)
 MALEZYA MENŞE BELGESİ 12 AY 90 GÜN 10.000 $ 500 EUR 1.200 EUR VARDIR (TEV-)
 VENEZUELA EUR.1 12 AY 10 AY ----- 500 EUR 1.200 EUR VARDIR (TEV-)
@@ -12339,6 +12459,8 @@ FAS Free Alongside Ship Gemi Doğrultusunda Teslim
 FOB Free on Board Gemi Bordasında Teslim
 CFR Cost and Freight Masraflar ve Navlun ödenmiş olarak teslim
 CIF Cost, Insurance and Freight Masraflar, Navlun ve sigorta ödenmiş olarak teslim
+> 🔥 **Çıkmış:** GM 2022/S65
+
 TÜM TAŞIMA MODLARINDA KULLANILAN TESLİM ŞEKİLLERİ
 EXW Ex Works Ticari İşletmede (İşyerinde) Teslim
 FCA Free Carrier Belirlenen yerde taşımacıya masrafsız teslim
@@ -12347,6 +12469,8 @@ CIP Carriage and Insurance Paid to Taşıma ve sigorta ödenmiş olarak teslim
 DAP Delivered at Place Belirtilen Noktada Teslim
 DPU Delivered at Place Unloaded Belirtilen Noktada Eşya Boşaltılmış Teslim
 DDP Delivered Duty Paid Gümrük Vergileri Ödenmiş olarak teslim
+> 🔥🔥 **Çıkmış:** GM 2022/S29 · GM 2024/S1
+
 SADECE DENİZ VE İÇ SU YOLU TAŞIMALARINDA KULLANILAN TESLİM ŞEKİLLERİ
 FAS Free Alongside Ship Gemi Doğrultusunda Teslim
 FOB Free on Board Gemi Bordasında Teslim
@@ -12502,6 +12626,8 @@ CIF kuralı, satıcının malları ihracat için gümrüklemesini gerektirir.
 Ancak, satıcının malların ithalat için gümrüklenmesi, ithalat harçlarının ödenmesi ve ithalat için gerekli gümrük
 formalitelerinin takibine ilişkin herhangi bir yükümlülüğü yoktur.
 CPT (CARRİAGE PAİD TO.... – TAŞIMA ÖDENMİŞ OLARAK)
+> 🔥 **Çıkmış:** GM 2023/S65
+
 “TAŞIMA ÖDENMİŞ OLARAK” kuralı, satıcının malları kendisinin seçtiği bir taşıyıcı veya diğer bir kişiye belirlenen yerde
 (eğer taraflarca böyle bir yer kararlaştırılmış ise) teslim edeceğini ve satıcının, malların belirtilen varış noktasına
 getirilmesi için gerekli taşıma sözleşmesini yapmak ve taşıma masraflarını ödemek zorunda olduğunu ifade eder.
@@ -12783,6 +12909,8 @@ ve aynı tutar için kendiliğinden yenilenir. Dönerlik şartı ya miktarla ya 
 
 ## Sayfa 261
 
+> 🔥 **Çıkmış:** GM 2021/S64
+
 6-KARŞILIKLI TİCARET (COUNTER TRADE)
 Malın malla değişimidir.
 Bu kapsamda
@@ -13047,6 +13175,8 @@ SÜRE İLE MUHAFAZA EDİLİR.
 TEKNİK DÜZENLEMELER REJİMİ KARARI
 Karar Sayısı: 15.09.2022 / 6038
 AMAÇ – Md.1
+> 🔥 **Çıkmış:** GM 2023/S94
+
 Bu Kararın amacı, DIŞ TİCARETE KONU ÜRÜNLERİN GÜVENLİ ve ilgili TEKNİK DÜZENLEMELERE UYGUN OLMASINI
 SAĞLAMAK, bu çerçevede ilgili teknik mevzuatın dış ticarete uyarlanması, uygulanması, ithalatta ve ihracatta denetim
 yapılması veya yaptırılması, denetim yapacak kuruluşların tespiti ile teknik düzenlemesine uygun veya güvenli olmayan
@@ -13215,6 +13345,8 @@ itibarına zarar verebileceği tespit edilen uygunsuzluğun giderilmesi için İ
 UYGULANACAK MÜEYYİDELER– Md.13
 Bu Karara, bu Karara dayalı mevzuata, yazılı bildirimlere, talimatlara veya taahhütnamelere aykırı hareket edenler,
 sahte belge kullananlar ve belgelerde tahrifat yapanlar hakkında, ilgili mevzuat hükümleri saklı kalmak kaydıyla,
+> 🔥 **Çıkmış:** GM 2022/S39
+
 fiilin ağırlığına göre ayrıca AŞAĞIDAKİ MÜEYYİDELERDEN BİRİ VEYA BİRKAÇI UYGULANIR:
 a) Firmanın YAZILI UYARILMASI.
 b) Firmanın bu Karara istinaden yayımlanan mevzuatla tanınan MUAFİYETLERDEN SÜRELİ veya SÜRESİZ MEN
@@ -14229,6 +14361,8 @@ amaçlar dışında kullanılacak olması halinde Gümrük Beyannamesinin 44 nol
 10617541565699503532523 referans numarası ithalatçı tarafından kaydedilir,
 c) Ek-4'te yer alan ürünlerin hayvan sağlığı amacı dışında kullanılacak olması halinde Gümrük Beyannamesinin 44
 nolu hanesine 10746679379456304570062 referans numarası ithalatçı tarafından kaydedilir,
+> 🔥 **Çıkmış:** GM 2022/S17
+
 ç) Ek-5'te yer alan ürünlerin veteriner tıbbi ürün ve veteriner tıbbi ürün imalinde kullanılan hammadde sanayiine
 verilmeyecek olması halinde Gümrük Beyannamesinin 44 nolu hanesine 10655019861881571511690 referans
 numarası ithalatçı tarafından kaydedilir,
@@ -14328,6 +14462,8 @@ dikkate alınarak ya da Ek-8’de yer alan halonun kritik kullanım alanları i�
 (2) 2903.76.10.00.00 ve 2903.76.20.00.00 GTİP’li kimyasalı içeren 8424.10 GTP’de yer alan eşyanın, Ek-8’de yer alan
 halonun kritik kullanım alanlarındaki ithalatı Çevre, Şehircilik ve İklim Değişikliği Bakanlığının izni ile yapılır.
 UYGUNLUK DENETİMİ VE BELGELENDİRME – Md.6
+> 🔥 **Çıkmış:** GM 2025/S30
+
 (1) 5 inci maddenin birinci fıkrasında belirtilen kimyasalların ithalatında, bu kimyasalların çevrenin korunması yönünden
 uygunluğu OTİM KONTROL BELGESİ (Ek-4) ile belgelenir. OTİM Kontrol Belgesi, e-belge olarak düzenlenebilir.
 (2) Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, gerekli gördüğü takdirde, gümrük beyannamesinin tescili öncesinde
@@ -14558,6 +14694,8 @@ TAREKS VE FİRMA TANIMLAMASI – Md.4
 (2) Bu Tebliğ kapsamı ürünleri ithal etmek isteyen firmaların, Dış Ticarette Risk Esaslı Kontrol Sistemi Tebliği (ÜGD:
 2025/28) çerçevesinde TAREKS'te tanımlanması ve firma adına TAREKS'te işlem yapacak EN AZ BİR KULLANICININ
 YETKİLENDİRİLMİŞ olması gerekir.
+> 🔥 **Çıkmış:** GM 2023/S53
+
 İTHALATÇININ BAŞVURUSU – Md.5
 (1) Bu Tebliğ kapsamındaki denetimler Gümrük Yönetmeliğinin 181/4 fıkrası çerçevesinde GÜMRÜK BEYANNAMESİNİN
 TESCİLİ ÖNCESİNDE YAPILIR.
@@ -14699,6 +14837,8 @@ TAREKS ÜZERİNDEN ve RİSK ANALİZİNE GÖRE YAPILIR.
 (2) Bu Tebliğ kapsamı ürünleri ithal etmek isteyen firmaların, Dış Ticarette Risk Esaslı Kontrol Sistemi Tebliği (ÜGD:
 2025/28) çerçevesinde TAREKS'te tanımlanması ve firma adına işlem yapacak EN AZ BİR KULLANICININ
 YETKİLENDİRİLMİŞ OLMASI gerekir.
+> 🔥 **Çıkmış:** GM 2023/S53
+
 İTHALATÇININ BAŞVURUSU – Md.5
 (1) Bu Tebliğ kapsamındaki denetimler Gümrük Yönetmeliğinin 181/4 fıkrası çerçevesinde GÜMRÜK BEYANNAMESİNİN
 TESCİLİ ÖNCESİNDE YAPILIR.
@@ -14837,6 +14977,8 @@ sonuçları; imalatçı veya ithalatçı firma ya da kullanıcısı; giriş güm
 menşe, çıkış, sevk veya ticaret yapılan ülke ve risk tespiti için kullanılabilecek diğer bilgilerden hareketle yapılan işlemi,
 ifade eder.
 TAREKS VE FİRMA TANIMLAMASI – Md.4
+> 🔥 **Çıkmış:** GM 2025/S38
+
 (1) Oyuncakların ithalat denetimiyle ilgili TÜM İŞLEMLER TAREKS ÜZERİNDEN ve RİSK ANALİZİNE GÖRE YAPILIR.
 (2) Bu Tebliğ kapsamı ürünleri ithal etmek isteyen firmaların, Dış Ticarette Risk Esaslı Kontrol Sistemi Tebliği (ÜGD:
 2025/28) çerçevesinde TAREKS'te tanımlanması ve firma adına işlem yapacak en az bir kullanıcının yetkilendirilmiş
@@ -15103,6 +15245,8 @@ yapılır.
 (2) Bu Tebliğ kapsamı ürünleri ithal etmek isteyen firmaların, Dış Ticarette Risk Esaslı Kontrol Sistemi Tebliği (ÜGD:
 2025/28) çerçevesinde TAREKS'te tanımlanması ve firma adına işlem yapacak EN AZ BİR KULLANICININ
 YETKİLENDİRİLMİŞ OLMASI gerekir.
+> 🔥 **Çıkmış:** GM 2023/S53
+
 İTHALATÇININ BAŞVURUSU – Md.5
 (1) Bu Tebliğ kapsamındaki denetimler Gümrük Yönetmeliğinin 181/4 fıkrası çerçevesinde GÜMRÜK
 BEYANNAMESİNİN TESCİLİ ÖNCESİNDE YAPILIR.
@@ -15267,6 +15411,8 @@ yapılır.
 (2) Bu Tebliğ kapsamı ürünleri ithal etmek isteyen firmaların, Dış Ticarette Risk Esaslı Kontrol Sistemi Tebliği (ÜGD:
 2025/28) çerçevesinde TAREKS'te tanımlanması ve firma adına işlem yapacak EN AZ BİR KULLANICININ
 YETKİLENDİRİLMİŞ olması gerekir.
+> 🔥 **Çıkmış:** GM 2023/S53
+
 İTHALATÇININ BAŞVURUSU – Md.5
 (1) Bu Tebliğ kapsamındaki denetimler Gümrük Yönetmeliğinin 181/4 fıkrası çerçevesinde GÜMRÜK
 BEYANNAMESİNİN TESCİLİ ÖNCESİNDE YAPILIR.
@@ -15671,6 +15817,8 @@ YETKİLENDİRİLMİŞ OLMASI gerekir.
 
 ## Sayfa 322
 
+> 🔥 **Çıkmış:** GM 2023/S53
+
 İTHALATÇININ BAŞVURUSU – Md.5
 (1) Bu Tebliğ kapsamındaki denetimler Gümrük Yönetmeliğinin 181/4 fıkrası çerçevesinde GÜMRÜK BEYANNAMESİNİN
 TESCİLİ ÖNCESİNDE YAPILIR.
@@ -15797,6 +15945,8 @@ göre yapılır.
 (2) Bu Tebliğ kapsamındaki ürünleri ithal etmek isteyen firmaların, Dış Ticarette Risk Esaslı Kontrol Sistemi Tebliği
 (ÜGD: 2025/28) çerçevesinde TAREKS’te tanımlanması ve firma adına işlem yapacak en az bir kullanıcının
 yetkilendirilmiş olması gerekir
+> 🔥 **Çıkmış:** GM 2023/S53
+
 İTHALATÇININ BAŞVURUSU – Md.5
 (1) Bu Tebliğ kapsamındaki denetimler Gümrük Yönetmeliğinin 181/4 fıkrası çerçevesinde GÜMRÜK
 BEYANNAMESİNİN TESCİLİ ÖNCESİNDE YAPILIR.
@@ -16616,6 +16766,8 @@ uygunluğunun denetimine ilişkin usul ve esasları düzenlemektir.
 (2) Bu Tebliğ SERBEST DOLAŞIMA GİRİŞ Rejimine tabi tutulacak ürünleri KAPSAR.
 (3) Bu Tebliğ HARİÇTE İŞLEME Rejimi uyarınca ihraç edilip geri gelen eşyaları KAPSAMAZ.
 TANIMLAR – Md.3
+> 🔥 **Çıkmış:** GM 2022/S16
+
 E işareti: Araçların aksam, sistem ve ayrı teknik ünitelerinin Birleşmiş Milletler Avrupa Ekonomik Komisyonu (BM-AEK)
 Regülasyonlarına uygun tip onay belgeli olduğunu gösteren işareti,
 e işareti: Araçların aksam, sistem ve ayrı teknik ünitelerinin Avrupa Birliği Yönetmeliklerine/Regülasyonlarına uygun tip onay
@@ -16650,6 +16802,8 @@ TAREKS VE FİRMA TANIMLAMASI – Md.4
 (1) Bu Tebliğ kapsamında yer alan ürünlerin ithalat denetimiyle ilgili tüm işlemler TAREKS üzerinden ve risk analizine göre yapılır.
 (2) Bu Tebliğ kapsamı ürünleri ithal etmek isteyen firmaların, Dış Ticarette Risk Esaslı Kontrol Sistemi Tebliği (ÜGD: 2025/28)
 çerçevesinde TAREKS’te tanımlanması ve firma adına işlem yapacak en az bir kullanıcının yetkilendirilmiş olması gerekir.
+> 🔥 **Çıkmış:** GM 2023/S53
+
 İTHALATÇININ BAŞVURUSU – Md.5
 (1) Bu Tebliğ kapsamındaki denetimler Gümrük Yönetmeliğinin 181/4 fıkrası çerçevesinde GÜMRÜK BEYANNAMESİNİN TESCİLİ
 ÖNCESİNDE YAPILIR.

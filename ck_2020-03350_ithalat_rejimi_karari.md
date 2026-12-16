@@ -52,6 +52,8 @@ Ekli "İthalat Rejimi Kararı"nın yürürlüğe konulmasına;  sayılı Kanunun
 
 (2) Türkiye ile ticari ilişkilerinde ticaret ve ödemeler dengemizi bozacak nitelikte kayıtlar koyan veya uygulama yapan, anlaşmalar ile kararlaştırılan yükümlülüklerini yerine getirmeyen, ithalat rejimimizin genellik ilkesi ile bağdaşmayacak şekilde ayırıcı işlemler uygulayan ülkeler, kuruluşlar ve firmalar hakkında taraf olunan uluslararası anlaşmalar çerçevesinde uygun görülecek gerekli önlemler alınır.
 
+> 🔥🔥 **Çıkmış:** GM 2024/S34 · GMY 2025/S45
+
 (3) Ticaret politikası önlemleri; İthalatta Haksız Rekabetin Önlenmesi Hakkında , İthalatta Korunma Önlemleri Hakkında , İthalatta Kota ve Tarife Kontenjanı İdaresi Hakkında , İthalatta Gözetim Uygulanması Hakkında , Belirli Tekstil Ürünleri İthalatında Gözetim ve Korunma Önlemleri Hakkında , İkili Anlaşmalar ve Protokoller veya Diğer Düzenlemeler Kapsamı Dışında Belirli Ülkeler Menşeli Tekstil Ürünleri İthalatında Gözetim ve Korunma Önlemleri Hakkında , Türkiye'nin Ticari Haklarının Korunması Hakkında  hükümleri çerçevesinde yürütülür.
 
 **İthalat Yasak ve Kısıtlamaları**
@@ -72,11 +74,15 @@ Ekli "İthalat Rejimi Kararı"nın yürürlüğe konulmasına;  sayılı Kanunun
 
 *Tasarruflu Yazılar** ***	****	****	****	****	****	***9188869** ***	****	****	****	****	****	****	**
 
+> 🔥🔥 **Çıkmış:** GM 2022/S21 · GM 2024/S4
+
 **MADDE 7- **(1)** **Eski, kullanılmış, yenileştirilmiş, kusurlu (defolu) ve yatık (zamanla dayanıklılığını yitirmiş) eşyanın ithali izne tabidir.
 
 **İthalat İşlemlerini Yürütme**
 
 **MADDE 8- **(1)** **4/1/1961 tarihli ve  sayılı** **Vergi Usul Kanunu hükümleri uyarınca vergi kimlik numarası verilen her gerçek ve tüzel kişi ile tüzel kişilik statüsüne sahip olmamakla birlikte yürürlükteki mevzuat hükümlerine istinaden hukuki tasarruf yapma yetkisi tanınan kişi ortaklıkları ithalat işlemlerini yürütebilir.
+
+> 🔥 **Çıkmış:** GM 2021/S55
 
 (2) Ancak;
 
@@ -104,7 +110,11 @@ vergi kimlik numarasına sahip olma şartı aranmaz.
 
 (2)  listede gümrük tarife istatistik pozisyonu ve tanımları belirtilen eşyanın, "Üretimi Gerçekleştirilecek Nihai Ürün" sütununda ilgili eşyanın karşısında gösterilen ürünlerin imalinde kullanılmak kaydıyla ithal edilmesi halinde karşısında gösterilen oranda gümrük vergisi uygulanır ve bu halde gümrük mevzuatının nihai kullanıma ilişkin hükümlerine tabidir. Bu fıkra kapsamı eşyaya ek mali yükümlülük uygulanmaz.* (28.10.2021 / 31642 sayılı R.G. 4635 C.K. ile değişik)*
 
+> 🔥 **Çıkmış:** GMY 2024/S42
+
 (3)  yer alan gelişme yolundaki ülkeler, özel teşvik düzenlemesinden yararlanacak ülkeler ile en az gelişmiş ülkelere yönelik Türkiye'nin tek taraflı tercihli tarifeleri II sayılı listenin "GTS Ülkeleri" (Genelleştirilmiş Tercihler Sistemi Ülkeleri) bölümünde yer alan sütunlarda düzenlenmiştir. Genelleştirilmiş tercihler sisteminden yararlanacak ülkelerin "Hariç Sektörler" kapsamında yer alan eşyadan yapılacak ithalatta, bu ülkeler için II sayılı listenin "D.Ü." (Diğer Ülkeler) sütunu, V ve VI sayılı listede belirtilen gümrük vergisi oranlarından daha düşük olanı uygulanır. GTS Ülkelerinin sektör ve eşya kapsamını gösteren listeleri   ve  yer alır.
+
+> 🔥 **Çıkmış:** GMY 2025/S37
 
 (4) III sayılı liste (İşlenmiş Tarım Ürünleri) kapsamı eşyanın karşılarında (T1), (T2) işaretlerinin bulunduğu durumlarda, söz konusu eşya için yapılan tahlil sonuçlarına göre  (Bileşim Tablosu) kullanılarak tespit edilen kod numarasına  (Tarım Payı Tablosu) tekabül eden ek mali yükümlülük tahsil edilir. *(22.06.2021 / 31519 sayılı R.G. 4107 Karar **ile değişik. Yürürlük 07.07.2021)*
 
@@ -112,7 +122,11 @@ vergi kimlik numarasına sahip olma şartı aranmaz.
 
 **Ek ****mali yükümlülük uygulamasına ilişkin esaslar ***(22.06.2021 / 31519 sayılı R.G. 4107 Karar ile değişik. Yürürlük 07.07.2021)*
 
+> 🔥 **Çıkmış:** GM 2022/S18
+
 **MADDE 10- **(1) Ek mali yükümlülük ödenerek ithal edilecek eşya, gümrük yükümlülüğünün doğduğu tarihte geçerli miktar ve oranlar kadar ek mali yükümlülüğe tabidir. Ancak, 27/10/1999 tarihli ve 4458  Gümrük Kanununun 167 nci  çerçevesinde gümrük vergilerinden muaf olarak gerçekleştirilecek ithalat, ek mali yükümlülüğe tabi değildir.
+
+> 🔥 **Çıkmış:** GMY 2024/S35
 
 (2) Ek mali yükümlülük, gümrük yükümlülüğünün doğduğu tarihte gümrük idarelerince tahsil edilir. Bu ek mali yükümlülüğün, ilgililerce süresi içinde yatırılmaması durumunda, 21/7/1953 tarihli ve 6183  Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri uygulanır.
 
@@ -141,6 +155,8 @@ vergi kimlik numarasına sahip olma şartı aranmaz.
 **Muafiyet**
 
 **MADDE 14- **(1) Uluslararası anlaşmalara, resmi dış kredi anlaşmalarına veya kanunlara dayalı olarak çıkarılan gümrük muafiyeti veya indirimi içeren düzenlemelerin uygulanmasına devam olunur.
+
+> 🔥 **Çıkmış:** GM 2026/S61
 
 (2) Milli Savunma Bakanlığı veya adına ithalat yapacak olan kamu kurum ve kuruluşları ithalatta alınan gümrük vergisi, ek mali yükümlülük ve harçlardan muaftır.* (22.06.2021 / 31519 **sayılı R.G. 4107 Karar ile değişik. Yürürlük 07.07.2021)*
 

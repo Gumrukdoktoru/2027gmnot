@@ -1176,7 +1176,11 @@ hissini almalıdır.
 
 **Amaç, Kapsam ve Temel Tanımlar**
 
+> 🔥 **Çıkmış:** GMY 2023/S92
+
 **MADDE 1-** Bu Kanunun amacı, Türkiye Cumhuriyeti Gümrük Bölgesine giren ve çıkan eşyaya ve taşıt araçlarına uygulanacak gümrük kurallarını belirlemektir.
+
+> 🔥 **Çıkmış:** GMY 2023/S91
 
 **MADDE 2-** Türkiye Cumhuriyeti Gümrük Bölgesi, Türkiye Cumhuriyeti topraklarını kapsar. Türkiye kara suları, iç suları ve hava sahası gümrük bölgesine dahildir.
 
@@ -1190,11 +1194,15 @@ Bu Kanunda geçen Türkiye Gümrük Bölgesi ve Gümrük Bölgesi kavramları T�
 
 **1. "**Müsteşarlık" deyimi, Gümrük Müsteşarlığını;
 
+> 🔥 **Çıkmış:** GMY 2023/S66 · GMY 2023/S67
+
 **2.*** (07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[2]*** a) "Gümrük idaresi veya idareleri" deyimi, gümrük mevzuatında belirtilen işlemlerin kısmen veya tamamen yerine getirildiği merkez veya taşra teşkilatındaki hiyerarşik yönetim birimlerinin tamamını;
 
 b) "Giriş gümrük idaresi" deyimi, eşyanın Türkiye Gümrük Bölgesine getirildiği ve risk analizine dayalı giriş kontrolüne tabi tutularak geciktirilmeksizin sevk işlemlerinin yapıldığı gümrük idaresini;
 
 c) "İthalat gümrük idaresi" deyimi, Türkiye Gümrük Bölgesine getirilen eşyanın risk analizine dayalı kontrolleri de dâhil olmak üzere gümrükçe onaylanmış bir işlem ve kullanıma tabi tutulmasına ilişkin işlemlerinin yerine getirildiği gümrük idaresini;
+
+> 🔥 **Çıkmış:** GMY 2024/S47
 
 d) "İhracat gümrük idaresi" deyimi, Türkiye Gümrük Bölgesini terk edecek eşyanın risk analizine dayalı kontrolleri de dâhil olmak üzere gümrükçe onaylanmış bir işlem ve kullanıma tabi tutulmasına ilişkin işlemlerinin yerine getirildiği gümrük idaresini;
 
@@ -1214,7 +1222,11 @@ b) Bu bölgede kayıtlı işyeri, kanuni iş merkezi veya şubesi bulunan bütü
 
 b) "Serbest dolaşımda bulunmayan eşya" deyimi, serbest dolaşımda bulunan eşya dışında kalan eşya ile transit hükümleri saklı kalmak üzere Türkiye Gümrük Bölgesini fiilen terk eden eşyayı;
 
+> 🔥🔥 **Çıkmış:** GMY 2023/S71 · GMY 2026/S36
+
 **7. "**Gümrük statüsü" deyimi, eşyanın Türkiye Gümrük Bölgesinde serbest dolaşıma girmiş olup olmadığı yönünden durumunu;
+
+> 🔥🔥 **Çıkmış:** GM 2021/S72 · GMY 2022/S41 · GMY 2025/S23
 
 **8.** *(07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)*[5]* *a) "Gümrük vergileri" deyimi, ilgili mevzuat uyarınca eşyaya uygulanan ithalat vergilerinin ya da ihracat vergilerinin tümünü;
 
@@ -1232,11 +1244,15 @@ a) Eşyanın ihracatında ödenecek gümrük vergisi ile diğer eş etkili vergi
 
 b) Tarım politikası veya tarım ürünlerinin işlenmesi sonucu elde edilen bazı ürünlere uygulanan özel düzenlemeler çerçevesinde ihracatta alınacak vergileri ve diğer mali yükleri;
 
+> 🔥 **Çıkmış:** GMY 2023/S75
+
 **11. "**Yükümlü" deyimi, gümrük yükümlülüğünü[8] yerine getirmekle sorumlu bütün kişileri;
 
 **12. "**Gümrük gözetimi" deyimi, gümrük mevzuatına ve gereken hallerde gümrük gözetimi altındaki eşyaya uygulanacak diğer hükümlere uyulmasını sağlamak üzere gümrük idareleri tarafından genel olarak uygulanan işlemleri;
 
 **13.** "Gümrük kontrolü" deyimi, Türkiye Gümrük Bölgesi ile diğer ülkeler arasında taşınan eşyanın giriş, çıkış, transit, nakil ve nihai kullanımını ve serbest dolaşımda bulunmayan eşyanın durumunu düzenleyen gümrük mevzuatı ve diğer mevzuatın doğru uygulanmasını sağlamak için gümrük idareleri tarafından yürütülen; eşyanın muayenesi, beyanname verileri ile elektronik veya yazılı belgelerin varlığının ve gerçekliğinin doğrulanması, işletmelerin hesap ve diğer kayıtlarının incelenmesi, taşıma araçlarının kontrolü, bagajların ve kişilerin yanlarında ya da üstlerinde taşıdıkları diğer eşyanın kontrolü ile resmi araştırmalar ve diğer benzeri uygulamaları;*(07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[9]***
+
+> 🔥🔥🔥 **Çıkmış:** GMY 2022/S31 · GMY 2023/S31 · GMY 2024/S93 · GMY 2026/S32
 
 **14. "**Eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulması" deyimi, eşyanın,
 
@@ -1249,6 +1265,8 @@ c) Türkiye Gümrük Bölgesi dışına yeniden ihracını,
 d) İmhasını,
 
 e) Gümrüğe terk edilmesini;
+
+> 🔥🔥🔥 **Çıkmış:** GMY 2021/S26 · GMY 2022/S28 · GMY 2023/S63 · GMY 2026/S89
 
 **15.** "Gümrük rejimi" deyimi,
 
@@ -1268,6 +1286,8 @@ g) Hariçte işleme rejimini,
 
 h) İhracat rejimini;
 
+> 🔥 **Çıkmış:** GMY 2023/S84
+
 **16. "**Gümrük beyanı" deyimi, belirlenen usul ve esaslar çerçevesinde eşyanın bir gümrük rejimine tabi tutulması talebinde bulunulmasını;
 
 **17. "**Beyan sahibi" deyimi, kendi adına beyanda bulunan kişiyi veya adına beyanda bulunulan kişiyi;
@@ -1286,6 +1306,8 @@ b) "Asıl sorumlu" deyimi, transit rejiminde rejim hak sahibini; *Tasarruflu Yaz
 
 **23.** "Eşya" deyimi, her türlü madde, ürün ve değeri;
 
+> 🔥 **Çıkmış:** GM 2021/S13
+
 **24.** *(07.07.2009/27281 R.G. 5911 **s.k**. ile eklenmiştir) *"Risk" deyimi, Türkiye Gümrük Bölgesi ve diğer ülkeler arasında taşınan eşyanın giriş, çıkış, transit, nakil ve nihai kullanımına ve serbest dolaşımda bulunmayan eşyaya ilişkin olarak,
 
 a) Ulusal ya da uluslararası düzeyde alınmış önlemlerin doğru bir şekilde uygulanmasını engelleyen,
@@ -1296,7 +1318,11 @@ c) Ülkenin güvenlik ve emniyetine, kamu güvenliği ve kamu sağlığına, çe
 
 bir olayın ortaya çıkma ihtimalini;
 
+> 🔥 **Çıkmış:** GM 2021/S2
+
 **25.** *(07.07.2009/27281 R.G. 5911 **s.k**. ile eklenmiştir) *"Risk yönetimi" deyimi, riskin sistematik olarak tanımlanması ve riskin en aza indirilmesi için gerekli olan tüm önlemlerin uygulanması amacıyla ulusal ve uluslararası kaynak ve stratejilere dayanılarak veri ve bilgi toplanmasını, risk analizi ve değerlendirilmesini, alınacak önlemlerin belirlenmesini ve uygulanmasını, bu sürecin işleyiş ve sonuçlarının düzenli olarak izlenmesi ve gözden geçirilmesini;
+
+> 🔥🔥 **Çıkmış:** GM 2026/S40 · GMY 2023/S45 · GMY 2025/S22
 
 **26. **"Gümrüklenmiş değer" deyimi, Uluslararası  Sözleşmesine göre belirlenecek; ithal eşyası için eşyanın CIF kıymeti ile gümrük vergileri toplamını, ihraç eşyası için FOB kıymeti ile gümrük vergileri toplamını;* (11.04.2013 tarihli, 28615 sayılı R.G. 6455 **s.k**. ile eklenmiştir)*
 
@@ -1364,6 +1390,8 @@ l) Kanun: 27/10/1999 tarihli ve 4458 sayılı Gümrük Kanununu,
 
 m) Risk analizi: Tanımlanmış risklerin ne kadar sıklıkla ortaya çıkabileceğinin ve bunların sonuçlarının büyüklüğünün belirlenmesi için mevcut bilginin sistematik kullanımını,
 
+> 🔥🔥 **Çıkmış:** GMY 2023/S36 · GMY 2026/S33
+
 n) Ticaret politikası önlemleri: Gözetim, korunma önlemleri, miktar kısıtlamaları ve ithalat veya ihracat yasaklamaları gibi eşyanın ithal ve ihracı ile ilgili hükümlerle belirlenmiş tarife dışı önlemleri, *(İthalat Rejim Kararındaki tanım *
 
 o) Türkiye Gümrük Bölgesi veya Gümrük Bölgesi: Türkiye Cumhuriyeti topraklarını, karasularını, iç sularını ve hava sahasını kapsayan Türkiye Cumhuriyeti Gümrük Bölgesini,
@@ -1386,6 +1414,8 @@ ifade eder.
 
 Transit taşımacılık yapan veya arızi olarak beyanda bulunan kişiler hariç olmak üzere, temsilci Türkiye Gümrük Bölgesinde yerleşik bulunan kişilerdir.
 
+> 🔥🔥 **Çıkmış:** GMY 2021/S22 · GMY 2022/S79
+
 Temsil, doğrudan veya dolaylı olabilir. Temsilci, doğrudan temsil durumunda başkasının adına ve hesabına  hareket eder. Dolaylı temsil durumunda ise kendi adına, ancak başkasının hesabına hareket eder. Temsilci, temsil edilen kişi namına hareket ettiğini beyan etmek, temsilin doğrudan veya dolaylı olduğunu belirtmek ve sahip olduğu temsil yetki belgesini gümrük idarelerine ibraz etmek zorundadır.
 
 Bir başka kişi adına veya hesabına hareket ettiğini beyan etmeyen ya da bir temsil yetkisine sahip olmadığı halde, başka bir kişi adına ya da hesabına hareket ettiğini beyan eden kişi, kendi adına ve kendi hesabına hareket ediyor .
@@ -1393,6 +1423,8 @@ Bir başka kişi adına veya hesabına hareket ettiğini beyan etmeyen ya da bir
 maddenin 1 inci fıkrasında belirtilen kişiler gümrük idarelerinde dolaylı temsilci olarak iş takip edebilirler.
 
 **Gümrüklerde İş Takibi ve Gümrük Müşavirleri**
+
+> 🔥🔥 **Çıkmış:** GMY 2021/S90 · GMY 2023/S89
 
 **GÜMRÜK KANUNU****  ****MADDE 225- l.** Eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulmasına ilişkin faaliyetler,  hükümleri çerçevesinde, sahipleri ile bunların adına hareket edenler tarafından doğrudan temsil yoluyla veya gümrük müşavirleri tarafından dolaylı temsil yoluyla takip edilir ve sonuçlandırılır. Gerçek kişinin doğrudan temsil yoluyla iş takibi, geçerli vekaletnameye istinaden ticari miktar ve mahiyet arz etmeyen eşyanın ve özel kullanıma mahsus taşıt araçlarının gümrük işlemleri ile ilgili olarak mümkündür. Posta yolu ve hızlı kargo taşımacılığı kapsamında gelen ya da gönderilen, miktarı ve değeri Cumhurbaşkanınca belirlenecek eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulması faaliyetlerinin takip edilip sonuçlandırılmasında, posta idaresi ya da hızlı kargo taşımacılığı yapan şirketler dolaylı temsilci olarak yetkili kılınabilir.* *
 
@@ -1404,11 +1436,17 @@ Doğrudan veya dolaylı temsilcilerin bu Kanunda öngörülen faaliyetlerini yap
 
 **GÜMRÜK KANUNU****  ****MADDE 226- 1.** Gümrük müşavirleri her türlü gümrük işlemini takip ederek sonuçlandırabilirler.
 
+> 🔥 **Çıkmış:** GMY 2022/S100
+
 **2. **Gümrük müşavir yardımcıları bir gümrük müşavirinin yanında çalışır ve onun adına gümrük idarelerinde iş takip edebilirler. Gümrük müşavir yardımcılarının gümrüklerde iş takibine ilişkin sınırlandırmalar yapmaya Gümrük Müsteşarlığı yetkilidir.
 
 **3.** Stajyerler, gümrük idarelerinde iş takibi yapamaz.* *
 
+> 🔥 **Çıkmış:** GMY 2026/S96
+
 **4.** Gümrük müşavir yardımcılarının ve stajyerlerin fiil ve hareketlerinden doğacak mali sorumluluk, yanında çalıştıkları gümrük müşavirine aittir.* *
+
+> 🔥 **Çıkmış:** GMY 2025/S98
 
 **GÜMRÜK KANUNU****  ****MADDE 227****- l.** Gümrük müşavir yardımcısı olabilecek kişilerin aşağıda belirtilen koşullara sahip olmaları gerekir.
 
@@ -1418,6 +1456,8 @@ b) Medeni hakları kullanma ehliyetine sahip bulunmak,
 
 c) Kamu haklarından mahrum bulunmamak,
 
+> 🔥 **Çıkmış:** GMY 2022/S63
+
 d) Taksirli suçlar hariç olmak üzere; affa uğramış olsalar dahi, ağır hapis veya beş yıldan fazla hapis ya da kaçakçılık, zimmet, ihtilas, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, dolanlı iflas, yalan yere şahadet, suç tasnii, iftira *(…)*ile resmi ihale ve alım satımlara fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, terörün finansmanı, Devlet sırlarını açığa vurma, vergi kaçakçılığı veya vergi kaçakçılığına teşebbüs suçları ile 12/4/1991 tarihli ve  sayılı Terörle Mücadele Kanunu kapsamı suçlar ile örgütlü suçlardan hüküm giymemiş olmak
 
 e) Ceza veya disiplin soruşturması sonucunda memuriyetten çıkarılmış olmamak,
@@ -1426,6 +1466,8 @@ f) i) Hukuk, iktisat, maliye, işletme, muhasebe, bankacılık, kamu yönetimi, 
 
 ii) Diğer öğretim kurumlarından lisans seviyesinde mezun olduktan sonra (i) alt bendinde belirtilen bilim dallarından lisans üstü seviyede diploma almış olmak ya da ön lisans eğitimi veren gümrük, dış ticaret ve Avrupa Birliği* *konularında uzmanlık programı olan meslek yüksek okullarından mezun olmak,
 
+> 🔥🔥 **Çıkmış:** GMY 2021/S83 · GMY 2026/S94
+
 g) Staj amacıyla bir gümrük müşavirinin yanında bir yıl* *çalışmış olmak,
 
 h) Yapılan gümrük mevzuatı ve gümrüğe ilişkin iktisadi, ticari ve mali konuları kapsayan sınavda başarılı olmak,
@@ -1433,6 +1475,8 @@ h) Yapılan gümrük mevzuatı ve gümrüğe ilişkin iktisadi, ticari ve mali k
 **2.** a) Gümrük idaresinde en az onbeş yıl çalışıp da görevlerinden istifa ederek veya emekli olarak ayrılan memurlardan 1 inci fıkradaki koşulları taşıyanlar, staj koşulu aranmaksızın gümrük müşavir yardımcısı sınavına girebilirler.
 
 b) Gümrük idaresinde en az on beş yıl çalışıp da bunun üç yılını gümrük muayene memuru, gümrük başmemuru ve gümrük müdür yardımcısı görevlerinde geçirenlerden, görevlerinden istifa eden veya emekliye ayrılan ve 1 inci fıkradaki koşulları taşıyanlar sınav ve staj koşulu aranmaksızın gümrük müşavir yardımcısı olabilirler.
+
+> 🔥 **Çıkmış:** GMY 2024/S94
 
 **3. **Yukarıda belirtilen koşulları yerine getirenlere gerekli müracaat belgelerinin tamamlanmasından itibaren altmış gün içinde Gümrük Müsteşarlığı tarafından Gümrük Müşavir Yardımcılığı İzin Belgesi verilir. Gümrük müşavir yardımcıları ancak bu izin belgesini aldıktan sonra mesleki faaliyette bulunabilirler.
 
@@ -1446,7 +1490,11 @@ b) Gümrük idaresinde gümrük başmüdürü, gümrük muhafaza başmüdürü, 
 
 **GÜMRÜK KANUNU****  ****MADDE 229**- **1.** Gümrük müşavirleri tebligat adreslerinde kullanılacak çalışma yerlerini, bu yerin bağlı bulunduğu Gümrük ve Muhafaza Başmüdürlüğüne* *yazı ile bildirirler.
 
+> 🔥 **Çıkmış:** GMY 2021/S37
+
 **2.** Gümrük müşavirliğinin bir özel hukuk tüzel kişiliği oluşturularak yürütülmesi halinde, gümrük müşavirlerinin kuracağı tüzel kişiliklere gümrük müşavir yardımcıları da ortak olabilirler. Ancak, gümrük müşaviri ve gümrük müşavir yardımcısı birden fazla tüzel kişiliğe ortak olamaz. Gümrük müşavirliğinin bir tüzel kişilik olması halinde, gümrük beyannamesi veya beyanname kabul edilen diğer belgeler üzerine imzasını atmış olanların vergi kaybına neden olan durumu bildiği veya bilmesi gerektiği hallerde, bunlar gümrük idaresine karşı bağlı bulundukları tüzel kişilikle birlikte müteselsilen sorumlu olurlar. Bu hallerde, ilgili gümrük müşavirinin kişisel cezai sorumluluğu saklı kalmak kaydıyla, işlemi yapan kişi ile birlikte tüzel kişilik de gümrük idaresince alınan vergiler ve verilen para cezaları yönünden müteselsilen sorumludur.
+
+> 🔥🔥 **Çıkmış:** GMY 2023/S23 · GMY 2026/S92
 
 **GÜMRÜK KANUNU****  ****MADDE 230-** Gümrük müşavirleri, kanunlara göre tutmaya mecbur oldukları ticari veya kanuni defterlerini, vekaletname ve sözleşmelerini; işlerine dair yazdıkları ve aldıkları mektup, faks, telgraf ve benzeri belgeler ile düzenledikleri fatura, makbuz ve masraflarına ilişkin belgelerin asıllarını ve örneklerini özel kanunlardaki hükümler saklı kalmak kaydıyla beş yıl** **muhafaza etmeye; bunları gümrük müfettişi, gümrük müfettiş yardımcısı, kontrolör, stajyer kontrolör ve yetkili gümrük amir ve memurlarına göstermeye; bunların incelenmesine, denetlenmesine izin vermeye ve gerektiğinde yazılı istek üzerine bunları yukarıda belirtilen görevlilere ibraz etmeye** **mecburdurlar.
 
@@ -1546,6 +1594,8 @@ RODER 07
 
 (2) Posta yolu ve hızlı kargo taşımacılığına konu, miktar ve değeri  225 inci  göre belirlenen eşyanın gümrük işlemleri, posta idaresi ya da hızlı kargo taşımacılığı yapan şirketlerce vekaletname ibraz edilmeksizin, dolaylı temsilci olarak sonuçlandırılabilir.
 
+> 🔥 **Çıkmış:** GMY 2021/S76
+
 (3) Gümrük idarelerinde dolaylı temsil yoluyla iş takibini, eşya sahibince verilmiş noter tasdikli vekaletnameyi haiz gümrük müşavirleri yapabilir. Ancak kamu kurum ve kuruluşlarınca verilecek vekâletnamelerde noter onayı aranmaz
 
 Vekaletnamelerde en az aşağıdaki hususlara yer verilir;
@@ -1570,11 +1620,15 @@ c) 1) Devlet, belediye ve özel idarelerle, diğer kamu tüzel kişilerinin memu
 
 2) Bu kurumlarda çalışan memurların durumu, gümrüğe resmi bir belge ile ispat olunur. Gümrük işlemlerini takibe yetkili memurların değiştirilmesi halinde bu durum gümrük idarelerine bildirilir. Bu memurların gerek gümrük beyannamelerinde ve gerekse diğer belgeler üzerinde imzalarının yanına kuruluş unvanını eklemeleri gerekir.
 
+> 🔥 **Çıkmış:** GMY 2025/S99
+
 ç) Kara, deniz ve havayolu işletmeleri ile nakliyeci kuruluş temsilcileri, taşıdıkları eşyanın sadece transit işlemlerini doğrudan temsil yoluyla takip edebilir.
 
 (5) Bu maddede belirtilen vekaletname ve temsilnamelerin gümrük idaresine verilmesi ve bunların düzenli bir şekilde saklanması gerekir. Söz konusu vekaletname ve temsilnameleri ibraz etmeyen kişilerin iş takip etmeleri yasaktır.
 
 (6) Eşya sahipleri veya 561 inci maddede belirtilen kişiler tarafından imzalanan beyannameler ile bu beyannameler kapsamı eşya ve söz konusu eşyanın beyan edildiği gümrük rejimine ilişkin hükümlerin uygulanması için gerekli olan belgeler gümrük müşavir yardımcıları tarafından da verilebilir.
+
+> 🔥 **Çıkmış:** GMY 2025/S100
 
 (7) Gümrük müşavir yardımcıları, beyanda bulunmak üzere muayenelerde gümrük müşaviri yerine hazır bulunabilir ancak, eşya sahiplerine yapılacak tebliğleri kabul edemez ve onların adına sözlü veya yazılı istek veya itirazda bulunamaz. Vekâletnameleri olmak kaydıyla gümrük işlemleri bitirilmiş eşyayı geçici depolama yeri veya antrepodan çıkarabilir.
 
@@ -1588,9 +1642,15 @@ c) 1) Devlet, belediye ve özel idarelerle, diğer kamu tüzel kişilerinin memu
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 563** - (1) Gümrük müşavirleri imzaladıkları beyanname ile ilgili cezai hükümlerin uygulanması açısından beyannamede belirtilen bilgiler ile beyannameye ekli belgelerin doğruluğundan ve ilgili rejimin gerektirdiği bütün yükümlülüklere uyulmasından, Kanunun  maddesinin ikinci fıkrası saklı kalmak kaydıyla, sorumludur.
 
+> 🔥🔥 **Çıkmış:** GM 2026/S77 · GMY 2021/S84 · GMY 2023/S26
+
 (2) Gümrük müşavirleri; şahıslarına ve şirketlerine ait ibrazı zorunlu izin belge numarası, şirket adı, şirketi temsile yetkili kişiler, ticaret sicil gazetesi vb. bilgi ve belgelerde değişiklik olması halinde bunları bir hafta içinde gümrük müşavirleri derneklerine bildirirler. Söz konusu bilgi ve belgeler dernekler tarafından en geç bir hafta içerisinde ilgili başmüdürlüğe gönderilir. Değişiklik olmayan hallerde ise durum her yılın ikinci ayı içerisinde bir yazı ile gümrük müşavirleri dernekleri vasıtasıyla bağlı bulunulan başmüdürlüğe bildirilir.
 
+> 🔥 **Çıkmış:** GMY 2023/S30
+
 (3) Gümrük müşavirleri yanlarında çalışan müşavir yardımcıları ve stajyerlerin görevden ayrılmaları halinde, bunlar için ilişik kesme belgesi düzenler ve yanlarında çalışmaya başlayacaklardan da bu belgeyi arar. İlk defa göreve başlayacak gümrük müşavir yardımcıları ve stajyerler bu hükmün dışındadır. Müşavir yardımcıları ve stajyerlerin göreve başlama ve ayrılmaları, ilgili gümrük müşaviri tarafından bir hafta içinde gümrük müşavirleri derneğine, bu dernek tarafından da bir hafta içinde bağlı bulunulan gümrük ve muhafaza* *başmüdürlüğüne yazı ile bildirilir. Söz konusu bildirimlere sigorta müdürlükleri tarafından onaylanmış sigortalı işe giriş bildirgesinin bir örneği eklenir. Stajyerlik ve gümrük müşavir yardımcılığı için gerekli bir ve iki yıllık sürelerin hesaplanmasında sigortalı olarak işe başlama tarihi ve sigortalı olarak çalışılan süre dikkate alınır.* *
+
+> 🔥 **Çıkmış:** GMY 2021/S85
 
 (4) Herhangi bir gümrük müşavirliği şirketine bağlı olmaksızın müstakil olarak dolaylı temsilci sıfatıyla gümrük işlemlerini takip eden gümrük müşavirleri, gördükleri hizmet karşılığında elde edecekleri her tür gelir için hesabına beyanda bulundukları kişi veya kuruluş ya da taşımacılara serbest meslek makbuzu düzenlemek zorundadır. Bu kişilerin yaptıkları hizmet karşılığında başka bir şirket veya kişi fatura, makbuz veya benzeri belge düzenleyemez.
 
@@ -1698,6 +1758,8 @@ d) Türk Gümrük Tarife Cetveli ve İzahnâmesi.
 
 (3) Müşavirlerin çalışma yeri olan başmüdürlük ve müdürlükçe gümrük müşavirleri ve gümrük müşavir yardımcıları için fotoğraflı bir sicil kütüğü tutulur.
 
+> 🔥 **Çıkmış:** GMY 2021/S77
+
 (4) Gümrük müşavirlerine verilecek izin belgeleri  Harçlar Kanunu uyarınca ruhsat harcına tabidir.
 
 (5) Sınavsız gümrük müşaviri ve gümrük müşavir yardımcısı olabileceklerden Gümrük Müşavirliği İzin Belgesi veya Gümrük Müşavir Yardımcılığı İzin Belgesi almak isteyenlerin İzin Belgesi müracaatları, faaliyette bulunmak istedikleri bölgedeki Gümrük Müşavirleri Derneği vasıtasıyla yapılır ve adına düzenlenen İzin Belgesi aynı dernek aracılığıyla kişiye teslim edilir.
@@ -1789,6 +1851,8 @@ b) Elektronik ortamda beyanda bulunma işlemlerini doğrudan veya dolaylı temsi
 <!-- ===== KONU 3: 3-YYS ===== -->
 
 ## 3. 3-YYS
+
+> ⚠️ **[27.11.2026 / 33443 R.G. — CB Kararı 12025]:** AB–Türkiye Gümrük İşbirliği Komitesinin 16.07.2026 tarihli **1/2026 sayılı YYS (AEO) Karşılıklı Tanıma Kararı** onaylandı (uygulama karşılıklı bildirimi izleyen ayın ilk günü; YYS E-Başvuru Sisteminde veri paylaşım onayı gerekir; muayenede öncelik ve risk analizinde olumlu unsur sağlar).
 
 **BİRİNCİ KİTAP**
 
@@ -1930,7 +1994,11 @@ ifade eder.
 
 **(1) ****YYS'nin**** temel koşulları**
 
+> 🔥 **Çıkmış:** GMY 2025/S88
+
 Aşağıdaki koşulları sağlayan gerçek veya tüzel kişilere yetkilendirilmiş yükümlü statüsü tanınır:
+
+> 🔥 **Çıkmış:** GMY 2022/S93
 
 **5 inci madde [Güvenilirlik koşulu]**
 
@@ -1939,6 +2007,8 @@ Aşağıdaki koşulları sağlayan gerçek veya tüzel kişilere yetkilendirilmi
 **7 ****nci**** madde [Mali yeterlilik koşulu]**
 
 **8 inci madde [Emniyet ve güvenlik koşulu]**
+
+> 🔥 **Çıkmış:** GMY 2021/S25
 
 Gümrük mevzuatına göre **serbest bölgeler dâhil Türkiye Gümrük Bölgesinde yerleşik olmak,**
 
@@ -2146,7 +2216,11 @@ a) **Eksik beyan usulü**
 
 b) **Kısmi teminat uygulaması**
 
+> 🔥 **Çıkmış:** GM 2023/S70
+
 **(8) Talep ve ek koşullarla yararlanılabilecek basitleştirilmiş uygulamalar**
+
+> 🔥 **Çıkmış:** GM 2022/S7
 
 Yetkilendirilmiş yükümlü statüsü sahiplerinin aşağıdaki uygulamalardan faydalanmalarına;
 
@@ -3224,9 +3298,13 @@ ibraz edilir.
 
 **(1) Genel başvuru yeri**
 
+> 🔥 **Çıkmış:** GM 2024/S95
+
 Başvurular, **Ek-20'de yer alan tabloya göre belirlenecek yetkili bölge müdürlüğüne** yapılır.
 
 **(2) Kamu kurum ve kuruluşlarının başvuru yeri**
+
+> 🔥 **Çıkmış:** GMY 2025/S86
 
 Aşağıdakilerin yetkilendirilmiş yükümlü sertifikası başvuruları **Orta Anadolu Gümrük ve Dış Ticaret Bölge Müdürlüğüne** yapılır:
 
@@ -3894,6 +3972,8 @@ Yetkilendirilmiş yükümlü sertifikası, **düzenlendiği tarihten sonraki ilk
 
 **(2) Geçerlilik süresi**
 
+> 🔥 **Çıkmış:** GMY 2024/S76
+
 **154 ilâ ****156 ****ncı**** madde hükümleri [Sertifikanın askıya alınması, geri alınması ve iptaline ilişkin hükümler]** saklı kalmak kaydıyla;
 
 yetkilendirilmiş yükümlü sertifikası **süresiz olarak geçerlidir.**
@@ -4492,6 +4572,8 @@ Bu tesisler **13/8 [Sonradan eklenecek tesislere ilişkin değerlendirme]** uyar
 
 **(1) Sonradan temin edilebilecek belgeler**
 
+> 🔥 **Çıkmış:** GM 2023/S43
+
 Sertifika sahibi kişilerce, **Gümrük Yönetmeliğinin 143, 154 ve ****163 üncü**** maddelerinde belirtilen koşullar saklı kalmak kaydıyla**, aşağıdaki belgelerden bir veya daha fazlası **beyannamenin tescilinden sonra temin edilmek üzere** beyanda bulunulabilir:
 
 a) **Fatura**
@@ -4933,6 +5015,8 @@ Ancak ihlale konu beyannamelerin **her biri için ayrı ayrı Kanunun 241/1 hük
 **MADDE 27**
 
 **(1) Kısmi teminat oranı**
+
+> 🔥 **Çıkmış:** GMY 2021/S82
 
 Aşağıdaki rejimlere tabi tutulan eşya için teminat alınmasının öngörüldüğü durumlarda;
 
@@ -8010,6 +8094,8 @@ izin verilebilir.
 
 **b)** Başvuru yılından bir önceki takvim yılı veya başvurunun yapıldığı ayın ilk gününden geriye dönük **1 yıl içerisinde**, aşağıdaki koşullardan **en az birini** sağlamak:
 
+> 🔥 **Çıkmış:** GM 2024/S96
+
 **1)** En az **500 transit beyannamesi (TIR Karnesi dâhil)** kapsamında eşya transit etmiş olmak.
 
 **2)** En az **300'ü transit beyanı (TIR Karnesi dâhil)** olmak kaydıyla toplam **500 transit beyanı ve özet beyan** kapsamında işlem yapmış olmak.
@@ -8591,6 +8677,8 @@ Başvurunun yapıldığı bölge müdürlüğünce **başvuru sahibine bildirimd
 İlişkili olduğu **transit beyanı ve eklerindeki bilgilerle karşılaştırılarak kontrol edilir.**
 
 Ardından güvenli depolama alanına alınır.
+
+> 🔥 **Çıkmış:** GM 2023/S42
 
 Giriş kayıtları asgari olarak şunları içerir:
 
@@ -10121,6 +10209,8 @@ Bu taşımalar;
 **MADDE 123**
 
 **(1) Teminat — 500.000 Avro**
+
+> 🔥 **Çıkmış:** GM 2025/S92
 
 İthalatta yerinde gümrükleme izninin kullanılabilmesi için;
 
@@ -12338,6 +12428,8 @@ Ancak diğer mevzuat hükümleri saklı kalmak kaydıyla **her bir aykırılık 
 
 **(1) Sağlanabilecek kolaylıklar**
 
+> 🔥 **Çıkmış:** GM 2026/S11
+
 Yetkilendirilmiş yükümlü statüsü sahibi kişilere aşağıdaki **emniyet ve güvenlik kontrollerine ilişkin kolaylıklardan yararlanma izni** verilebilir:
 
 **a)** Azaltılmış zorunlu bilgilerden oluşan **özet beyan verme kolaylığı.**
@@ -12894,6 +12986,8 @@ sertifika, sertifika kapsamındaki **tüm hak ve yetkilerle birlikte süresiz ol
 
 **(1) İptal halleri**
 
+> 🔥 **Çıkmış:** GM 2025/S90
+
 Sertifika aşağıdaki hallerde, sertifikayı düzenleyen Bölge Müdürlüğünce **iptal edilir:**
 
 **a)** Sertifikanın;
@@ -13120,6 +13214,8 @@ gümrük idaresince ibrazı istendiğinde sunulmak üzere **firma bünyesinde sa
 
 **6/1-(a) ilâ (h) bentleri ile 8 inci maddede sayılanlar dışında kalan ön incelemeye konu koşulların tamamının** karşılanıp karşılanmadığı;
 
+> 🔥 **Çıkmış:** GMY 2025/S87
+
 sertifikanın düzenlendiği tarihten itibaren **her 5 yılda bir** sertifikayı düzenleyen Bölge Müdürlüğünce ön izlemeye tabi tutulur.
 
 Ön izleme;
@@ -13279,6 +13375,8 @@ uyarınca işlem yapılır.
 **(1) Yerinde izleme — Her 5 yılda bir**
 
 **13/2 ve 13/6'da yer alan yerinde incelemeye konu koşulların** karşılanıp karşılanmadığı;
+
+> 🔥 **Çıkmış:** GMY 2026/S74
 
 sertifikanın düzenlendiği tarihten itibaren **her 5 yılda bir**, sonradan kontrol yetkilisi tarafından sertifika sahibinin tesislerinde gerçekleştirilecek **yerinde izleme ile tespit edilir.**
 
@@ -13780,6 +13878,8 @@ diğer kamu kurum ve kuruluşlarınca **kontrol edilmeyecek eşya grupları;**
 
 **Onaylanmış kişi statüsü verilebilecek kişiler**
 
+> 🔥 **Çıkmış:** GMY 2024/S75
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****22 -**** **(1) Gümrük mevzuatı kapsamında gümrük işlem ve uygulamalarının kolaylaştırılması amacıyla belirlenen basitleştirilmiş usul, uygulama ve yetkilerden yararlanmak üzere 23 ve 24 üncü maddelerde belirlenmiş koşulları sağlayan, Türkiye Gümrük Bölgesinde yerleşik ve en az iki yıldır fiilen faaliyette bulunan gerçek ve tüzel kişilere talep etmeleri halinde onaylanmış kişi statüsü verilir.
 
 (2) 24 üncü maddede belirtilen devir, birleşme veya kısmi bölünme hallerinde onaylanmış kişi statü belgesi başvurusunda bulunacak kişilerden birinci fıkrada belirtilen en az iki yıldır fiilen faaliyette bulunma koşulu aranmaz.* *
@@ -13793,6 +13893,8 @@ diğer kamu kurum ve kuruluşlarınca **kontrol edilmeyecek eşya grupları;**
 a) Yönetim kurulu üyeleri, sermayesinin yüzde on ve fazlasına sahip gerçek kişiler ile gümrük ve dış ticaret işlemlerinde temsil yetkisini haiz çalışanlarının; devletin güvenliğine karşı suçlar, anayasal düzene ve bu düzenin işleyişine karşı suçlar, devlet sırlarına karşı suçlar ve casusluk, zimmet, irtikâp, rüşvet, güveni kötüye kullanma, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma, hileli iflas, yalan tanıklık, suç uydurma ve iftira suçları ile ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan mal varlığı değerlerini aklama, uyuşturucu veya uyarıcı madde imal ve ticareti suçlarından ve bilişim alanında suçlardan mülga 1/3/1926 tarihli ve 765 sayılı Türk Ceza Kanunu ile 26/9/2004 tarihli ve  sayılı Türk Ceza Kanununa; vergi kaçakçılığı veya vergi kaçakçılığına teşebbüs suçlarından 4/1/1961 tarihli ve  sayılı Vergi Usul Kanununa; mülga 7/1/1932 tarihli ve  sayılı Kaçakçılığın Men ve Takibine Dair Kanuna, mülga 10/7/2003 tarihli ve  sayılı Kaçakçılıkla Mücadele Kanununa, 21/3/2007 tarihli ve  sayılı Kaçakçılıkla Mücadele Kanununa, 19/4/1990 tarihli ve  sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanununa, 20/2/1930 tarihli ve  sayılı Türk Parasının Kıymetini Koruma Hakkında Kanuna, 4/12/2003 tarihli ve 5015 sayılı Petrol Piyasası Kanununa, 11/10/2006 tarihli ve  sayılı Suç Gelirlerinin Aklanmasının Önlenmesi Hakkında Kanuna, 12/6/1933 tarihli ve  sayılı Uyuşturucu Maddelerin Murakabesi Hakkında Kanuna, 3/6/1986 tarihli ve  sayılı Uyuşturucu Maddelerle İlgili Kanuna muhalefetten ceza veya mahkumiyet kararı bulunmaması,* *
 
 b) Yetkilendirilmiş gümrük müşaviriyle onaylanmış kişi statüsü başvurusunun ön incelemesi için sözleşme yapıldığı ayın ilk gününden geriye dönük iki yıl içerisinde, on ikişer aylık iki dönem ayrı ayrı olmak üzere, her bir dönem içerisinde vergi kaybına neden olan gümrük mevzuatı ihlali nedeniyle, haklarında Kanunun  inci maddeleri uyarınca Kanunun 241 inci maddesinin birinci fıkrasında öngörülen usulsüzlük cezasının üç katını aşan tutarda düzenlenmiş ceza kararı toplam sayısının, beşten fazla olmak koşuluyla, her bir dönemde işlem gören ithalat ve ihracata ilişkin gümrük beyannamesi toplam sayısının yüzde birini aşmaması,* *
+
+> 🔥 **Çıkmış:** GMY 2026/S24
 
 c) Yetkilendirilmiş gümrük müşaviriyle onaylanmış kişi statüsü başvurusunun ön incelemesi için sözleşme yapıldığı ayın ilk gününden geriye dönük iki yıl içerisinde, on ikişer aylık iki dönem ayrı ayrı olmak üzere, her bir dönem içerisinde vergi kaybına neden olan gümrük mevzuatı ihlali nedeniyle, haklarında Kanunun 234 ila 238 inci maddeleri uyarınca Kanunun  maddesinin birinci fıkrasında öngörülen usulsüzlük cezasının yetmiş beş katını aşan tutarda düzenlenmiş ceza kararı sayısı ve yine aynı tutardaki usulsüzlük cezasının ikiyüzelli katını aşan 3065 sayılı Katma Değer Vergisi Kanununun  maddesi ve 4760 sayılı Özel Tüketim Vergisi Kanununun  maddesi uyarınca düzenlenmiş ceza kararı sayısı toplamlarının, ikiden fazla olmak koşuluyla, her bir dönemde işlem gören ithalat ve ihracata ilişkin gümrük beyannamesi toplam sayısının binde üçünü aşmaması,
 
@@ -13842,9 +13944,13 @@ koşullarının tamamının sağlanması gerekir.
 
 a) Dış ticaret performansına ilişkin olarak aşağıdaki koşullardan en az birinin sağlanması:
 
+> 🔥 **Çıkmış:** GM 2025/S91
+
 1) Yetkilendirilmiş gümrük müşaviriyle onaylanmış kişi statüsü başvurusunun ön incelemesi için sözleşme yapıldığı ayın ilk gününden geriye dönük iki yıl içerisinde, on ikişer aylık iki dönem ayrı ayrı olmak üzere, her bir dönem itibarıyla asgari iki milyon FOB/ABD doları tutarında fiili ihracat yapılmış olması.* *
 
 2) Yetkilendirilmiş gümrük müşaviriyle onaylanmış kişi statüsü başvurusunun ön incelemesi için sözleşme yapıldığı ayın ilk gününden geriye dönük iki yıl içerisinde, on ikişer aylık iki dönem ayrı ayrı olmak üzere, her bir dönem içerisinde gerçekleştirilen ithalat ve fiili ihracat toplamının asgari bir milyon FOB/ABD doları fiili ihracat olmak üzere yedi milyon ABD doları tutarında olması
+
+> 🔥 **Çıkmış:** GM 2021/S18
 
 b) Yetkilendirilmiş gümrük müşaviriyle onaylanmış kişi statüsü başvurusunun ön incelemesi için sözleşme yapıldığı tarihten geriye dönük bir yıl içinde ortalama en az otuz işçi istihdam ediyor olması.
 
@@ -13948,7 +14054,11 @@ ifade eder.
 
 **MADDE ****4 -** (1) Gümrük Yönetmeliğinin 23 ve 24 üncü maddelerinde belirlenmiş koşulları sağlayan, gümrük mevzuatına göre Türkiye Gümrük Bölgesinde yerleşik gerçek ve tüzel kişilere, gümrük mevzuatı kapsamında belirlenen basitleştirilmiş usuller, uygulama ve yetkilerden yararlanmak üzere onaylanmış kişi statüsü tanınır.
 
+> 🔥🔥 **Çıkmış:** GMY 2022/S94 · GMY 2025/S89 · GMY 2026/S73
+
 (2) Onaylanmış kişi statüsü sahiplerince, adlarına düzenlenen statü belgesi kapsamında belgelerinin geçerlilik süresi boyunca eksik beyan usulü, kısmi teminat uygulaması ile 42/A maddesinin ikinci fıkrasında yer alan beyanın kontrol türüne ilişkin kolaylaştırmadan yararlanılabilir.
+
+> 🔥 **Çıkmış:** GM 2024/S97
 
 (3) Onaylanmış kişi statüsü sahiplerine, talep etmeleri halinde, adlarına düzenlenen statü belgesi kapsamında belgenin geçerlilik süresi boyunca 31 ila 42 nci maddeler kapsamında götürü teminat yetkisi tanınabilir.
 
@@ -14302,6 +14412,8 @@ b) Dâhilde işleme rejimi dışında bu Tebliğin götürü teminat hükümleri
 
 **Götürü teminat uygulamasından yararlanılabilecek durumlar**
 
+> 🔥 **Çıkmış:** GM 2021/S39
+
 **MADDE ****32 -** (l) Götürü teminat, 4760 sayılı Özel Tüketim Vergisi Kanununun ekindeki (I) sayılı listede yer alan eşyaya ilişkin kamu alacakları hariç, eşyanın gümrükçe onaylanmış işlem veya kullanıma tabi tutulmasına ilişkin tüm kamu alacakları için geçerlidir
 
 **Kabul olunabilecek teminat**
@@ -14445,6 +14557,8 @@ Bu bentte belirtilen tutarların hesaplanmasında Gümrük nin 24 üncü nin iki
 (6) *(30.05.2022 / 31851 sayılı R.G. Sıra No:7 Tebliğ ile yürürlükten kaldırılmıştır)*
 
 **Mavi hat uygulaması**
+
+> 🔥 **Çıkmış:** GMY 2022/S95
 
 **MADDE ****43 -** (1) Mavi hat; onaylanmış kişi statüsüne sahip kişilerce sadece bu bölümde belirlenen ihracat beyannamelerinde yararlanılan, eşyanın çıkış işlemlerinin tamamlanmasından önce belge kontrolüne veya muayeneye tabi tutulmadığı hattır. Mavi hatta işlem gören eşyaya ilişkin beyanın kontrolü eşyanın çıkış işlemlerinin tamamlanmasından sonra yapılır.* *
 
@@ -14600,6 +14714,8 @@ Bu bentte belirtilen tutarların hesaplanmasında Gümrük nin 24 üncü nin iki
 
 **SONRADAN KONTROL VE RİSKLİ İŞLEMLERİN KONTROLÜ YÖNETMELİĞİ**
 
+> ⚠️ **[04.12.2026 / 33450 R.G. Yönetmelik Değişikliği]:** Genel Müdürlük adı **Ticaret Araştırmaları ve Risk Değerlendirme Genel Müdürlüğü**, komisyon **Sonradan Kontrol Komisyonu** (yılda en az 1 kez toplanır) oldu. **İleri veri analitiği** (yapay zekâ / makine öğrenmesi) ve **ikincil kontrol** tanımları eklendi. **Kritik sınav noktası:** İleri veri analitiğiyle sonradan kontrole seçilen firmalarda denetim bildiriminden nihai bilgilendirmeye kadar geçen süre **GK 234 ve 235 bakımından gümrük idaresince tespit sayılır** (kendiliğinden bildirim indirimi uygulanamaz). Birim görüşü 1 ay, bölge müdürlüğü işlemi 3 ay, zamanaşımına 4 aydan az kalan tespitlerde cevaplı rapor düzenlenir.
+
 * *
 
 **Amaç**
@@ -14754,6 +14870,8 @@ Ancak, gümrük idareleri tarafından bu süreye uyulması mümkün değilse, be
 
 **4.** Alınan kararlar gümrük idareleri tarafından derhal uygulanır. *(07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)*
 
+> 🔥 **Çıkmış:** GM 2021/S1
+
 **GÜMRÜK KANUNU ****MADDE 7- 1. **Gümrük idaresinin** **ilgilinin lehine olan kararları aşağıdaki hallerin bir arada bulunması durumunda* *iptal edilir.
 
 a) Kararın yanlış veya eksik bilgilere dayanılarak verilmesi halinde,
@@ -14812,9 +14930,13 @@ b) Bağlayıcı menşe bilgisi için, beyan edilecek eşya ve menşe kazanımı 
 
 Kanıtlamak zorundadır.
 
+> 🔥🔥 **Çıkmış:** GMY 2023/S86 · GMY 2023/S87 · GMY 2026/S55
+
 **4. **Bağlayıcı tarife bilgisi veriliş tarihinden itibaren altı yıl; bağlayıcı menşe bilgisi veriliş tarihinden itibaren üç yıl geçerlidir. Talep edenin verdiği yanlış veya eksik bilgiye dayanan bağlayıcı bilgi iptal edilir.
 
 **5. **Bağlayıcı tarife bilgisi aşağıdaki durumlarda geçerliliğini kaybeder:
+
+> 🔥 **Çıkmış:** GMY 2025/S47
 
 a) Türk Gümrük Tarife Cetvelinde değişiklik yapılması ve verilen bilginin söz konusu değişiklikle getirilen hükümlere uymaması,
 
@@ -14823,6 +14945,8 @@ b) Dünya Gümrük Örgütünün uymakla yükümlü bulunduğumuz nomanklatür, 
 c) Bağlayıcı tarife bilgisinin iptal edildiğinin veya değiştirildiğinin bilgi verilen kişiye tebliğ edilmesi.
 
 Bu fıkranın (a) ve (b) bentlerinde belirtilen hallerde bağlayıcı tarife bilgisinin geçerliliğini kaybetme tarihi, söz konusu değişikliklerin Resmi Gazetede yayımı tarihidir.
+
+> 🔥 **Çıkmış:** GM 2021/S16
 
 **6. **Bağlayıcı menşe bilgisi aşağıdaki durumlarda geçerliliğini kaybeder:
 
@@ -14849,6 +14973,8 @@ c) Belgelerin, söz konusu tarife veya menşe bilgisine istinaden verilmiş olma
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 28 - **(1) Bağlayıcı Tarife Bilgisi, eşyanın Türk Gümrük Tarife Cetvelinde sınıflandırılmasına ilişkin olarak, kişinin yazılı talebi üzerine Müsteşarlıkça veya Müsteşarlık tarafından yetkilendirilmiş gümrük ve muhafaza başmüdürlüklerince verilen idari karardır.
 
 (2) Bağlayıcı Tarife Bilgisi başvurusu,  yer alan Bağlayıcı Tarife Bilgisi Başvuru Formu ile yapılır. Bağlayıcı Tarife Bilgisi başvurularının sadece bir kalem eşya için yapılması gerekir. Bir kalem eşya deyiminden Türk Gümrük Tarife Cetvelinde aynı tarife pozisyonu alt açılımında bulunan ve aynı yasal ya da tercihli vergi oranına tabi olan eşya anlaşılır.
+
+> 🔥 **Çıkmış:** GMY 2022/S71
 
 (3) Bağlayıcı Tarife Bilgisi başvurularının aşağıdaki bilgi ve belgeleri içermesi zorunludur:
 
@@ -14896,6 +15022,8 @@ b ) Başvuran kişinin hak sahibi olmaması durumunda başvuranın adı, soyadı
 
 c) Menşein belirlenmesine esas olan mevzuat,
 
+> 🔥 **Çıkmış:** GMY 2021/S38
+
 ç) Eşyanın tarife pozisyonu,
 
 d) Eşyanın ayrıntılı tanımı,
@@ -14923,6 +15051,8 @@ h) İmalat sürecinin tanımlanmasını sağlamaya yönelik olarak, eşyanın ve
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 30 - **(1) Gizli nitelikli bilgiler, bu bilgilerin edinilmesini gerektiren işlemlerle doğrudan ilgili olması koşuluyla ve bu işlemlerle sınırlı olarak kullanılır.
 
 (2) Kendi görev ve yetki alanları ile ilgili olması kaydıyla, Müsteşarlık ilgili kurum ve kuruluşlarla konu, amaç, tarafların yükümlülükleri ve süresi gibi hususların yer alacağı bir protokol kapsamında veri değişiminde bulunabilir. Bu verilerin yetkisi olmayan kişi, kurum veya kuruluşların eline geçmemesi için protokol yapılan kurum ve kuruluşlar tarafından gerekli tüm tedbirler alınır. Piyasa gözetimi ve denetimine yönelik veri değişim talebinin karşılanmasında, ilgili kurumların ithalat denetimlerinin azaltılması ve hızlandırılması dikkate alınır.
+
+> 🔥 **Çıkmış:** GM 2021/S3
 
 (3) Gümrük işlemleriyle ve bu işlemlerin denetimiyle görevli memurlar, görevleri dolayısıyla yükümlünün kendisine ve yükümlüyle ilgili olanların şahıslarına, işlem ve hesap durumlarına, işlerine, işletmelerine, mal varlıklarına, mesleklerine ilişkin olarak öğrendikleri sırları ve gizli kalması gereken diğer hususları açıklayamaz ve bunları kendilerinin veya üçüncü kişilerin yararına kullanamaz. Bu yasak yukarıda belirtilen kişilerin görevlerinden ayrılmalarından sonra da devam eder.
 
@@ -14995,6 +15125,8 @@ ifade eder.
 **Yetki**
 
 **MADDE 4 -** (1) BTB, eşyanın Gümrük Tarife Cetvelinde sınıflandırılmasına ilişkin olarak, kişinin yazılı veya elektronik talebi üzerine Bakanlık (Gümrükler Genel Müdürlüğü) veya Bakanlık tarafından yetkilendirilmiş Gümrük ve Ticaret Bölge Müdürlüklerince verilen idari karardır.
+
+> 🔥🔥 **Çıkmış:** GM 2022/S84 · GMY 2025/S46
 
 (2) BTB, İstanbul, Ege, Orta Anadolu, Orta Akdeniz, Doğu Marmara ve Uludağ Gümrük ve Ticaret Bölge Müdürlüklerince düzenlenir.
 
@@ -15174,6 +15306,8 @@ durumlarında geçerliliğini yitirir.
 
 **Geçersizlik ve iptalin başlangıcı**
 
+> 🔥 **Çıkmış:** GMY 2025/S29
+
 **MADDE 20 - **(1) BTB, 19 uncu maddenin birinci fıkrasının (a) ve (b) bentlerinde belirtilen durumlarda, söz konusu değişikliklerin Resmî Gazete'de yayımlandığı, (c) bendinde belirtilen durumlarda ise iptal ya da değişiklik kararının ilgiliye tebliği tarihinden itibaren geçerliliğini yitirir.
 
 (2) Gümrük Tarife Cetveli değişikliği dışında, tarife mevzuatında meydana gelen bir değişiklik nedeniyle geçersiz hale gelen BTB'ler, düzenleyen bölge müdürlüğü tarafından zaman geçirilmeksizin BTB programı üzerinde de geçersiz konuma getirilir.
@@ -15302,9 +15436,13 @@ Kendilerinden bu konularda bilgi istenilen kişiler, özel kanunlarda yazılı g
 
 **2. **Gümrük işlemleri nedeniyle elde edilen gizli nitelikteki bilgilerin toplanması, kullanılması, saklanması, saklanma süresi ve üçüncü kişilere verilmesine ilişkin hükümler yönetmelikle belirlenir.
 
+> 🔥 **Çıkmış:** GM 2022/S54
+
 **GÜMRÜK KANUNU ****MADDE 13****- **İlgili kişiler, 11 inci maddede belirtilen belge ve bilgileri gümrük kontrolü amacıyla beş yıl süre ile saklamak zorundadırlar.
 
 Belge saklama süresi;
+
+> 🔥 **Çıkmış:** GMY 2021/S24
 
 a) (b) bendinde* *öngörülen haller dışında, serbest dolaşıma girmek veya ihraç edilmek üzere beyan edilen eşya ile ilgili olarak, serbest dolaşıma giriş veya ihracat beyanlarına ilişkin belgelerin tescil edildiği yılın;
 
@@ -15330,6 +15468,8 @@ Sonundan itibaren işlemeye başlar.
 
 (3) Mücbir sebep ve beklenmeyen haller şunlardır;
 
+> 🔥 **Çıkmış:** GMY 2023/S57
+
 a) Doğal afetler (yangın, yer sarsıntısı, su basması, don, fırtına, kasırga v.b.)
 
 b) Kanuni grev ve lokavtlar,
@@ -15353,6 +15493,8 @@ g) Yükümlü firmanın faaliyetinin kamu otoritelerince durdurulması,
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****76 -**** **(1)** **Türkiye Gümrük Bölgesine getirilen ve gümrüğe sunulan eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulmasına ilişkin işlemlerinin Kanunun  maddesinin ikinci fıkrasında belirtilen süreler içinde tamamlanması esastır. Ancak, eşyanın herhangi bir adli veya idari takibata konu olması halinde bu takibat nedeniyle geçen süreler, eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulması için dış ticaret mevzuatı ya da sair mevzuat gereğince ibraz edilmesi gereken uygunluk belgesi, kontrol belgesi, ithal lisansı, izin yazısı, gözetim belgesi, tahlil raporu gibi belgelerin alınması veya buna ilişkin işlemlerin yerine getirilmesi sırasında geçen süreler işlem tarihinin başladığı tarihte durdurularak yirmi veya kırkbeş günlük sürelerin hesaplanmasında göz önünde bulundurulmaz ve işlemin sonuçlandığı tarihten itibaren kalan süre verilir.
 
 (2) Eşyanın Kanunun ilgili hükümleri uyarınca tasfiyelik hale gelip gelmediğinin tespitinde Kanunun 46 ncı maddesinin ikinci fıkrasında belirtilen yirmi ve kırkbeş günlük süreler ile yukarıda belirtilen süreler re'sen dikkate alınır. Bu sürelerin gümrükçe bilinmesinin zorunlu olmadığı durumda, eşyanın ilgilisi tarafından vaktinde bilgi verilmemesi nedeniyle tasfiyelik hale geldiği düşünülerek düzenlenen tespit ve tahakkuk belgeleri, ihale ilanının yayımlandığı veya perakende satış ya da tahsis kararının alındığı tarihe kadar yapılan bir başvuru sonucunda, birinci fıkrada belirtilen işlemlerin başlangıç ve bitiş tarihleri dikkate alınarak, süreyi durduran sebepler bulunduğunun anlaşılması durumunda iptal edilir. İhale ilanının yayımlandığı veya perakende satış ya da tahsis kararının alındığı tarihten itibaren yapılacak süreyi durduran sebeplerin bulunduğuna ilişkin başvurular değerlendirilmez.
+
+> 🔥 **Çıkmış:** GMY 2021/S36
 
 (3) Kanunun 46 ncı maddesinin ikinci fıkrasında belirtilen süreler ilgilinin doğrudan veya mutat haberleşme araçları ile kanuni süre veya verilen ek sürenin bitiminden önce** **yazılı başvurusu üzerine gümrük müdürlüklerince uzatılır. Bir ayı aşan süre uzatım taleplerinde, bu talebin gerekçesinin belirtilmesi şarttır.
 
@@ -15412,6 +15554,8 @@ beş yıl süre ile izin belgesiyle birlikte saklanır.
 
 **2. **Eşya ticaretine ilişkin özel hükümlerle belirlenmiş diğer önlemler, gerektiği takdirde, söz konusu eşyanın tarife pozisyonuna göre uygulanır.
 
+> 🔥 **Çıkmış:** GM 2021/S59 · GM 2021/S73
+
 **3. **Gümrük Tarifesi:
 
 a) Cumhurbaşkanınca kabul edilen Türk Gümrük Tarife
@@ -15425,6 +15569,8 @@ c) Türk Gümrük Tarifesinin kapsadığı eşyaya uygulanacak;
 - Tarım politikası veya tarım ürünlerinin işlenmesi sonucu elde edilen bazı ürünlere  uygulanan  özel  düzenlemeler  çerçevesinde  alınan  ithalat  vergilerini,* *
 
 d) Türkiye'nin bazı ülkeler veya ülke grupları ile yaptığı tercihli bir tarife uygulaması gerektiren anlaşmalarda yer alan tercihli tarife uygulamalarını,
+
+> 🔥 **Çıkmış:** GMY 2021/S27
 
 e) Türkiye tarafından tek taraflı olarak bazı ülkeler, ülke grupları veya toprak parçaları için tanınan tercihli tarife uygulamalarını,
 
@@ -15480,17 +15626,25 @@ e) Fasıl başlığı: Türk Gümrük Tarife Cetvelinde yer alan fasılların ba
 
 f) Fasıl notu: Türk Gümrük Tarife Cetvelinde fasıl başlıklarından sonra gelmek üzere, fasıllarla ilgili yapılan açıklamaların yer aldığı kayıtları,
 
+> 🔥 **Çıkmış:** GMY 2025/S94
+
 g) Gümrük tarife istatistik pozisyonu: Türk Gümrük Tarife Cetvelinde, oniki rakamdan oluşan pozisyonu,
 
 ğ) İşlenmiş tarım ürünleriyle ilgili özel düzenlemeler: Tarım ürünlerinin işlenmesi sonucu elde edilen işlenmiş tarım ürünlerinin ticaretinde uygulanan özel hükümleri,
 
+> 🔥 **Çıkmış:** GMY 2024/S37
+
 h) Kota: Bir takvim yılı içinde veya muayyen bir dönem itibarıyla yapılmasına izin verilen ithalatın miktar ve/veya değerini,
+
+> 🔥 **Çıkmış:** GMY 2026/S54
 
 ı) **Tarife alt pozisyonu**: Türk Gümrük Tarife Cetvelinde pozisyon numarasını izleyen iki rakam ile birlikte altılı rakamlarla ifade edilen grupları,
 
 i) Tarife kotası veya tarife kontenjanı: Bir mal ya da mal grubunun gümrük vergisi oranlarında belirli bir miktar veya değer için indirim yapılması ya da muafiyet sağlanmasını,
 
 j) Tarife önlemleri: Dış ticaretin serbest piyasa koşullarında gelişmesine, konulan gümrük vergileri ile engel olunmasını,
+
+> 🔥 **Çıkmış:** GMY 2023/S96
 
 k) Tarife pozisyonu: Türk Gümrük Tarife Cetvelinde fasıla ilişkin ilk iki rakamdan sonra gelen iki rakamla birlikte dörtlü rakamlarla ifade edilen grupları,
 
@@ -15572,6 +15726,8 @@ ifade eder.
 
 **Eşyanın Tercihli Olmayan Menşei**
 
+> 🔥 **Çıkmış:** GMY 2024/S68
+
 **MADDE 17- **Eşyanın tercihli olmayan menşei;
 
 a) 15 inci maddenin 3 üncü fıkrasının (d) ve (e) bentlerinde öngörülen uygulamalar hariç olmak üzere, Türk Gümrük Tarifesinin uygulanması,
@@ -15584,6 +15740,8 @@ Amaçları ile bu Kanunun 18 ila 21 inci maddelerindeki hükümler çerçevesind
 
 **MADDE 18****- l. **Tümüyle bir ülkede elde edilen veya üretilen eşya, o ülke menşelidir.
 
+> 🔥🔥 **Çıkmış:** GMY 2023/S64 · GMY 2025/S38
+
 **2.** Tümüyle bir ülkede elde edilen veya üretilen eşya ifadesinden;
 
 a) O ülkede çıkartılan madencilik ürünleri,
@@ -15595,6 +15753,8 @@ c) O ülkede doğan ve yetiştirilen canlı hayvanlar,
 d) O ülkede yetiştirilen canlı hayvanlardan elde edilen ürünler,
 
 e) O ülkede tutulan ve avlanan balıkçılık ve avcılık ürünleri,
+
+> 🔥 **Çıkmış:** GMY 2024/S33
 
 f) O ülkede kayıtlı veya tescilli olup, o ülkenin bandırasını taşıyan araçlar tarafından herhangi bir ülkenin kara suları dışındaki denizlerden çıkartılan av ürünleri ve diğer deniz ürünleri,
 
@@ -15610,6 +15770,8 @@ Anlaşılır.
 
 **3. **2 nci fıkranın uygulanmasında ülke ifadesi o ülkenin kara sularını da kapsar.
 
+> 🔥 **Çıkmış:** GMY 2024/S34
+
 **MADDE 19-** Üretimi birden fazla ülkede gerçekleştirilen eşyanın bir ülke menşeli sayılabilmesi için, o ülkede yeni bir ürün imal edilmesi veya imalatın önemli bir aşamasının ve ekonomik yönden gerekli görülen en son esaslı işçilik ve eylemin o ülkede bu amaçla donatılmış işletmelerde yapılması gerekir.
 
 **MADDE 20- **Esas amacının, Türkiye tarafından belirli ülkelerin eşyasına uygulanan hükümleri aşmak olduğu tespit edilen veya yapılan araştırma sonucunda hakkında bu yönde bir kanaat oluşan bir işçilik veya işlemle üretilmiş eşya, 19 uncu maddeye dayanılarak o ülke menşeli sayılmaz.
@@ -15624,9 +15786,15 @@ Anlaşılır.
 
 **MADDE 205 -** (1) Eşyanın serbest dolaşıma girişinde, o tarihte yürürlükte bulunan ticaret politikası  ilave gümrük vergisine veya ek mali yükümlülük gibi diğer mali yükümlülüklere ilişkin mevzuat ile konulmuş hükümler de uygulanır.
 
+> 🔥 **Çıkmış:** GMY 2026/S35
+
 (2) Bu maddede bahsi geçen önlemlerin, ilave gümrük vergisinin veya diğer mali yükümlülüklerin uygulanmasında serbest dolaşıma giriş beyannamesinin tescil tarihi esas alınır. Önlem kararının düzenlenecek bir belgeye istinaden uygulanması durumunda, gümrük beyannamesinin tescil tarihi itibariyle geçerlilik süresi sona eren belgeler kabul edilmez.
 
+> 🔥 **Çıkmış:** GM 2024/S43
+
 (3) Serbest dolaşıma girişte, ticaret politikası önlemlerine, ilave gümrük vergisine veya ek mali yükümlülük gibi diğer mali yükümlülüklere tabi eşyanın menşei, menşe şahadetnamesi ile ispat olunur. Menşe şahadetnamesi, eşyanın serbest dolaşıma girişine ilişkin beyanname ekinde ibraz edilir.
+
+> 🔥 **Çıkmış:** GM 2025/S35
 
 (4) Bu maddede bahsi geçen önlemlere, ilave gümrük vergisine veya ek mali yükümlülük gibi diğer mali yükümlülüklere tabi eşyadan;
 
@@ -15637,6 +15805,8 @@ b) Serbest ticaret anlaşmaları veya Genelleştirilmiş Tercihler Sistemi çer�
 c) Doğrudan ticaret politikası önleminin uygulandığı ülkeden ithal edilen veya ticaret politikası önlemi, ilave gümrük vergisi veya ek mali yükümlülük gibi diğer mali yükümlülük uygulanan ülke menşeli olduğu beyan edilen eşyanın serbest dolaşıma girişinde,
 
 ç) Türkiye ile AB arasında gümrük birliği tesis eden 1/95 sayılı Ortaklık Konseyi  ticaret politikası  ilişkin  maddesi hükümleri saklı kalmak üzere, AB'ye üye ülkelerden A.TR Dolaşım Belgesi eşliğinde gelen eşyanın serbest dolaşıma girişinde,
+
+> 🔥 **Çıkmış:** GM 2023/S45
 
 menşe şahadetnamesi aranmaz. Ancak, (c) bendinin istisnası olarak, eşyanın aynı zamanda birden fazla ticaret politikası önlemi, ilave gümrük vergisi veya ek mali yükümlülük gibi diğer mali yükümlülüklere tabi olması ya da aynı düzenleme kapsamında ülkesine göre farklı oranların belirlenmiş olması durumunda menşe şahadetnamesi aranır. Menşe şahadetnamesi ibraz edilmemesi halinde, tahsil edilmesi gerekenlerden en yüksek tutarlar esas alınarak işlem yapılır.* (Son iki cümle 01.04.2020 tarih ve 31086 sayılı R.G. ile eklenmiştir)*
 
@@ -15650,17 +15820,25 @@ menşe şahadetnamesi aranmaz. Ancak, (c) bendinin istisnası olarak, eşyanın 
 
 **Menşe ülkenin belirlenmesi**
 
+> 🔥 **Çıkmış:** GMY 2024/S34
+
 **MADDE ****33 -**** **(1) Eşyanın başka bir ülkede değişiklik ve işlem görmesi veya üretimin birden fazla ülkede gerçekleştirilmesi halinde bir ülke menşeli sayılabilmesi için, o ülkede yeni bir ürün imal edilmesi veya imalatın önemli bir aşamasının ve ekonomik yönden gerekli görülen en son esaslı işçilik ve eylemin o ülkede bu amaçla donatılmış işletmelerde** **yapılması gerekir.
 
 **Tekstil ürünlerinde ****menşenin**** belirlenmesi**
 
+> 🔥🔥 **Çıkmış:** GM 2022/S24 · GM 2024/S6 · GM 2026/S70
+
 **MADDE ****34 -**** **(1) Birden fazla ülkede menşeli olmayan girdiler kullanılarak gördüğü işçilik ve işlem sonucunda elde edilen ve Türk Gümrük Tarife Cetvelinin XI nci bölümünde yer alan tekstil ürünlerinin o ülke menşeli sayılabilmesi için, nihai ürünün üretiminde kullanılan ve menşeli olmayan girdilerin sınıflandırıldığı pozisyondan başka bir pozisyonda sınıflandırılması gerekir. Ancak, ek-5'te yer alan listedeki tekstil ürünlerinde, pozisyon değişikliği olup olmadığına bakılmaksızın listenin üçüncü sütununda belirtilen işlemlerin gerçekleştirilmiş olması şartı aranır. Listede yer alan ürünler için üçüncü sütunda belirtilen işlem gerçekleşmediği sürece pozisyon değişikliği olsa dahi elde edilen ürün menşe kazanmaz.
+
+> 🔥🔥 **Çıkmış:** GMY 2025/S33 · GMY 2026/S37
 
 (2) Aşağıdaki işlemler, birinci fıkrada belirtilen koşulların sağlanıp sağlanmadığına bakılmaksızın eşyanın menşe kazanması için yetersiz işçilik veya işlem olarak kabul edilir:
 
 a) Nakliyat ve depolama süresince eşyanın iyi şartlarda muhafazasını sağlamaya yönelik; havalandırma, yayma, kurutma, hasar gören parçaların atılması ve benzeri koruyucu işlemler,
 
 b) Tozun giderilmesi, eleme ya da kalburdan geçirme, sıraya koyma, tasnifleme, maddelerden setler oluşturma dahil eşleştirme, yıkama ve kesmeden oluşan basit işlemler,
+
+> 🔥 **Çıkmış:** GMY 2025/S41
 
 c) Ambalaj değişikliği, ambalajların ayrılması ve birleştirilmesi, basit torbalama, sandıklama, kutulama, karton veya tahta üzerine yerleştirme ve tüm diğer basit ambalajlama işlemleri,
 
@@ -15712,7 +15890,11 @@ ifade eder.
 
 **Menşe şahadetnamesi aranılacak haller **
 
+> 🔥 **Çıkmış:** GMY 2024/S38
+
 **MADDE 38 - **(1)  maddenin dördüncü fıkrası hükümleri saklı kalmak kaydıyla menşe esaslı ticaret politikası  ilave gümrük vergisine veya ek mali yükümlülük gibi diğer mali yükümlülüklere tabi eşyanın serbest dolaşıma girişinde önlemin, ilave gümrük vergisinin veya mali yükümlülüklerin uygulanmaması için eşyanın söz konusu uygulamalara tabi ülke menşeli olmadığını veya başka bir ülkede gördüğü değişiklik ve işlemler dolayısıyla o ülke menşeli sayılmaması gerektiğini veya İthalat Rejimi Kararı eki listelerde Dünya Ticaret Örgütü üyesi olmayan ülkeler için öngörülen gümrük vergisi oranının aynı listelerde yer alan Diğer Ülkeler sütununda gösterilen gümrük vergisi oranından daha yüksek bir oranda belirlenmiş olması halinde eşyanın Dünya Ticaret Örgütü üyesi ülke menşeli olduğunu tevsik etmek üzere menşe ülkenin veya ihracatçı ülkenin yetkili makamlarınca düzenlenmiş olan menşe şahadetnamesi ibraz edilir.
+
+> 🔥 **Çıkmış:** GMY 2025/S42
 
 (2) Menşe şahadetnamesinin sonradan ibraz edileceğinin serbest dolaşıma giriş beyannamesinde belirtilmesi veya ibraz edilen menşe şahadetnamesinin şekil veya muhteva itibarıyla yanlış veya eksik bilgi taşıması nedeniyle gümrük idaresince kabul edilmemesi halinde; İthalat Rejimi Kararı eki listelerde Dünya Ticaret Örgütü üyesi olmayan ülkeler için uygulanan yüksek oranda vergiden kaynaklanan gümrük vergisi farkı, menşe esaslı ticaret politikası önlemleri, ilave gümrük vergisi veya ek mali yükümlülük gibi diğer mali yükümlülükler nakit teminata bağlanmak suretiyle usulüne uygun bir menşe şahadetnamesi ibrazı için beyannamenin tescil tarihinden itibaren altı aylık süre verilir. Mücbir sebep halleri saklı kalmak ve bitiminden önce başvurmak kaydıyla bu süre gümrük idare amirince en fazla otuz gün uzatılabilir. Süresi içinde usulüne uygun olarak düzenlenmiş menşe şahadetnamesinin ibrazı halinde alınan teminat iade edilir. Menşe şahadetnamesinin kabul edilmemesi halinde ise alınan teminat irat kaydedilir.
 
@@ -15728,7 +15910,11 @@ ifade eder.
 
 **Menşe şahadetnamesinde bulunacak bilgiler**
 
+> 🔥🔥 **Çıkmış:** GMY 2024/S29 · GMY 2026/S42
+
 **MADDE ****40 -**** **(1) Menşe şahadetnamesi, ürünün teşhis edilmesini sağlamak üzere gerekli tüm ayrıntıları taşır. Buna göre, menşe şahadetnamelerinde aşağıda yazılı bilgilerin bulunması zorunludur:
+
+> 🔥 **Çıkmış:** GMY 2025/S35
 
 a) Eşyayı gönderenin adı, soyadı, *(31.03.2010 tarih ve 27538 sayılı R.G. ile değişik)*
 
@@ -15749,6 +15935,8 @@ e) Menşe şahadetnamesi eşyanın o ülkede gördüğü değişiklik ve işleml
 (4) Birinci fıkrada belirtilen bilgileri içeren menşe şahadetnamelerinin ibrazına rağmen şüphe durumunda ek kanıtları isteme konusunda gümrük idareleri yetkilidir.
 
 **Menşe şahadetnamelerinin incelenmesi ve sonradan kontrolü**
+
+> 🔥 **Çıkmış:** GM 2021/S21
 
 **MADDE ****41 -**** **(1) Gümrük idarelerine ibraz olunan menşe şahadetnamelerinde yer alan bilgilerin gerçeğe aykırı olduğu yönünde şüphe veya ihbar bulunması halinde, gümrük idaresince eşya, eşyanın orijinal ambalajı, markası ve patenti gibi hususlarda inceleme yapılır. İnceleme sonucunda şahadetnamenin sıhhati konusunda bir aykırılığın tespiti halinde duruma göre  sayılı Kaçakçılıkla Mücadele Kanunu hükümleri uygulanır.
 
@@ -15800,9 +15988,13 @@ Belirlenir.
 
 **GÜMRÜK KANUNU ****MADDE 23- **Eşyanın gümrük kıymeti, Gümrük Tarifesinin ve eşya ticaretine ilişkin belirli konularda getirilen tarife dışı düzenlemelerin uygulanması amacıyla, bu bölümde yer alan hükümler çerçevesinde belirlenen kıymettir.
 
+> 🔥 **Çıkmış:** GMY 2026/S25
+
 **GÜMRÜK KANUNU ****MADDE 24- 1. **İthal eşyasının gümrük kıymeti, eşyanın satış bedelidir. Satış bedeli, Türkiye'ye ihraç amacıyla yapılan satışta  inci maddelere göre gerekli düzeltmelerin de yapıldığı, fiilen ödenen veya ödenecek fiyattır.
 
 Şu kadar ki, eşyanın satış bedelinin gümrük kıymetine esas alınabilmesi, aşağıdaki koşullara bağlıdır:
+
+> 🔥 **Çıkmış:** GMY 2022/S49
 
 a) Eşyanın alıcısı tarafından elden çıkartılması veya kullanımı;
 
@@ -15820,6 +16012,8 @@ c) Eşyanın alıcı tarafından tekrar satışı veya diğer herhangi bir şeki
 
 d) Alıcı ve satıcı arasında bir ilişki bulunmamalı; ilişkinin varlığı durumunda ise, satış bedeli bu maddenin 2 nci fıkrası hükümlerine göre gümrük kıymeti olarak kabul edilebilir nitelikte olmalıdır.
 
+> 🔥🔥 **Çıkmış:** GM 2022/S43 · GMY 2022/S44 · GMY 2026/S21
+
 **2. **a) Yukarıdaki fıkra hükümlerini uygulayarak satış bedelinin belirlenmesinde, alıcı ile satıcı arasında bir ilişkinin varlığı, satış bedelinin reddedilmesi için tek başına yeterli bir neden oluşturmaz. Böyle durumlarda, satışa ilişkin koşullar incelenerek, bu ilişkinin fiyatı etkilemediği belirlenirse, satış bedeli kabul edilir. Gümrük idaresi, beyan sahibi veya diğer kaynaklardan elde ettiği bilgilere dayanarak, söz konusu ilişkinin fiyatı etkilediği kanısına varırsa, bu hususları beyan sahibine yazılı olarak bildirir. Süresi içinde verilmek şartıyla beyan sahibinin cevap hakkı saklıdır.
 
 b) Birbirleri ile ilişkisi bulunan kişiler arasındaki bir satışta, beyan sahibi satış bedelinin aynı veya yakın bir tarihte gerçekleşen aşağıda yer alan emsal kıymetlerden birine çok yakın olduğunu ispatlarsa, bu satış bedeli kabul edilerek, eşyanın kıymeti l inci fıkra hükümlerine göre belirlenir.
@@ -15834,13 +16028,21 @@ Yukarıdaki emsal kıymetlerle yapılan kıyaslama sırasında, ticari düzeye, 
 
 c) (b) bendinde sayılan kıymetler, beyan sahibinin girişimi ile ve yalnız kıyaslama amacıyla kullanılır. (b) bendi hükümlerine dayanarak eşyanın satış bedelinin yerini alacak bir kıymet tespit edilemez.
 
+> 🔥 **Çıkmış:** GM 2024/S18
+
 **3. **a) Fiilen ödenen veya ödenecek fiyat, ithal eşyası için alıcının, satıcıya veya satıcı yararına yaptığı veya yapması gereken ödemelerin toplamıdır. Bu fiyat, ithal eşyasının satış koşulu olarak, alıcının satıcıya veya satıcının bir yükümlülüğünü karşılamak üzere üçüncü bir kişiye yaptığı veya yapacağı tüm ödemeleri kapsar. Ödemeler, para transferi şeklinde olabileceği gibi, akreditif veya ciro edilebilir bir kıymetli evrak kullanılarak ya da doğrudan veya dolaylı yapılabilir.
 
+> 🔥🔥 **Çıkmış:** GMY 2021/S31 · GMY 2022/S52 · GMY 2024/S23
+
 b) 27 nci maddeye göre yapılan ilaveler dışında, alıcının pazarlama dahil kendi hesabına yaptığı faaliyetler, satıcı yararına veya satıcı ile yapılan bir anlaşma yoluyla da olsa, satıcıya yapılan dolaylı bir ödeme olarak değerlendirilmez. Bu tür işlemlere ilişkin giderler, ithal eşyasının gümrük kıymetinin tespiti sırasında fiilen ödenen veya ödenecek fiyata ilave edilmez.
+
+> 🔥 **Çıkmış:** GMY 2021/S29
 
 **GÜMRÜK KANUNU ****MADDE 25- l. **24 üncü madde hükümlerine göre belirlenemeyen gümrük kıymeti, bu maddenin 2 nci fıkrasının (a), (b), (c) ve (d) bentlerinin sıra halinde uygulanmasıyla belirlenir. Eşyanın gümrük kıymeti bir üst bent hükümlerine göre belirlenebildiği sürece bir alt bent hükümleri uygulanamaz. Ancak, beyan sahibinin yazılı talebinin gümrük idaresince uygun bulunması şartıyla (c) ve (d) bentlerinin uygulama sırası değiştirilebilir.
 
 **2.** Bu madde hükümleri gereğince, gümrük kıymeti aşağıdaki yöntemlere göre belirlenir:
+
+> 🔥 **Çıkmış:** GMY 2023/S46
 
 a) Türkiye'ye ihraç amacıyla satılarak, kıymeti belirlenecek eşya ile aynı veya yakın bir tarihte ihraç edilen aynı eşyanın satış bedeli,
 
@@ -15848,9 +16050,13 @@ b) Türkiye'ye ihraç amacıyla satılarak, kıymeti belirlenecek eşya ile ayn�
 
 c) İthal eşyasının veya aynı ya da benzer eşyanın Türkiye içinde satıcılardan müstakil kişilere yapılan en büyük miktardaki satışına ait birim fiyata dayalı kıymet,
 
+> 🔥🔥 **Çıkmış:** GMY 2022/S53 · GMY 2024/S21
+
 d) İthal eşyasının üretiminde kullanılan malzeme ve imalat veya diğer imal işlemlerinin bedel veya kıymetleri ile Türkiye'ye ihraç edilmek üzere ihraç ülkesindeki üreticiler tarafından üretilen, kıymeti belirlenecek eşya ile aynı sınıf veya cins eşyanın satışında mutat olan kâr ve genel giderlere eşit bir tutar ve 27 nci maddenin  (e) bendinde sayılan diğer bedel veya kıymetler toplamından oluşan hesaplanmış kıymet.
 
 **3.** 2 nci fıkranın uygulanmasına ilişkin diğer usul ve esaslar yönetmelikle belirlenir.
+
+> 🔥🔥 **Çıkmış:** GM 2021/S19 · GMY 2025/S21
 
 **GÜMRÜK KANUNU ****MADDE 26- l. **24 ve 25 inci madde hükümlerine göre belirlenemeyen ithal eşyasının gümrük kıymeti;
 
@@ -15861,6 +16067,8 @@ b) 1994 Gümrük Tarifeleri ve Ticaret Genel Anlaşmasının VII nci Maddesinin,
 c) Bu bölüm hükümlerinin,
 
 Prensip ve genel hükümlerine uygun yöntemlerle ve Türkiye'de mevcut veriler esas alınarak belirlenir.* *
+
+> 🔥 **Çıkmış:** GMY 2022/S50
 
 **2. **1 inci fıkra hükümlerine göre gümrük kıymetinin belirlenmesinde;
 
@@ -15880,7 +16088,11 @@ g) Keyfi veya fiktif kıymetler,
 
 Esas alınmaz.
 
+> 🔥🔥 **Çıkmış:** GM 2024/S9 · GMY 2022/S51
+
 **GÜMRÜK KANUNU ****MADDE 27- 1. ** madde hükümlerine göre gümrük kıymeti belirlenirken, ithal eşyasının fiilen ödenen veya ödenecek fiyatına aşağıdaki ilaveler yapılır:
+
+> 🔥 **Çıkmış:** GMY 2026/S23 · GMY 2026/S27
 
 a) Aşağıdaki unsurların eşyanın fiilen ödenen veya ödenecek fiyatına dahil edilmemiş, ancak alıcı tarafından üstlenilen bölümü;
 
@@ -15890,6 +16102,8 @@ ii) Gümrük işlemleri sırasında söz konusu eşya ile tek eşya muamelesi g�
 
 iii) İşçilik ve malzeme giderleri dahil ambalaj bedeli;
 
+> 🔥🔥🔥 **Çıkmış:** GM 2021/S84 · GM 2021/S89 · GM 2022/S94 · GM 2023/S77 · GM 2024/S26 · GM 2026/S41
+
 b) İthal eşyasının üretiminde ve ihraç amacıyla satışında kullanılmak üzere, alıcı tarafından doğrudan veya dolaylı olarak, bedelsiz veya düşük bedelle sağlanan, fiilen ödenen veya ödenecek fiyata dahil edilmemiş olan aşağıda sayılan mal ve hizmetlerin kıymetinden verilecek uygun miktardaki pay;
 
 i) İthal eşyasına katılan malzeme, aksam, parça ve benzerleri,
@@ -15898,11 +16112,19 @@ ii) İthal eşyasının üretimi sırasında kullanılan araç, gereç, kalıp v
 
 iii) İthal eşyasının üretimi sırasında tüketilen maddeler,
 
+> 🔥 **Çıkmış:** GMY 2023/S79
+
 iv) İthal eşyasının üretimi için gereken ve Türkiye dışında gerçekleştirilen mühendislik, geliştirme, sanat ve çizim çalışmaları, plan ve taslak hazırlama hizmetleri;* *
+
+> 🔥🔥 **Çıkmış:** GM 2022/S98 · GM 2026/S39
 
 c) Kıymeti belirlenecek eşyanın satış koşulu gereği, alıcının doğrudan veya dolaylı olarak ödemesi gereken, fiilen ödenen veya ödenecek fiyata dahil edilmemiş olan royalti ve lisans ücretleri;* *
 
+> 🔥 **Çıkmış:** GM 2023/S67 · GM 2023/S80
+
 d) İthal eşyasının tekrar satışı veya diğer herhangi bir şekilde elden çıkartılması ya da kullanımı sonucu doğan hâsılanın, doğrudan veya dolaylı olarak satıcıya intikal eden kısmı;
+
+> 🔥🔥🔥 **Çıkmış:** GM 2021/S85 · GM 2022/S96 · GM 2023/S72 · GM 2023/S74 · GM 2023/S81 · GM 2024/S19 · GM 2025/S3 · GM 2026/S42 · GMY 2024/S24 · GMY 2025/S26
 
 e) 28 inci maddenin (a) bendi hükmü saklı kalmak üzere, ithal eşyası için Türkiye'deki giriş liman veya yerine kadar yapılan nakliye ve sigorta giderleri ile eşyanın giriş liman veya yerine kadar nakliyesi ile ilgili olarak yapılan yükleme ve elleçleme giderleri.
 
@@ -15914,17 +16136,25 @@ e) 28 inci maddenin (a) bendi hükmü saklı kalmak üzere, ithal eşyası için
 
 **5.** İthal eşyasının gümrük kıymetinin belirlenmesi sırasında;
 
+> 🔥 **Çıkmış:** GM 2025/S17
+
 a) Türkiye'de çoğaltılması hakkı için yapılan ödemeler ,
 
 b) Türkiye'ye ihraç amacıyla satışında bir satış koşulu olmaması kaydıyla, dağıtım veya tekrar satış hakları için alıcının yaptığı ödemeler,
 
 1 inci fıkranın (c) bendi kapsamında değerlendirilmez ve fiilen ödenen veya ödenecek fiyata ilave edilmez.
 
+> 🔥🔥 **Çıkmış:** GM 2021/S4 · GM 2022/S89
+
 **GÜMRÜK KANUNU ****MADDE 28-** İthal eşyasının fiilen ödenen veya ödenecek fiyatından ayırt edilebilmeleri koşuluyla aşağıdaki giderler gümrük kıymetine dahil edilmez:
 
 a) Eşyanın, Türkiye Cumhuriyeti Gümrük Bölgesi ile Türkiye'nin anlaşmalarla dahil olduğu gümrük birliği gümrük bölgelerine giriş yerine varışından sonra yapılan nakliye ve sigorta giderleri,
 
+> 🔥🔥 **Çıkmış:** GM 2022/S92 · GM 2024/S27
+
 b) Sınai tesis, makina veya teçhizat gibi, ithal eşyası için ithalattan sonra yapılan inşa, kurma, montaj, bakım veya teknik yardıma ilişkin giderler,
+
+> 🔥🔥 **Çıkmış:** GM 2023/S79 · GM 2025/S20
 
 c) İthal eşyasının satışıyla ilgili olarak bir finansman anlaşması uyarınca alıcı tarafından üstlenilen faiz giderleri;
 
@@ -15944,6 +16174,8 @@ Kanıtlaması şarttır.
 
 **GÜMRÜK KANUNU ****MADDE 29- **Bilgisayarlarda kullanılmak üzere, veri veya komutlar yüklü bilgi taşıyıcılarının gümrük kıymetinin tespitine ilişkin usul ve esaslar  belirlenir.
 
+> 🔥🔥🔥 **Çıkmış:** GMY 2021/S35 · GMY 2022/S55 · GMY 2024/S25 · GMY 2026/S30
+
 **GÜMRÜK KANUNU ****MADDE 30- **Eşyanın gümrük vergisine esas alınacak kıymetinin Türk Lirası olarak beyanı zorunludur. Fatura veya diğer belgelerde yazılı yabancı paralar, gümrük yükümlülüğünün başladığı tarihte yürürlükte olan T.C. Merkez Bankası döviz satış kurları üzerinden Türk Lirasına çevrilir.
 
 **GÜMRÜK KANUNU ****MADDE 31- 1.** Bu bölüm hükümleri, gümrükçe onaylanmış bir başka işlem veya kullanıma tabi tutulduktan sonra serbest dolaşıma giren eşyanın gümrük kıymetinin belirlenmesine ilişkin özel hükümleri etkilemez.
@@ -15956,6 +16188,8 @@ Kanıtlaması şarttır.
 
 **GÜMRÜK KANUNU ****MADDE 32- 1. **Gümrük Tarifesinde ağırlık esasına göre vergiye tabi eşyada, vergiye esas ağırlıklar ile bazı pozisyon ve alt pozisyonların kapsamının belirlenmesine esas alınan ağırlıklar;
 
+> 🔥 **Çıkmış:** GMY 2023/S97
+
 a) Brüt ağırlığa atıfta bulunulan hallerde, eşyanın kendi ağırlığı ile tüm ambalaj maddeleri ve kapların ağırlıkları toplamı,
 
 b) Net ağırlığa veya sadece ağırlığa atıfta bulunulan hallerde, eşyanın kendi ağırlığı,
@@ -15964,9 +16198,13 @@ Olarak değerlendirilir.
 
 **2.** Brüt ağırlığı üzerinden vergiye tabi eşya ambalajsız geldiği takdirde, söz konusu eşya bulunduğu haldeki ağırlığı üzerinden vergiye tabi tutulur.
 
+> 🔥 **Çıkmış:** GMY 2026/S91
+
 **3.** Değişik vergi oranlarına ve aynı zamanda brüt ağırlıkları üzerinden vergiye tabi eşyanın aynı ambalaj içinde gelmesi halinde, eşya, net ağırlıkları üzerinden tartılır ve ambalaj ağırlığı orantılı olarak net ağırlıklara ilave edilir.
 
 **4.** Beyan edilen ölçü birimi ile vergilendirmeye esas alınan ölçü biriminin farklı olması halinde, bunların birbirlerine dönüştürülmesine ilişkin usul ve esaslar yönetmelikle belirlenir.
+
+> 🔥 **Çıkmış:** GM 2021/S5
 
 **5. **Eşyanın ambalajlarının;
 
@@ -15998,13 +16236,19 @@ Ancak, bu gibi durumlarda gümrük idaresinin veya beyan sahibinin bütün kapla
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 43 - **(1) Bu kısım hükümlerinin uygulanmasında;
 
+> 🔥 **Çıkmış:** GM 2022/S74
+
 a) Aynı ailenin üyeleri: Karı, koca, anne, baba, çocuk, erkek ve kız kardeş (öz ya da anne veya babadan biri öz), büyükbaba, büyükanne, torun, amca, dayı, hala, teyze, yeğen, eşlerin anne ve babası, çocukların eşleri (gelin ve damat), eşlerin kardeşleri ve kardeşlerin eşleri,
+
+> 🔥 **Çıkmış:** GMY 2022/S48
 
 b) Aynı eşya: Fiziksel özellik, kalite ve tanındığı özellikleri dahil olmak üzere her hususta aynı olan ve aynı ülkede üretilmiş eşyayı (görünüşteki küçük farklılıklar diğer hususlarda tanıma uyan eşyanın aynı eşya sayılmasını önlemez),
 
 c) Aynı sınıf veya cins eşya: Belli bir sanayi sektöründe üretilen bir grup veya bir dizi eşya kapsamına giren eşyayı (bu ifade aynı veya benzer eşyayı da kapsar),
 
 ç) Aynı veya yakın bir tarih: İthal edilen eşya ya da aynı veya benzer eşyaya ait birim fiyatın belirlenmesine imkan verecek ileri ve geriye doğru tespiti mümkün olan ilk tarihi,
+
+> 🔥🔥 **Çıkmış:** GM 2025/S18 · GMY 2022/S98 · GMY 2024/S27
 
 d) Benzer eşya: Her hususta aynı olmamakla birlikte aynı işlevi görmelerini ve ticari olarak birbirlerini ikame edebilmelerini mümkün kılan, benzer özellik ve benzer unsurları bulunan ve aynı ülkede üretilmiş olan eşyayı (eşyanın kalitesi, tanındığı özellikleri, bir ticari markasının bulunması, eşyanın benzerliğinin belirlenmesinde göz önüne alınacak faktörler arasında yer alır),
 
@@ -16013,6 +16257,8 @@ e) Giriş limanı veya yeri: Deniz yolu ile gelen eşyada Türkiye'deki boşaltm
 f) İthal eşyasının gümrük kıymeti: İthal eşyası üzerinden advalorem sisteme göre gümrük vergisinin hesaplanmasına esas teşkil edecek eşya kıymetini,
 
 g) Pazarlama: Eşyanın satışı için yapılan reklam ve promosyon faaliyetleri ile bunlarla ilgili garantileri; alıcı tarafından üstlenilen böyle faaliyetlerin, satıcı ile yapılan bir anlaşma nedeniyle bir yükümlülüğün yerine getirilmesi esnasında ifa edilmiş olsa bile, kendi hesabına üstlenilmiş sayılması gerektiğini,
+
+> 🔥 **Çıkmış:** GMY 2022/S47
 
 ğ) Royalti ve lisans ücreti: İthal eşyasının imalatı, ihraç edilmek üzere satışı veya kullanımı ya da yeniden satışı ile ilgili hakların kullanımı nedeniyle patent, dizayn, know-how, model, marka, tescilli tasarım, telif hakkı ve imalat prosesleri gibi adlar adı altında yapılan ödemeleri,
 
@@ -16024,11 +16270,15 @@ ifade eder.
 
 (2) Aynı eşya ve benzer eşya ifadeleri, Türkiye'de gerçekleştirilmesi nedeniyle düzeltme konusu olmayan, ithal eşyasının üretimi için gereken ve Türkiye dışında gerçekleştirilen mühendislik, geliştirme, sanat ve çizim çalışmaları, plan ve taslak hazırlama hizmetlerini içeren veya yansıtan eşyayı kapsamaz.
 
+> 🔥 **Çıkmış:** GM 2023/S66
+
 (3) Yalnızca kıymeti belirlenecek eşya ile aynı ülkede üretilen eşya, 'aynı eşya' veya 'benzer eşya' olarak nitelenebilir.
 
 (4) Kıymeti belirlenecek eşya ile aynı kişi tarafından üretilmiş aynı veya benzer eşya bulunmadığı takdirde, farklı kişi tarafından üretilmiş eşya dikkate alınır.
 
 **Gümrük kıymetinin tespiti**
+
+> 🔥 **Çıkmış:** GMY 2026/S22
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 44 - **(1) Eşyanın gümrük kıymeti, gümrük tarifesinin ve eşya ticaretine ilişkin belirli konularda getirilen tarife dışı düzenlemelerin uygulanması amacıyla 45 ila 50 nci maddelerde yer alan yöntemlerin sırasıyla uygulanması yoluyla tayin ve tespit olunan kıymettir. Bir yönteme göre belirlenemeyen kıymet için sıra dahilinde olmak üzere izleyen yönteme geçilir. Eşyanın gümrük kıymeti bir üst maddede yer alan yöntem hükümlerine göre belirlenebildiği sürece bir alt madde hükümleri uygulanamaz. Ancak, beyan sahibinin yazılı talebinin gümrük idaresince uygun bulunması şartıyla, aşağıda yer alan yöntemlerden indirgeme yöntemi ile hesaplanmış kıymet yönteminin uygulama sırası değiştirilebilir.
 
@@ -16052,6 +16302,8 @@ c) Serbest dolaşıma giriş rejimi için beyan edilen eşyanın, tek bir ticari
 
 ç) Eşyanın serbest dolaşıma girmesinden sonra fiilen ödenen veya ödenecek fiyatta satıcı tarafından alıcı lehine bir düzeltme yapılması durumunda; eşyanın serbest dolaşıma giriş beyannamesinin tescili tarihinde kusurlu olduğunun, satıcı tarafından fiyatta yapılan düzeltmenin beyannamenin tescilinden önce yapılmış satış sözleşmesinde yer alan garantiye ilişkin bir yükümlülükten kaynaklandığının, eşyada mevcut kusurun satış sırasında satış fiyatının belirlenmesinde dikkate alınmamış olduğunun, gümrük idaresine tevsiki ve İdarece uygun bulunması şartıyla, fiyatta yapılan düzeltme satış bedeli yöntemine göre gümrük kıymetinin tespitinde dikkate alınır ve Kanunun  maddesi çerçevesinde işlem yapılır. Söz konusu düzeltmenin dikkate alınabilmesi için, beyannamenin tescilinden itibaren bir yıl içinde yapılmış olması gerekir.
 
+> 🔥 **Çıkmış:** GM 2026/S30
+
 d) Satış bedeli yönteminin uygulanmasında, satış konusu eşyanın serbest dolaşıma giriş rejimi için beyan edilmesi, bunların Türkiye'ye ihraç amacıyla satıldığının kabul edilmesi için yeterli sayılır. Kıymet tespitinden önce ardıl satışların olması halinde; eşyanın Türkiye Gümrük Bölgesine girmesine yol açan son satış veya eşyanın serbest dolaşıma giriş rejimine tabi tutulmasından önce Türkiye Gümrük Bölgesinde gerçekleşen satış eşyanın Türkiye'ye ihraç amacıyla satıldığını gösterir.
 
 e) Eşyanın satılmasından sonra, serbest dolaşıma sokulmak üzere beyanname tesciline kadar geçen süre içerisinde başka bir ülkede kullanılmış olması durumunda, gümrük kıymetinin eşyanın satış bedeli olması aranmaz.
@@ -16063,6 +16315,8 @@ g) Eşyaya ilişkin fiilen ödenen veya ödenecek fiyat içerisinde, menşe ülk
 **Aynı eşyanın satış bedeli yöntemi**
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 46 - **(1) Satış bedeli yöntemine göre belirlenemeyen ithal eşyasının gümrük kıymeti Türkiye'ye ihraç amacıyla satılarak kıymeti belirlenecek eşya ile aynı veya yakın bir tarihte ihraç edilen aynı eşyanın satış bedelidir.
+
+> 🔥🔥 **Çıkmış:** GM 2021/S88 · GM 2023/S83
 
 (2) Bu yönteme göre gümrük kıymeti belirlenirken, kıymeti belirlenecek eşya ile aynı ticari düzey ve yaklaşık aynı miktarda satılan aynı eşyanın satış bedeli kullanılır. Böyle bir satışın bulunmaması durumunda, farklı ticari düzey ve/veya farklı miktarlardaki aynı eşyanın satış bedeli, bu ticari düzey ve/veya miktar farkları göz önüne alınarak yapılacak düzeltmeden sonra kullanılır. Kıymet artış veya azalışına da yol açsa, düzeltmenin yapılabilmesi için makul olduğunun ve doğruluğunun kesin delillerle ispatı gerekir.
 
@@ -16096,6 +16350,8 @@ b) Türkiye sınırları içinde gerçekleşen mutat nakliye ve sigorta giderler
 
 c) Eşyanın ithali veya satışı nedeniyle Türkiye'de ödenecek gümrük vergileri ile diğer dahili vergiler.
 
+> 🔥 **Çıkmış:** GMY 2021/S39
+
 (3) Kıymeti belirlenecek eşya ya da aynı veya benzer ithal eşyasının, kıymeti belirlenecek eşyanın ithal tarihi ile aynı veya yakın bir tarihte satışı yoksa, bu eşyanın ya da aynı veya benzer ithal eşyasının ithal tarihinden itibaren doksan gün içinde ithal edildiği hal ve durumda Türkiye'de yapılan ilk satışına ait birim fiyat esas alınır.
 
 (4) İthal edildiği hal ve durumda satılan kıymeti belirlenecek eşya ya da aynı veya benzer eşya yoksa; ithalatçının talebi üzerine ithal edildikten sonra işlenen veya değişikliğe tabi tutulan kıymeti belirlenecek eşyanın, yurtiçindeki satıcıdan müstakil alıcılara en büyük miktardaki satışına ait birim fiyat gümrük kıymetine esas alınır. Bu birim fiyatından eşyanın işlenmesi veya değişikliğe tabi tutulmasından doğan ilave kıymetin düşülmesi ve ikinci fıkrada belirtilen indirimlerin yapılması gerekir.* *
@@ -16109,6 +16365,8 @@ c) Eşyanın ithali veya satışı nedeniyle Türkiye'de ödenecek gümrük verg
 **Hesaplanmış kıymet yöntemi**
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 49 - **(1) Bu yönteme göre ithal eşyasının gümrük kıymeti, hesaplanmış kıymet esas alınarak belirlenir. Bu yöntemin uygulanması için ithalatçının gerekli bilgi ve belgeleri gümrük idaresine ibraz etmesi ve bu bilgi ve belgelerin doğruluğunu ispata hazır olduğunu üretici ülke makamlarından alacağı belge ile tevsik etmesi gerekir.
+
+> 🔥 **Çıkmış:** GM 2021/S86
 
 (2) Hesaplanmış kıymet aşağıdaki unsurların toplamından oluşur;
 
@@ -16144,6 +16402,8 @@ c) İthal eşyasının giriş liman veya yerine kadar nakliyesi ile ilgili olara
 
 (8) Gümrük idareleri ilgili kişinin talebi üzerine; gümrük yükümlülüğünün başladığı tarihte miktarı belirlenebilir olmasa da, fiilen ödenen veya ödenecek fiyata ilave edilecek unsurların; gümrük yükümlülüğünün başladığı tarihte miktarları ayırt edilebilir olmayan, gümrük kıymetine girmeyen, unsurlarla ilgili giderlerin, uygun ve özel kriterlere göre belirlenmesine izin verebilir. İzin; uygulamanın idari açıdan külfet getirmemesi, mevcut durumda Kanunun 25 ve 26 ncı maddelerinin uygulanmasının mümkün görülmemesi, iznin verilmesi durumunda tahsil edilecek gümrük vergilerinin iznin verilmemiş olması durumunda tahsil edilecek vergilerden düşük olmayacağının anlaşılması, uygulama ile rekabet koşullarının bozulmaması, şartlarıyla verilir.
 
+> 🔥 **Çıkmış:** GM 2026/S37
+
 (9) Navlun makbuzu ve/veya sigorta poliçesinin ibrazının imkansız olduğu veya kabul edilebilir nitelikte bulunmadığı hallerde, yükümlü tarafından nedenleri de belirtilerek verilecek bir dilekçe ile bu durumun bildirilmesi suretiyle; emsal navlun ve/veya sigorta gideri fiilen ödenen veya ödenecek fiyata eklenir. Vergi kaybı söz konusu olmaması ve yükümlünün talep etmesi halinde, ithal eşyasının FOB kıymetinin % 10 unun navlun ve % 3 ünün sigorta bedeli olarak ithal eşyasının fiilen ödenen veya ödenecek fiyatına eklenebilir. Ancak, 71.08 tarife pozisyonunda yer alan eşyanın sigorta poliçesi veya navlun faturasının ibraz edilememesi halinde, vergi kaybı olmaması kaydıyla, işlemler eşyanın faturasında belirtilen teslim şekli esas alınarak tekemmül ettirilir.* *
 
 (10) Nakliyat abonman sözleşmesi kapsamında yapılan taşımalarda; beyannameye eklenen sigorta poliçesinde, nakliyat abonman sözleşmesine istinaden düzenlendiğinin belirtilmiş olması, bu poliçenin nakliyat abonman sözleşmesi  uygun bulunması ve sigorta poliçesi ile birlikte nakliyat abonman sözleşmesinin Bakanlıkça belirlenen veri alanlarının sistemde kayıtlı bulunması ve gümrük idareleri tarafından sorgulanabilmesi koşullarıyla, eşya Türkiye'ye geldikten sonra düzenlenmiş sigorta poliçeleri, gümrük idaresince yapılacak inceleme sonucunda gerekli koşulları taşıdığının anlaşılması halinde kabul edilir.* *
@@ -16155,6 +16415,8 @@ c) İthal eşyasının giriş liman veya yerine kadar nakliyesi ile ilgili olara
 (2) Kanunun  maddesinin birinci fıkrasının (c) bendi, gerekli uyarlamalar yapılarak, gümrük kıymetinin satış bedeli yöntemi dışındaki yöntemlere göre belirlendiği durumlarda da uygulanır.
 
 **İstisnai kıymetle beyan**
+
+> 🔥🔥 **Çıkmış:** GM 2022/S48 · GMY 2026/S29
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 53** - (1) Kanunun 24 üncü maddesine göre kıymet tespitinin yapıldığı hallerde beyan sahibinin talebi üzerine;
 
@@ -16178,11 +16440,17 @@ Gümrük kıymetinin tespitinde, beyan sahibinin talebi üzerine, gümrük idare
 
 (5) İthal eşyasının gümrük kıymetine veya katma değer vergisi matrahına girmesi gereken, ancak gümrük beyannamesinin tescili anında beyan sahibi tarafından mevcudiyetinin bilinmesi mümkün olmayan kıymet veya matrah unsurları için, en geç söz konusu kıymet veya matrah unsurunun muhasebe kayıtlarına intikal ettirildiği ayı takip eden ayın yirmi altıncı günü akşamına kadar beyanda bulunulur ve vergileri de aynı süre içinde ödenir
 
+> 🔥 **Çıkmış:** GM 2026/S27
+
 (6) Gümrük beyannamesinin tescil tarihi itibarıyla mevcut bilgi ve belgelere istinaden beyanda bulunulan ancak tutarı kesin olarak belirlenemeyen depolama, tahmil-tahliye, liman giderleri gibi ithalatta katma değer vergisi matrah unsurları için, en geç söz konusu matrah unsurunun muhasebe kayıtlarına intikal ettirildiği ayı takip eden ayın yirmi altıncı günü akşamına kadar beyanda bulunulur ve vergileri de aynı süre içinde ödenir.* *
+
+> 🔥 **Çıkmış:** GM 2022/S49
 
 (7) İstisnai kıymetle beyana ilişkin tamamlayıcı beyanların süresi içerisinde verilmemesi nedeniyle zamanında ödenmeyen gümrük vergileri için eşyanın serbest dolaşıma girişine ilişkin beyannamenin tescil tarihinden itibaren  sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre belirlenen gecikme zammı oranında gecikme faizi tahsil edilir ve Kanunun  maddesinin birinci fıkrası uyarınca işlem yapılır.* *
 
 **Veri ya da komut yüklü bilgi taşıyıcılarının gümrük kıymetinin belirlenmesi**
+
+> 🔥 **Çıkmış:** GM 2021/S81
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 54 - **(1) Bilgisayarlarda kullanılmak üzere ithal edilen veri ya da komutlar yüklü bilgi taşıyıcılarının gümrük kıymetinin belirlenmesinde, sadece taşıyıcı ortamın kendisinin maliyeti veya kıymeti esas alınır. Bu nedenle, taşıyıcı ortamın maliyet veya kıymetinden ayırt edilebilmesi koşuluyla, gümrük kıymeti, veri veya komutların maliyet veya kıymetini içermez.
 
@@ -16196,6 +16464,8 @@ kapsamaz.
 
 **Alıcı ile satıcı arasındaki ilişkinin belirlenmesi**
 
+> 🔥🔥 **Çıkmış:** GMY 2023/S98 · GMY 2024/S28 · GMY 2026/S28
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 55 - **(1)** **Gümrük kıymetinin belirlenmesinde alıcı ile satıcı arasındaki ilişkinin varlığı yalnızca aşağıdaki durumlarda kabul edilir.
 
 a) Birbirlerinin memuru veya idarecileri olmaları,
@@ -16203,6 +16473,8 @@ a) Birbirlerinin memuru veya idarecileri olmaları,
 b) Birbirlerinin yasal ortakları olmaları,
 
 c) İşçi ve işveren ilişkisi içinde bulunmaları,
+
+> 🔥 **Çıkmış:** GM 2021/S9
 
 ç) Her iki firmanın oy hakkı veren hisse senedi veya sermaye paylarının en az % 5'i doğrudan veya dolaylı olarak aynı kişilere ait olması veya bu kişilerin kontrolü altında veya elinde bulunması,
 
@@ -16213,6 +16485,8 @@ e) Her ikisinin de doğrudan veya dolaylı olarak bir üçüncü kişi tarafınd
 f) Her ikisinin birlikte, bir üçüncü kişiyi doğrudan veya dolaylı olarak kontrol etmesi,
 
 g) Aynı ailenin üyeleri olmaları.
+
+> 🔥🔥 **Çıkmış:** GM 2022/S52 · GMY 2022/S99
 
 (2) Tek acente, tek distribütör veya tek bayii olarak birbiri ile iş ilişkisi içinde bulunan kişilerin yukarıdaki kıstaslara uymamaları durumunda, ilişki içinde olmadıkları kabul edilir.
 
@@ -16225,6 +16499,8 @@ a) Ödeme kıymeti belirlenecek eşya ile ilgili olmalıdır.
 b) Ödeme bu eşyanın satış koşulu olarak yapılmalıdır.
 
 (2) İthal eşyasının sadece Türkiye'de imal edilen eşyanın karışımındaki maddelerden biri veya bir parçası olması durumunda, ithal edilen eşya için fiilen ödenen veya ödenecek fiyatta düzeltme sadece royalti veya lisans ücreti bu eşya ile ilgili ise yapılabilir. Eşyanın monte edilmemiş bir şekilde ithal edilmesi ya da yeniden satılmadan önce sulandırma ya da paketleme gibi önemsiz işlemlerden geçmesi durumunda, bu, bir royalti veya lisans ücretinin ithal edilen eşya ile ilgili kabul edilmesini engellemez. Eğer royalti veya lisans ücretleri kısmen ithal edilen eşya ile kısmen de ithal edilmelerinden sonra eşyaya eklenen unsur ya da parçalarla veya ithalat sonrası faaliyetler veya hizmetler ile ilgiliyse, uygun bir paylaştırma sadece nesnel ve ölçülebilir verilere dayalı olarak ve** **** **yer alan açıklayıcı notlar çerçevesinde yapılır.
+
+> 🔥🔥 **Çıkmış:** GM 2022/S100 · GM 2024/S13
 
 (3) Bir markanın kullanılmasına ilişkin bir royalti veya lisans hakkı, ithal edilen eşya için fiilen ödenen veya ödenecek fiyata sadece aşağıdaki durumlarda ilave edilir.
 
@@ -16265,6 +16541,8 @@ c) Alıcı, bu tür eşyayı satıcı ile ilişkisi olmayan diğer satıcılarda
 **Tanımlar**
 
 **MADDE 3 -** (1) Bu Tebliğ hükümlerinin uygulanmasında;
+
+> 🔥 **Çıkmış:** GM 2024/S15
 
 a) Royalti veya lisans ücreti; ithal eşyasının imalatı, ihraç edilmek üzere satışı veya kullanımı ya da yeniden satışı ile ilgili hakların kullanımı nedeniyle patent, dizayn, know-how, model, marka, tescilli tasarım, telif hakkı ve imalat prosesleri gibi adlar adı altında yapılan ödemeleri,
 
@@ -16380,6 +16658,8 @@ c) Alıcı, bu tür eşyayı satıcı ile ilişkisi olmayan diğer satıcılarda
 
 (5) İstisnai kıymetle beyana ilişkin tamamlayıcı beyanların süresi içerisinde verilmemesi nedeniyle zamanında ödenmeyen gümrük vergileri için eşyanın serbest dolaşıma girişine ilişkin beyannamenin tescil tarihinden itibaren  sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre belirlenen gecikme zammı oranında gecikme faizi tahsil edilir ve Gümrük Kanununun  inci maddesinin birinci fıkrası uyarınca işlem yapılır.
 
+> 🔥 **Çıkmış:** GM 2025/S14
+
 (6) İthal eşyasının gümrük kıymetinin bir parçası olmasına karşın gümrük idaresine beyan edilmeyen royalti veya lisans ücreti ödemesine ilişkin KDV'nin 1 veya 2 nolu KDV Beyannamesi ile vergi dairesine ödenmesi durumunda, gümrük idaresine beyan edilmeyen ve sadece KDV'ye tabi her bir beyan için Gümrük Kanununun 241 inci maddesi uyarınca usulsüzlük cezası uygulanır.
 
 (7) EK-2'de yer alan tablo ile ilgili değişiklikler yapmaya Gümrük ve Ticaret Bakanlığı yetkilidir.
@@ -16433,6 +16713,8 @@ Ancak;
 a) Demiryolu katarları ve düzenli sefer yapan deniz, nehir, kara ve hava taşıtları gece ve gündüzün her saatinde Gümrük Bölgesine girip çıkabilirler. Düzensiz seferli olan ve yolcu getiren deniz, nehir, kara ve hava taşıtları da aynı şekilde Gümrük Bölgesine girip çıkabilirler.
 
 b) İşletme teşkilatı bulunan limanlarda, gemiler gece ve gündüzün her saatinde yük ve yolcu alıp çıkarabilirler.
+
+> 🔥 **Çıkmış:** GM 2021/S6
 
 c) Zorlayıcı sebeplerle çalışma saatleri dışında gümrük idaresi olan bir limana girmek veya bu limandan ayrılmak zorunda kalan gemilerin yük alıp verme istekleri de gümrük idarelerince kabul edilir. Yolcu ve turist taşıyan her türlü gemi mesai saatleri dışında gümrük idaresi bulunan bir limana girip çıkabilir.
 
@@ -16682,6 +16964,8 @@ ile yükümlüdürler.
 
 **Gümrük müdürlükleri ve çalışma saatleri **
 
+> 🔥 **Çıkmış:** GM 2022/S25
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****560 -**** **(1) Müsteşarlık kurumsal internet sayfasında yer alan gümrük müdürlükleri yetkilerine göre A ve B sınıfı gümrük  olarak iki sınıfa ayrılır. A sınıfı gümrükler, her türlü gümrük işlemlerini; B sınıfı gümrükler, yalnızca yolcu ve yolcu beraberinde gelen eşya ile Müsteşarlıkça belirlenen gümrük işlemlerini yapmaya yetkilidir.
 
 (2) Her gümrükte günlük kanuni çalışma saatlerinin başlangıç ve sonu, iklim, mevsim ve o yerin ihtiyaçları göz önünde bulundurularak Müsteşarlıkça belirlenir. Ancak, Müsteşarlıkça belirlenmeyen durumlarda ilgili Valilikçe yapılan düzenleme uygulanır.
@@ -16703,6 +16987,8 @@ ile yükümlüdürler.
 a) Saat başına; ihracat işlemleri için 138.00 TL diğer işlemler için 325.00 TL
 
 b) Türk plakalı kamyonlar için kamyon başına; ihracat işlemlerinde 325.00 TL, diğer işlemlerde 510.00 TL,
+
+> ⚠️ **[01.01.2027 Güncelleme — GGT Seri No: 219, R.G. 10.12.2026 / 33456]:** Saat başı ihracat **176 TL** / diğer **415 TL**; Türk plakalı kamyon başı ihracat **415 TL** / diğer **651 TL**.
 
 olarak uygulanır.
 
@@ -16992,6 +17278,8 @@ d) Kabotaj eşyası ile ilgili beyanname düzenlenmemesi, beyannamenin kaybedilm
 
 **Özet Beyan ve Eşyanın Türkiye Gümrük Bölgesine Girmesi**
 
+> 🔥 **Çıkmış:** GMY 2023/S95
+
 **GÜMRÜK KANUNU ****MADDE 35/A-*** *1. Türkiye Gümrük Bölgesinin kara suları veya hava sahasından gümrük bölgesi içinde durmaksızın geçen taşıt araçları ile taşınan eşya hariç olmak üzere, Türkiye Gümrük Bölgesine getirilen eşya için özet beyan verilir.
 
 2. Özet beyan, giriş gümrük idaresine verilir. Giriş gümrük idaresine gerekli bilgilerin derhal iletilebildiği veya elektronik ortamda erişiminin sağlandığı hallerde, özet beyanın giriş gümrük idaresinden başka bir gümrük idaresine verilmesine izin verilebilir.** **Yükümlünün bilgisayar sistemindeki özet beyan bilgilerine erişilebilmesi halinde, Müsteşarlık, özet beyan yerine bir bildirimde bulunulmasını kabul edebilir.
@@ -17018,6 +17306,8 @@ c) Dördüncü fıkra ile (a) ve (b) bentlerinde belirtilen kişilerin temsilcis
 
 tarafından, yönetmelik ile belirlenen şartlar uyarınca verilebilir.
 
+> 🔥 **Çıkmış:** GM 2021/S30
+
 6. Dördüncü ve beşinci fıkralarda belirtilen kişilerin talep etmeleri halinde, özet beyanın verilmesinden sonra bir veya daha fazla bilginin değiştirilmesine gümrük idarelerince izin verilir. Ancak;
 
 a) Özet beyanı veren kişiye eşyanın muayene edileceğinin bildirilmesinden,
@@ -17031,6 +17321,8 @@ sonra özet beyanda değişiklik yapılmasına izin verilmez.
 **GÜMRÜK KANUNU ****MADDE 35/C****-** * *1. Giriş gümrük idaresi, 35/A maddesinin üçüncü ve dördüncü fıkrasına göre belirlenecek süre sona ermeden önce gümrük beyannamesi verilen eşya için özet beyan verilmesinden vazgeçebilir. Bu durumda, gümrük beyannamesi, 35/B maddesinde öngörülen özet beyanda bulunması gerekli asgari bilgileri içerir ve  madde uyarınca tescil edilinceye kadar özet beyan statüsüne sahiptir. Giriş gümrük idaresine gerekli bilgileri derhal iletebildiği veya elektronik ortamda erişimini sağladığı hallerde, gümrük beyannamesinin giriş gümrük idaresinden başka bir gümrük idaresine verilmesine izin verilebilir.
 
 2. Gümrük idarelerince, bilgisayar veri işleme tekniği kullanılmadan düzenlenen gümrük beyannameleri için, veri işleme tekniği kullanılarak hazırlanan gümrük beyannameleri ile aynı düzeyde risk yönetimi uygulanır.
+
+> 🔥 **Çıkmış:** GMY 2021/S33
 
 **GÜMRÜK KANUNU ****MADDE 36- 1. **Türkiye Gümrük Bölgesine getirilen eşya, girişinden itibaren gümrük gözetimine tabidir. Bunlar, yürürlükteki hükümlere uygun olarak gümrük idareleri tarafından denetlenir.
 
@@ -17075,6 +17367,8 @@ Eşya hakkında, 39 uncu madde hükümleri dışında özel düzenlemeler yapabi
 **GÜMRÜK KANUNU ****MADDE 41****- **Talep üzerine, gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulmasından önce, gümrüğe sunulan eşyanın incelenmesi veya bundan numune alınması yönünden ilgili ve yetkili kişilere izin verilebilir.
 
 **Gümrüğe Sunulan Eşyanın Boşaltılması**
+
+> 🔥 **Çıkmış:** GM 2021/S10
 
 **GÜMRÜK KANUNU ****MADDE 45****- 1. **Eşya bulunduğu taşıt araçlarından gümrük idarelerinin belirledikleri veya uygun gördükleri yerlerde söz konusu idarelerin izni ile boşaltılabilir veya aktarılabilir.
 
@@ -17168,6 +17462,8 @@ k) Kanunun  nci maddesinin birinci fıkrasının onbirinci bendi kapsamı cenaze
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****64 -**** **(1) Aşağıdaki şartların sağlanması durumunda bir transit işlemi kapsamında verilen bilgiler özet beyan olarak kullanılabilir:
 
+> 🔥 **Çıkmış:** GM 2021/S23
+
 a) Transit rejimi kapsamında Türkiye Gümrük Bölgesine eşya getirilmesi.
 
 b) 67 nci maddede belirtilen sürelerde alınmış olması kaydıyla transit bilgilerinin elektronik ortamda giriş gümrük idaresine sunulması veya bu bilgilerin bilgisayar ağları kullanılarak değişimi
@@ -17184,6 +17480,8 @@ c) Bilgilerin özet beyan için gerekli bütün unsurları içermesi.
 
 **Taşıma sözleşmelerinde özet beyan verme yükümlülüğü**
 
+> 🔥 **Çıkmış:** GM 2021/S8
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****66 -**** **(1) Deniz veya hava taşımacılığında, taşıma aracının paylaşımı veya taşıma işleminin sözleşme kapsamında yapılması durumunda, özet beyan verme yükümlülüğü, taşıma işlemini taahhüt ederek eşyanın araçta taşınması için taşıma belgesi düzenleyene aittir.
 
 **Süre Sınırları **
@@ -17194,7 +17492,11 @@ a) Konteyner ile taşınan eşya için, (c) bendinde belirtilen durumlar haricin
 
 b) Dökme ve ambalaj halindeki eşya için, (c) bendinde belirtilen durumlar haricinde, Türkiye Gümrük Bölgesindeki ilk varış limanına gelmeden en az dört saat önce,
 
+> 🔥 **Çıkmış:** GM 2021/S7
+
 c) Karadeniz ya da Akdeniz üzerindeki yabancı ülke limanları ve Avrupa Topluluğu gümrük bölgesinde yer alan limanlar (Fransa'nın denizaşırı illeri, Azorlar, Madeira ve Kanarya Adaları hariç) ile Türkiye Gümrük Bölgesindeki limanlar arasında taşınan eşya için ilk varış limanına gelmeden en az iki saat önce,* *
+
+> 🔥 **Çıkmış:** GMY 2024/S86
 
 (2) a) Havayolu taşımacılığında, özet beyan aşağıda belirtilen sürelerde gümrük idaresine verilir:
 
@@ -17276,6 +17578,8 @@ durumlarında uygulanmaz.
 
 **Özet beyan ile boşaltma listesinin karşılaştırılması ve özet beyan takibatı **
 
+> 🔥 **Çıkmış:** GM 2026/S56
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****75 -**** **(1) Özet beyan ile boşaltma listeleri karşılaştırılır. Karşılaştırma sonucunda farklılık görülürse buna ilişkin tutanak düzenlenerek bu tutanak üzerinden özet beyan eksiklik/fazlalık takibatına geçilir.* *
 
 (2) Dökme eşyanın ölçümlerinin draft survey yöntemi ile yapılması durumunda ölçüm sonuçları boşaltma listelerinin düzenlenmesinde esas alınır.
@@ -17302,6 +17606,8 @@ durumlarında uygulanmaz.
 
 ---------------------------------------------------------------------------------------------------------
 
+> 🔥 **Çıkmış:** GM 2023/S89
+
 **MADDE 165/B-** *(07.07.2009/27281 R.G. 5911 **s.k**. ile eklenmiştir)* **1.** Türkiye Gümrük Bölgesini terk eden eşyanın gümrük beyannamesi verilmesini gerektiren gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulması halinde, bu beyanname eşyanın Türkiye Gümrük Bölgesini terk etmesinden önce ihracat gümrük idaresine verilir.
 
 **2.** İhracat gümrük idaresinin çıkış gümrük idaresinden farklı olması halinde, ihracat gümrük idaresi, gerekli bilgileri derhal çıkış gümrük idaresine iletir veya elektronik ortamda erişimini sağlar.
@@ -17313,6 +17619,8 @@ durumlarında uygulanmaz.
 *Yönetmelik Maddeleri*
 
 ---------------------------------------------------------------------------------------------------------
+
+> 🔥 **Çıkmış:** GM 2021/S36
 
 **MADDE 165/C-** *(07.07.2009/27281 R.G. 5911 **s.k**. ile eklenmiştir) ***1.** Türkiye Gümrük Bölgesini terk eden eşyanın gümrük beyannamesi verilmesini gerektirmeyen gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulması halinde, eşyanın Türkiye Gümrük Bölgesini terk etmesinden önce çıkış gümrük idaresine özet beyan verilir.
 
@@ -17370,6 +17678,8 @@ sonra özet beyanda değişiklik yapılmasına izin verilmez.
 
 **GÜMRÜK KANUNU ****MADDE 46- l. **Gümrüğe sunulan eşyaya, gümrükçe onaylanmış bir işlem veya kullanım tayin edilir.
 
+> 🔥🔥 **Çıkmış:** GMY 2022/S32 · GMY 2023/S39
+
 **2.** Özet beyan kapsamındaki eşyaya, gümrükçe onaylanmış bir işlem veya kullanım belirlenerek, buna ilişkin işlemler;
 
 a) Denizyolu ile gelen eşya için, özet beyan verildiği tarihten itibaren kırk beş gün,
@@ -17385,6 +17695,8 @@ b) Diğer bir yolla gelen eşya için, özet beyanın verildiği tarihten itibar
 **GÜMRÜK ****YÖNETMELİĞİ ****MADDE 76 - **(1)** **Türkiye Gümrük Bölgesine getirilen ve gümrüğe sunulan eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulmasına ilişkin işlemlerinin Kanunun  maddesinin ikinci fıkrasında belirtilen süreler içinde tamamlanması esastır. Ancak, eşyanın herhangi bir adli veya idari takibata konu olması halinde bu takibat nedeniyle geçen süreler, eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulması için dış ticaret mevzuatı ya da sair mevzuat gereğince ibraz edilmesi gereken uygunluk belgesi, kontrol belgesi, ithal lisansı, izin yazısı, gözetim belgesi, tahlil raporu gibi belgelerin alınması veya buna ilişkin işlemlerin yerine getirilmesi sırasında geçen süreler işlem tarihinin başladığı tarihte durdurularak yirmi veya kırkbeş günlük sürelerin hesaplanmasında göz önünde bulundurulmaz ve işlemin sonuçlandığı tarihten itibaren kalan süre verilir.
 
 (2) Eşyanın Kanunun ilgili hükümleri uyarınca tasfiyelik hale gelip gelmediğinin tespitinde Kanunun 46 ncı maddesinin ikinci fıkrasında belirtilen yirmi ve kırkbeş günlük süreler ile yukarıda belirtilen süreler re'sen dikkate alınır. Bu sürelerin gümrükçe bilinmesinin zorunlu olmadığı durumda, eşyanın ilgilisi tarafından vaktinde bilgi verilmemesi nedeniyle tasfiyelik hale geldiği düşünülerek düzenlenen tespit ve tahakkuk belgeleri, ihale ilanının yayımlandığı veya perakende satış ya da tahsis kararının alındığı tarihe kadar yapılan bir başvuru sonucunda, birinci fıkrada belirtilen işlemlerin başlangıç ve bitiş tarihleri dikkate alınarak, süreyi durduran sebepler bulunduğunun anlaşılması durumunda iptal edilir. İhale ilanının yayımlandığı veya perakende satış ya da tahsis kararının alındığı tarihten itibaren yapılacak süreyi durduran sebeplerin bulunduğuna ilişkin başvurular değerlendirilmez.
+
+> 🔥 **Çıkmış:** GMY 2021/S36
 
 (3) Kanunun 46 ncı maddesinin ikinci fıkrasında belirtilen süreler ilgilinin doğrudan veya mutat haberleşme araçları ile kanuni süre veya verilen ek sürenin bitiminden önce** **yazılı başvurusu üzerine gümrük müdürlüklerince uzatılır. Bir ayı aşan süre uzatım taleplerinde, bu talebin gerekçesinin belirtilmesi şarttır.
 
@@ -17412,6 +17724,8 @@ esas alınır.
 
 **GÜMRÜK ****KANUNU ****MADDE 55- 1. **Aksine hüküm bulunmadıkça; niteliğine, miktarına, menşeine, yükleme veya varış ülkesine bakılmaksızın, bir eşya, belirlenmiş şartlar altında her zaman gümrükçe onaylanmış işlem veya kullanımlardan birine tabi tutulabilir.
 
+> 🔥🔥 **Çıkmış:** GMY 2023/S72 · GMY 2026/S90
+
 **2. **Cumhurbaşkanı;** **kamu ahlakı, kamu düzeni, kamu güvenliği, insan, hayvan ve bitki sağlık ve hayatlarının korunması, sanatsal, tarihi veya arkeolojik değeri olan ulusal hazinelerin korunması, fikri ve sınai mülkiyet haklarının korunması gerekçeleri ile eşyanın** **gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulmasına yasaklama veya kısıtlamalar koyabilir.
 
 **3. **Türkiye ile ticaret, gümrük, taşımacılık anlaşması bulunmayan ve imzalanmış anlaşmaları süresinden önce tek taraflı olarak kısmen veya tamamen hükümsüz bırakan veya Türk kara, hava ve deniz taşıtlarına karşı yasaklama ve kısıtlamalar koyan veya bunlar hakkında farklı işlemler uygulayan yabancı ülkelere ait eşya ve taşıtlara, karşılık olmak üzere, yasaklama veya kısıtlamalar koymaya ve farklı işlemler veya farklı tarifeler uygulamaya Cumhurbaşkanı yetkilidir.
@@ -17420,9 +17734,13 @@ esas alınır.
 
 **GÜMRÜK ****YÖNETMELİĞİ ****MADDE 225 -** (1) Kanunun  maddesinin ikinci fıkrası kapsamında yasaklanan eşya ile 56 ncı maddesinin birinci fıkrası kapsamına giren eşyanın ve kanun veya genel idari düzenleyici işlemlerle ithali yasaklanan eşyanın transitine izin vermeye gümrük ve ticaret bölge müdürlükleri yetkilidir.
 
+> 🔥 **Çıkmış:** GM 2021/S11
+
 **GÜMRÜK KANUNU ****MADDE 56- 1. **Gerek üzerlerinde, gerek iç ve dış ambalajlarında üretildiği ülkeden başka bir ülke ürünü olduğunu gösteren veya böyle bir izlenim uyandıran isim ya da simgeler taşıyan eşyanın Türkiye'ye ithaline izin verilmez. Bu gibi eşyanın Türkiye'den transit geçişine veya antrepo ve benzeri yerlere konulmasına ya da yeniden ihracına Müsteşarlıkça izin verilebilir. Eşyanın bu fıkra kapsamında olup olmadığının belirlenmesinde tereddüt edilen durumlarda, Sanayi ve Ticaret Bakanlığının görüşü esas alınarak işlem yapılır. Söz konusu isim ve simgelerin kaldırılması veya eşyanın gerçek menşeinin gösterilmesi amacıyla, usul ve esasları yönetmelikle belirlenecek elleçleme faaliyetlerine izin verilebilir.* *
 
 **2.** Türk menşeli eşyada kullanılmak üzere ve bunların başka ülke menşeli olduğunu gösterecek veya böyle bir izlenim uyandıracak nitelikte, üzerleri yabancı dille yazılı veya basılı her türlü boş zarf, şerit, etiket, damga ve benzeri eşya ile Türkiye'de düzenlenebilecek belgeleri başka ülkelerde düzenlenmiş gibi gösterebilecek nitelikte, üzerleri imzalı veya imzasız olsun, Türkiye'de yerleşik olmayan yabancı firmalara ait proforma faturalar hariç boş faturaların Türkiye'ye ithaline izin verilmez.
+
+> 🔥 **Çıkmış:** GM 2026/S72
 
 Türkiye'de yerleşik firmalarla, lisans, royalti veya patent anlaşması imzalamış yabancı firmaların bu tür eşyası bu hükmün dışındadır.
 
@@ -17448,13 +17766,21 @@ d) Geçici depolama yerlerinde veya gümrük idaresince izin verilen yerlerde ka
 
 **GÜMRÜK ****KANUNU ****MADDE 57-** * *1. a) Fikri ve sınaî haklar mevzuatına göre korunması gereken haklar ile ilgili olarak hak sahibinin yetkilerine tecavüz eder mahiyetteki eşyanın alıkonulması veya gümrük işlemlerinin durdurulması hak sahibinin veya temsilcisinin talebi üzerine gümrük idareleri tarafından gerçekleştirilir. Durdurma veya alıkoyma kararı hak sahibi veya temsilcisi ile beyan sahibi veya 37 nci maddede belirtilen kişilere bildirilir.
 
+> 🔥🔥 **Çıkmış:** GM 2021/S12 · GMY 2022/S30 · GMY 2026/S41
+
 b) Gümrük idaresine henüz bir talepte bulunulmadığı durumda ve söz konusu eşyanın fikri ve sınaî mülkiyet haklarını ihlal ettiğine dair açık deliller olması halinde, hak sahibinin geçerli bir başvuruda bulunabilmesini teminen, gümrük idareleri tarafından eşya üç işgünü süresince re'sen alıkonulabilir veya eşyanın gümrük işlemleri durdurulabilir.
 
 2. Fikri ve sınaî hakların ihlal edildiği gerekçesi ile gümrük idaresine yapılan başvurunun kabulü, söz konusu eşyanın gümrük idaresince gereğince muayene edilmeden bırakıldığı veya eşyanın alıkonulması için herhangi bir önlem alınmadığı gerekçesi ile hak sahibine tazminat hakkı doğurmaz. Fikri ve sınaî hakları ihlal eden eşya ile mücadele kapsamında, gümrük idaresince başvuru üzerine veya re'sen hareket edilmesi nedeniyle ilgili kişilerin zarara uğramasından gümrük idaresi ve yetkilileri sorumlu tutulamazlar.
 
+> 🔥🔥 **Çıkmış:** GM 2021/S17 · GMY 2026/S38
+
 3. Gümrük idaresince alınan durdurma veya alıkoyma kararının hak sahibine tebliğinden itibaren çabuk bozulabilir eşya için üç iş günü, diğer eşya için on iş günü içinde hak sahibince ihtiyati tedbir kararı getirilmemesi halinde, eşya hakkında beyan sahibinin talepte bulunduğu gümrük rejimi hükümlerine göre işlem yapılır. Haklı bir mazeretin bulunması halinde, hak sahibinin talebi üzerine, gümrük idaresince on iş gününe kadar ek süre verilebilir.
 
+> 🔥 **Çıkmış:** GMY 2026/S40
+
 4. Gümrük idaresince gümrük işlemleri durdurulan veya alıkonulan eşya, yetkili mahkemece alınan karar doğrultusunda imha veya asli nitelikleri değiştirilerek tasfiye edilir.
+
+> 🔥 **Çıkmış:** GMY 2025/S43
 
 5. Yolcuların kendi kullanımlarına mahsus kişisel eşya ile ticari mahiyette olmayan ve gümrük vergisi muafiyeti sınırları içinde kalan hediyelik eşya için bu madde hükümleri uygulanmaz. Aynı şekilde, fikri ve sınaî haklar mevzuatına göre korunması gereken haklar ile korunmuş ve hak sahibinin izni ile üretilmiş eşyanın; hak sahibinin rızası dışında bir gümrük işlemine tabi tutulması veya hak sahibinin onayladığından farklı şartlarda üretilmesi veya başka şartlarda bir marka taşıması halinde, söz konusu eşya bu madde hükümleri kapsamı dışında tutulur.
 
@@ -17487,6 +17813,8 @@ c) Sahte eşya:
 ç) Korsan eşya: 5846 sayılı Fikir ve Sanat Eserleri Kanunu hükümlerine göre tescil edilmiş , telif hakkı veya bağlantılı haklar veya tasarım hakkına konu eşyanın hak sahibinin veya bu hak sahibi tarafından üretim yapılan ülkede yetkilendirilen kişinin rızası dışında kopyalanan veya bu kopyaları içeren eşyayı,
 
 ifade eder.
+
+> 🔥 **Çıkmış:** GM 2025/S28
 
 (2) Fikri ve sınai hakları ihlal eder nitelikteki eşyayı üretmek amacıyla özellikle tasarlanan veya uyarlanan ve kullanılması halinde hak sahibinin fikri ve sınai hakların korunması mevzuatına göre güvence altına alınan hakkının ihlal edilmesine sebep olacak kalıp ve matrisler de birinci fıkrada sayılan eşya olarak kabul edilir.
 
@@ -17539,6 +17867,8 @@ g) Orijinal eşya ile bu eşyaya ilişkin hakları ihlal ettiğinden şüphe edi
 bildirilir.
 
 (5) Ayrıca, başvuruda belirtilen fikri ve sınai hakkın niteliğine mahsus olarak ayrıntılı bilgi istenilebilir.
+
+> 🔥 **Çıkmış:** GM 2022/S38
 
 (6) Hak sahibi, başvuru dilekçesinde, gümrük idaresinin harekete geçmesini istediği sürenin uzunluğunu tam olarak belirtmelidir. Ancak bu süre bir yılı geçemez. Sürenin başlangıcında başvuru dilekçesinin gümrük idaresinin kaydına girdiği tarih esas alınır. Başvuru dilekçeleri ile ikinci fıkrada belirtilen zorunlu bilgilerden herhangi birini içermeyen dilekçeler işleme konulmaz. Başvuru, içeriğinde bulunması gerekli unsurlar eksiksiz olarak tamamlandığında yenilenebilir.
 
@@ -17614,6 +17944,8 @@ halinde beyan eden, eşya sahibi, ithalatçısı, taşıyıcısı veya elinde bu
 
 **İzin verilmeyecek işlemler**
 
+> 🔥🔥 **Çıkmış:** GM 2022/S27 · GM 2023/S56
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 110 - **(1) Fikri ve sınai hakları ihlal ettiği gerekçesiyle işlemleri durdurulan veya alıkonulan eşyanın,
 
 a) Türkiye Gümrük Bölgesine girişine,
@@ -17634,9 +17966,13 @@ f) Serbest bölgeye konulmasına,
 
 **Fikri ve sınai hakları ihlal ettiği kesinleşen eşyaya ilişkin işlemler**
 
+> 🔥 **Çıkmış:** GM 2024/S31
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 111 - **(1) Yetkili mahkemenin söz konusu eşyanın sahte veya korsan olduğuna karar verdiği hallerde, aşağıda belirtilen şekilde işlem yapılır.
 
 a) Eşyanın imhasına karar verildiği takdirde, masraflar eşya sahibine ait olmak üzere eşya tasfiye hükümlerine göre imha edilir.
+
+> 🔥 **Çıkmış:** GM 2026/S65
 
 b) Eşyanın niteliklerinin değiştirilmesinden sonra eşya sahibine teslimine karar verilmesi halinde, eşyanın nitelikleri hiçbir şekilde ilk haline gelemeyecek şekilde değiştirilir. Marka ve etiketlerinin sökülmesi eşyanın niteliklerinin değişmesi için yeterli kabul edilmez. Bu işlemlere ilişkin masraflar eşya sahibi tarafından karşılanır. Eşyaya ilişkin, niteliklerinin değiştirilmesinden önce bir gümrük beyannamesi verilmiş olması halinde, söz konusu beyanname iptal edilir. Eşyanın nitelikleri değiştirilmeksizin yeniden ihraç edilmesi şeklindeki talepler reddedilir.
 
@@ -17652,7 +17988,11 @@ c) Sahte veya korsan eşyanın müsaderesine karar verilmesi halinde, eşyanın 
 
 **GÜMRÜK KANUNU ****MADDE 58- l. **Bir gümrük rejimine tabi tutulmak istenen eşya, bu rejime uygun şekilde yetkili gümrük idaresine beyan edilir.
 
+> 🔥 **Çıkmış:** GMY 2025/S50
+
 **2.** İhracat, hariçte işleme, transit veya antrepo rejimi için beyan edilen serbest dolaşımda bulunan eşya, gümrüğe verilen beyannamenin tescilinden itibaren Türkiye Gümrük Bölgesinden çıkıncaya veya imha edilinceye ya da gümrük beyannamesi iptal edilinceye kadar gümrük gözetimi altında kalır.
+
+> 🔥 **Çıkmış:** GMY 2023/S90
 
 **GÜMRÜK KANUNU ****MADDE 59- l. **Gümrük beyanı;
 
@@ -17698,6 +18038,8 @@ b) Diplomatik muaflık ve ayrıcalıklardan yararlananların ancak kendi adları
 
 Bununla birlikte, yerleşik olma koşulu, transit ya da geçici ithalat beyanında bulunan veya gümrük idarelerinin uygun bulması koşuluyla arızi olarak beyanda bulunan kişilere uygulanmaz.
 
+> 🔥 **Çıkmış:** GMY 2022/S77
+
 **GÜMRÜK KANUNU ****MADDE 63-** Başka bir eşyanın beyanı sonucunu doğurmaması kaydıyla, beyan sahibinin talebi üzerine beyannamede yer alan bir veya daha fazla bilginin düzeltilmesine, gümrük idarelerince izin verilir. Ancak;
 
 a) Beyan sahibine eşyanın muayene edileceğinin bildirilmesinden,
@@ -17728,6 +18070,8 @@ b) Kısmen hasara uğrayan eşyanın ayrılması mümkün ise hasara uğramış 
 
 **GÜMRÜK KANUNU ****MADDE 65- 1. **Gümrük idareleri, beyanın doğruluğunu araştırmak üzere;
 
+> 🔥 **Çıkmış:** GMY 2022/S80
+
 a) Beyanname ile ilgili ve beyannameye ekli belgeleri kontrol edebilir ve beyannamenin içerdiği bilgilerin doğruluğunu araştırmak amacı ile beyan sahibinden diğer belgeleri de vermesini isteyebilir,
 
 b) Eşyayı muayene edebilir ve ayrıntılı muayene veya tahlil amacıyla numune alabilirler.
@@ -17747,6 +18091,8 @@ Kurye çantalarının gümrük işlemleri, Milli Savunma ve Dışişleri Bakanl�
 **3. **Beyan sahibi eşyanın muayenesi ve numune alınması sırasında hazır bulunabilir. Gümrük idareleri, uygun gördükleri takdirde muayene ve numune alma işlemini kolaylaştırmak için gerekli yardımı sağlamak üzere, beyan sahibinin söz konusu muayenede veya numune alımında hazır bulunmasını veya temsil edilmesini zorunlu tutabilirler.
 
 **4. **Numunelerin yürürlükteki hükümlere uygun olarak alınması şartıyla, gümrük idareleri, numuneler karşılığında herhangi bir tazminat ödemekle yükümlü değildir. Gümrük idareleri tarafından gümrük laboratuvarlarında yapılacak veya hariçte yaptırılacak tahlil veya inceleme masrafı beyan sahibi tarafından karşılanır.* *
+
+> 🔥 **Çıkmış:** GM 2022/S77
 
 **5. **Tahlilden arta kalan numuneler, tahlil sonuçlarının ilgilisine bildirilmesinden sonra bir ay içinde alınmadığı takdirde gümrüğe terk edilmiş sayılır.
 
@@ -17772,6 +18118,8 @@ Yasaklama veya kısıtlamaya tabi olması nedeniyle teslimine imkan bulunmayan e
 
 Bu fıkranın uygulamasında, bir beyannamenin iki veya daha fazla kalemi kapsaması halinde, her kaleme ilişkin bilgiler ayrı bir beyanname konusu eşya gibi değerlendirilir.
 
+> 🔥 **Çıkmış:** GM 2024/S38
+
 **3. **Beyannamenin tescilinin bir gümrük yükümlülüğü doğurması halinde, gümrük vergileri ödenmedikçe veya teminata bağlanmadıkça beyanname kapsamı eşya teslim edilemez. Ancak, bu hüküm kısmi muafiyete tabi geçici ithalat  uygulanamaz.
 
 **4. **Beyan edilen gümrük rejimi hükümlerine göre teminat istenmesi halinde, söz konusu teminat alınmadan eşya teslim edilemez.
@@ -17785,6 +18133,8 @@ b) Beyan edildiği gümrük rejimine tabi tutulması için verilmesi gereken bel
 c) Ödenmesi veya teminat altına alınması gereken ithalat veya ihracat vergilerinin ödenmemesi veya teminatın verilmemesi,
 
 Hallerinde, eşya muayene edilir. Muayene sonucunda gümrük idarelerince alınacak para cezasını veya diğer takipleri gerektiren veya gerektirmeyen durumlar bir tutanağa bağlanır ve daha sonra eşya 177 ila 180 inci madde hükümlerine göre tasfiye edilir.
+
+> 🔥🔥 **Çıkmış:** GM 2024/S30 · GMY 2021/S41 · GMY 2023/S62
 
 **2. **Gümrük antrepolarında bulunan eşya için, gümrükçe onaylanmış bir işlem veya kullanım tayin edilmesine ilişkin beyanname verilmesi halinde, gümrük işlemlerinin beyannamenin tescil tarihinden itibaren otuz gün içinde bitirilmesi gerekir. Bu süre içinde işlemleri bitirilemeyen eşya ile ilgili olarak 1 inci fıkra hükümleri uygulanır.
 
@@ -17840,7 +18190,11 @@ Basitleştirilmiş usulle beyan, ticari veya idari belge yahut kayıt, eşyanın
 
 **Beyannameye eklenecek belgeler**
 
+> 🔥 **Çıkmış:** GM 2025/S29
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 114 -***(28.12.2011 tarihli ve 28156 sayılı R.G. ile değişik. Yürürlük 01.01.2012)* (1) Bakanlıkça belirlenecek haller hariç olmak üzere ve bu Yönetmeliğin eksik beyana ilişkin hükümleri saklı kalmak kaydıyla, kodları ile açıklamaları ilgili mevzuat çerçevesinde belirlenerek Bakanlığın kurumsal internet sayfasında duyurulan ve aşağıda belirtilen belgelerin gümrük beyannamesine eklenmesi zorunludur. Bu belgeler dışında gümrük beyannamesine herhangi bir belge eklenmez.
+
+> 🔥 **Çıkmış:** GM 2023/S46
 
 a) Tercihli tarife uygulanabilmesi için gerekli olan belgeler ile vergilendirmeyi doğrudan etkileyen veya yükümlüye vergi avantajı sağlayan belgeler,
 
@@ -17908,6 +18262,8 @@ bilgilerini içeren bir belgedir.
 
 **Çeki listesi**
 
+> 🔥🔥 **Çıkmış:** GMY 2021/S49 · GMY 2022/S81
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****117 -**** **(1) Çeki listesi, bir fatura kapsamı eşyanın çeşitli cins ve nev'ide ve çeşitli ağırlıktaki kaplara konulması halinde, her kapta ne miktar eşya bulunduğunu göstermek amacıyla düzenlenen bir belgedir.
 
 (2) Çeki listesi satıcı veya gönderici tarafından fatura ile birlikte hazırlanabileceği gibi, beyan sahibi tarafından da hazırlanabilir.
@@ -17915,6 +18271,8 @@ bilgilerini içeren bir belgedir.
 (3) Ağırlıkları üzerinden vergiye tabi eşyaya ilişkin çeki listesinin beyan edilen eşyanın, tarife cetvelinde gösterilen vergiye esas olan, daralı ve net ağırlık, adet, baş ve hacim gibi ölçüler üzerinden hazırlanması gerekir.
 
 **Taşıma belgeleri**
+
+> 🔥 **Çıkmış:** GM 2021/S60
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****118 -**** **(1) Deniz yoluyla yapılan taşımalarda geminin kaptanı veya donatanı veya mümessili tarafından yükletene taşıma belgesi olarak konşimento verilir. Konşimentoda aşağıda yazılı bilgiler bulunur.
 
@@ -17937,6 +18295,8 @@ g) Gemiye yüklenen veya taşınmak üzere teslim alınan eşyanın cinsi, ölç
 ğ) Navluna ait şartlar.
 
 (2) Hava taşımalarında, aynı anlamda ve benzeri bilgileri kapsayan hava konşimentosu kullanılır.
+
+> 🔥 **Çıkmış:** GMY 2023/S100
 
 (3) Kara nakliyatında taşıyıcılar tarafından konşimento yerine düzenlenen belgeye yük senedi (CMR)'nde aşağıda yazılı bilgiler bulunur:
 
@@ -18008,6 +18368,8 @@ b) Beyannamenin tescil edildiği sırada beyan edilmek istenilen gümrük rejimi
 
 c) Eşyanın beyan edilmek istenilen rejime gecikmeksizin girişinin mümkün olması.
 
+> 🔥 **Çıkmış:** GMY 2021/S50
+
 (2) Beyannamenin iptaline ilişkin taleplerin beyannamenin tescil edildiği tarihten itibaren **üç ay içerisinde** yapılması gerekir. Ancak, gümrük idareleri, mücbir sebep ve beklenmeyen hallerin varlığı ve kanıtlanması halinde üç aylık sürenin aşılması durumunda da başvuruyu kabul edebilir.
 
 (3) Beyan edilmek istenilen gümrük rejimine ilişkin beyanname, ilk beyannamenin tescil edildiği tarihten itibaren geçerli olur.
@@ -18063,6 +18425,8 @@ c) İhracat nedeniyle beyan sahibine sağlanan bütün hak ve menfaatlerin iade 
 (3) Tahlile tabi tutulacak eşyanın, tahlil sonucu beklenilmeden yükümlüsü tarafından tesliminin talep edilmesi durumunda, eşyanın beyan edilen gümrük tarife istatistik pozisyonuna karşılık gelen vergi oranı ile beyan edilen fasıldaki en yüksek vergi oranı arasındaki farka karşılık gelen tutarın teminata bağlanarak, yükümlüsünden eşyanın tahlili sonuçlanmadan kullanılmayacağına dair  yer alan taahhütname alınmak şartıyla ve gümrük idaresinde saklanmak üzere beyan sahibi veya temsilcisi huzurunda  yer alan tutanak tanzim edilerek* *eşyadan bir adet şahit numune alınarak gümrük idaresince uygun görülen yerde muhafaza edilmek kaydıyla yediemin olarak teslim edilir. Ancak, teslimi talep edilen eşyanın ticaret politikası önlemlerine tabi olması veya tesliminin telafisi mümkün olmayacak sonuçlara yol açacağı konusunda şüphe olması halinde bu fıkra hükmünün uygulanmamasına gümrük idare amiri yetkilidir.
 
 **Beyanname yerine kullanılan belgeler ***(02.12.2010 tarihli 27773 sayılı R.G. ile değişik)*
+
+> 🔥🔥 **Çıkmış:** GMY 2022/S78 · GMY 2023/S40
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****131 -** (1) Elçilik Mektubu, Kurye Mektubu, TIR Karnesi, ATA Karnesi, Kumanya Listesi, Özel Fatura, Déclaration en Douane, CPD Karnesi, Yolcu Beraberi Numune, Sergi ve Fuar Eşyası Beyan Formu ve Sözlü Beyan Formu gibi belgeler gümrük beyannamesi yerine kullanılır, ancak bu belgeler gümrük idarelerine verilen beyannameler mahiyetinde değildir.
 
@@ -18278,6 +18642,8 @@ j) Boru hatları veya elektrik telleri ile taşınan ve depolama imkanı olmayan
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****150 -**** **(1) Eşyanın serbest dolaşıma girişini basitleştirilmiş usule göre gerçekleştirenler genel, dönemsel ya da özet niteliğinde bir tamamlayıcı beyanda bulunur.
 
+> 🔥 **Çıkmış:** GM 2021/S20
+
 (2) Bir ay içinde gerçekleştirilen basitleştirilmiş usule göre yapılan işlemlere ilişkin tamamlayıcı beyanın, izleyen ayın ilk üç günü içinde verilmesi zorunludur.
 
 (3) Beyanın,  maddenin birinci fıkrasında belirtilen nitelikteki kıymet unsurlarını içermesi halinde tamamlayıcı beyan, eksik kıymet unsurunun mahiyet ve tutar itibariyle tahakkuk ettiği ayı takip eden ayın yirmi altıncı günü akşamına kadar* *verilir ve vergileri de aynı süre içinde ödenir.
@@ -18334,6 +18700,8 @@ c) D tipi antrepoda bulunan eşyanın serbest dolaşıma girişi kayıt yoluyla 
 
 **İhracat rejiminde eksik beyanın tamamlanması**
 
+> 🔥 **Çıkmış:** GMY 2025/S52
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****155 -**** **(1) Gümrük idareleri tarafından eksik beyan kabul edildiğinde eksik olan bilgi veya belgelerin tamamlanması için beyan sahibine tanınan süre, beyannamenin tescil tarihinden itibaren bir ayı geçemez. Gerekli görülen durumlarda bu süre uzatılabilir. Bu şekilde verilecek ek süre üç ayı geçemez.
 
 (2) Eksik beyan usulüne göre tescil edilen bir beyannamede, eksik bulunan bilgi veya belgenin tamamlanması için gümrük idaresi tarafından verilen süre içinde bu eksikliklerin tamamlanmaması halinde, söz konusu beyanname kapsamı eşyanın ödenmesi gereken vergileri ertelenmez.
@@ -18354,11 +18722,15 @@ c) D tipi antrepoda bulunan eşyanın serbest dolaşıma girişi kayıt yoluyla 
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****158 -**** **(1) Eşyanın ihracat rejimine ilişkin işlemlerini basitleştirilmiş usule göre gerçekleştirenler genel, dönemsel ya da özet niteliğinde tamamlayıcı bir beyanda bulunur.
 
+> 🔥 **Çıkmış:** GM 2023/S26 · GM 2023/S30
+
 (2) Bir ay içinde gerçekleştirilen basitleştirilmiş işlemlere ilişkin tamamlayıcı beyanın izleyen ayın ilk üç günü içinde yapılması gerekir. Ancak, bir ay içinde deniz taşıtları ile hava gemilerine Kanunun 176 ncı maddesi hükümleri çerçevesinde yapılan ve ihracat sayılan teslimlere ilişkin tamamlayıcı beyan izleyen ayın ilk yedi iş günü içinde yapılır.
 
 (3) Söz konusu tamamlayıcı beyan ihracat rejimine giriş beyannamesi ile yapılır. Bu beyanlarda duruma göre ya daha önce beyanname yerine kullanılan ticari veya idari bir belge ve bu belgenin tesciline ya da ilgili rejime geçişin kayıt yoluyla yapılması durumunda söz konusu kayda ilişkin bilgilerin verilmesi gerekir. Gümrük beyannamesi aranmayacak haller Müsteşarlıkça belirlenir.
 
 (4) Tamamlayıcı beyanlar ile basitleştirilmiş usule göre gerçekleşen beyanlar bir bütündür ve basitleştirilmiş işlemlere ilişkin beyannamenin ya da ticari veya idari bir belgenin tescil edildiği ya da tescil hükmünde olan kayıt işleminin yapıldığı tarihten itibaren hüküm ifade eder.
+
+> 🔥 **Çıkmış:** GM 2026/S3
 
 (5) Basitleştirilmiş beyanın ilgili rejime geçiş için gereken bütün bilgi ve belgeleri içerdiği ya da daha önce gümrük beyannamesi verildiği hallerde tamamlayıcı beyan aranmaz.
 
@@ -18369,6 +18741,8 @@ c) D tipi antrepoda bulunan eşyanın serbest dolaşıma girişi kayıt yoluyla 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****159 -**** **(1) Ekonomik etkili gümrük rejimleri için iki ya da daha fazla iznin aynı kişiye verilmesi durumunda, kayıt yoluyla beyanın kullanılması suretiyle bir rejimin sonlandırılıp diğer rejime başlanılması halinde tamamlayıcı beyan verilmesine gerek yoktur.
 
 **Ekonomik etkili bir gümrük rejimine tabi tutulmuş eşyanın ihracat rejimine girişi**
+
+> 🔥 **Çıkmış:** GM 2025/S57
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****160 -**** **(1) Hariçte işleme ve gümrük antrepo rejimi dışında kalan ekonomik etkili gümrük rejimine tabi eşyanın, ihracat rejimine girişi basitleştirilmiş usuller çerçevesinde gerçekleştirilebilir.
 
@@ -18474,6 +18848,8 @@ c) Muaf antibiyotikler dışında kalan ve normal ambalaj büyüklüğünde veya
 
 a) Yolcu ve turistlerin beraberlerindeki kişisel eşya,
 
+> 🔥 **Çıkmış:** GMY 2026/S46
+
 b) Devamlı görevli veya yerleşmek üzere yabancı ülkelere giden Türk memur ve vatandaşlarının ve Türkiye'deki devamlı görevleri ve işleri sona eren yabancıların beraberlerinde götürecekleri veya gidişlerinden iki ay evvel veya altı ay sonra gönderecekleri kişisel ve ev eşyası,
 
 c) Bilim adamı, sanatçı ve işçilerin mesleklerini icra için beraberlerinde götürdükleri aletleri ile takımları ve ticari kıymette olmayan numuneleri,
@@ -18481,6 +18857,8 @@ c) Bilim adamı, sanatçı ve işçilerin mesleklerini icra için beraberlerinde
 ç) Nakil vasıtaları hizmetlilerinin beraberinde götürecekleri kişisel eşya,
 
 d) Kara sınırı bölgesindeki köy ve kasabalar ile pazarlardan sınırın diğer tarafındaki halkın kendi ihtiyaçları için alıp götürecekleri eşya ve hayvanlar ve Türkiye sınır bölgesi halkının sınırın diğer taraf bölgesindeki köy, kasaba ve pazarlara satmak üzere birlikte götürecekleri kendi eşya ve hayvanları,
+
+> 🔥 **Çıkmış:** GMY 2022/S45
 
 e) İçinde ölü veya ölünün kül ve kemikleri bulunan tabut, vazo ve diğer kaplar ile çelenk ve çiçekler,
 
@@ -18490,9 +18868,13 @@ g) Kanunun  maddesinin birinci fıkrasının (3) numaralı bendi* *kapsamında o
 
 **Geçici ithalatta ve dâhilde işlemede sözlü beyana tabi ****eşya***(**Başlık, 31.03.2012 tarih ve 28250 sayılı R.G. ile değişik)*
 
+> 🔥🔥 **Çıkmış:** GM 2022/S36 · GM 2026/S80
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****171 -**** **(1) Geçici ithalata konu olan ve aşağıda belirtilen eşya gümrük idarelerine sözlü beyan edilir.
 
 a) Sürülerin mevsim göçü nedeniyle veya otlatmak veya çalıştırma veya taşıma işlerinde kullanılmak amaçlarıyla getirilen canlı hayvanlar ile gümrük bölgesine komşu bir sınır bölgesinde yerleşik kişiye ait olan ve bu kişi tarafından kullanılan sınır bölgesinde kullanılmak amacıyla getirilen eşya,
+
+> 🔥 **Çıkmış:** GM 2024/S62
 
 b) Üzerlerinde ayniyetlerini tespite yarayacak silinmez ve çıkmaz işaretler taşıyan gümrük bölgesi dışında yerleşik kişilere ait dolu olarak getirilip dolu veya boş çıkarılacak ambalajlar.
 
@@ -18531,6 +18913,8 @@ c) Dahilde işleme izni kapsamında, tamir ve bakım işlemine tabi tutulacak mo
 (7) Dahilde işleme rejiminde sözlü beyana tabi eşya, ek-22'de yer alan Sözlü Beyan Formu kullanılarak beyan edilir. Söz konusu formun tescilinin, dahilde işleme izni hükmünde olduğu durumları belirlemeye Bakanlık yetkilidir.* (22.03.2018 tarihli, 30268 sayılı **R.G .ile** eklenmiştir)*
 
 **Sözlü beyan formu**
+
+> 🔥 **Çıkmış:** GMY 2025/S48
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****172 -**** **(1) Evrak düzenlenmesi gereken sözlü beyana tabi eşyanın gümrük işlemlerinde, sınırlı sayıda kutusu doldurulmuş  yer alan sözlü beyan formu kullanılır.
 
@@ -18610,6 +18994,8 @@ c) Türk Parası Kıymetini Koruma Hakkında  Karar ile belirlenen yolcu beraber
 
 (2) Kontrol türleri:
 
+> 🔥🔥 **Çıkmış:** GMY 2021/S51 · GMY 2023/S93
+
 a) **Kırmızı hat**; eşyanın muayenesi ile birlikte belge kontrolünün de yapıldığı hattır.
 
 b) **Sarı hat**; muayeneye gerek görülmeksizin eşyaya ait beyanname ve eklerinin doğruluğunun ve birbiriyle uygunluğunun kontrol edildiği hattır.
@@ -18621,6 +19007,8 @@ c) **Mavi hat**; Bakanlıkça belirlenen onaylanmış kişi statüsüne sahip ki
 (3) Yetkilendirilmiş yükümlü sertifikası sahipleri adına tescilli beyannamelere ilişkin kontroller öncelikli olarak yapılır.* (12.01.2017 tarih ve 29946 sayılı **R.G.ile** değişik)*
 
 **Diğer kurumlarca yapılacak kontroller**
+
+> 🔥 **Çıkmış:** GM 2022/S47
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 181 - **(1) Yürürlükteki mevzuat uyarınca ilgili gümrük rejimleri kapsamında Türkiye'ye ithali öngörülen her türlü izin veya uygunluk belgesine veya bu belgeler yerine geçen bilgiye tabi eşyaya ilişkin yetkili kurumlarca yapılacak kontroller, ithale konu eşyanın kamu ahlakı, kamu düzeni, kamu güvenliği, insan, hayvan ve bitki sağlık ve hayatlarının korunması açısından taşıyacağı muhtemel riske göre; Türkiye Gümrük Bölgesine girişinde veya gümrük beyannamesinin tescil işlemi öncesinde ya da gümrük yükümlülüğünün sona ermesinden sonraki aşamalardan yalnızca birinde ve gümrük idaresinin koordinasyonunda yapılır.
 
@@ -18684,6 +19072,8 @@ c) Denetime ilişkin belgeler veya bu belgeler yerine geçen bilgilerin beyannam
 
 ç) Yapılan yönlendirme veya bilgilendirme neticesinde; ilgili kurumca gerçekleştirilen denetimin olumsuz sonuçlandığının bildirilmesi veya eşyanın ithali ve ihracı, belli kuruluşların vereceği ve gümrük idaresine ibrazı veya beyanı zorunlu olan lisans, izin, uygunluk belgesi veya bu belgeler yerine geçen bilgiye tabi olan eşyanın denetlendiğine dair lisans, izin, uygunluk belgesi veya bu belgeler yerine geçen bilgi alınmadığı halde alınmış gibi gösterilmesi halinde  235 inci  hükümleri uygulanır.* (01.04.2020 tarih ve 31086 sayılı R.G. ile değişik)*
 
+> 🔥 **Çıkmış:** GMY 2025/S32
+
 (11) Kanunun 235 inci maddesinin birinci fıkrasının (a) bendinde belirtilen eşya, yükümlü talebi doğrultusunda, ithalinin yasak olduğunun yükümlüye bildirildiği tarihten itibaren otuz gün içinde mahrecine iade ya da ilgili kurum ya da kuruluşun uygun görüşü ile doğrudan üçüncü ülkeye transit edilir. Bu süre içerisinde mahrecine iade veya üçüncü ülkeye transit edilmeyen eşya, ihraç kaydıyla satış ya da masrafları sahibince karşılanmak koşuluyla imha suretiyle tasfiye edilmek üzere bulunduğu gümrük idaresine terk edilir.* (01.04.2020 tarih ve 31086 sayılı R.G. ile eklenmiştir)*
 
 (12) Kanunun 235 inci maddesinin birinci fıkrasının (a) ve (c) bentlerine göre idari para cezası uygulanan eşyanın bulunamaması halinde, eşyanın gümrüklenmiş değerinin kamuya geçirilmesine karar verilir.* (01.04.2020 tarih ve 31086 sayılı R.G. ile eklenmiştir)*
@@ -18691,6 +19081,8 @@ c) Denetime ilişkin belgeler veya bu belgeler yerine geçen bilgilerin beyannam
 (13) İthalat ve ihracat denetimleri kapsamında ilgili kurumlar tarafından yapılan denetimler kapsamında, ilgili mevzuatı gereğince eşyadan numune alınması işlemine gümrük idaresince gerekli kolaylık gösterilir. İlgili kurum temsilcileri tarafından ve mevzuatları gereği alınan numunelere ilişkin tutanaklar, sadece numuneyi alan kurum personeli ile işletici kuruluş yetkilisi tarafından müştereken imzalanır.* (28.12.2011 tarihli ve 28156 sayılı R.G. ile eklenmiştir)*
 
 **Eşyanın muayenesi**
+
+> 🔥 **Çıkmış:** GMY 2023/S81
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****182 -**** **(1) Muayene, kapların cins, marka, numara ve adetlerini, eşyanın vergiye esas olan ağırlık ve diğer ölçüleri ile gümrük tarife istatistik pozisyonu, menşe ve kıymetine ilişkin beyanın doğruluğunun tespitini kapsar. Muayene işlemi tam veya kısmi muayene yöntemleriyle gerçekleştirilir. Bu yöntemlerden hangisinin kullanılacağı bilgisayar sistemi tarafından belirlenir. Ancak muayene şeklinin sistem tarafından belirlenmediği durumlarda bu husus muayene ile görevli memurlar tarafından eşyanın niteliğine göre belirlenir.
 
@@ -18796,6 +19188,8 @@ d) İçinde gizli evrak bulunan mühürlü kurye çantaları.
 
 a) Türk Gümrük Tarife Cetvelinin 27 (27.01 ila 27.05, 2709.00.90 ve 27.16 hariç), 28, 29 uncu fasılları ve 32.08, 34.03 **ve** 38.11 tarife pozisyonu ile 39.01 ile başlayarak 39.15 dâhil olmak üzere bu tarife pozisyonlarında yer alan eşyanın dökme olarak gelmesi,
 
+> 🔥 **Çıkmış:** GMY 2023/S80
+
 b) (a) bendinde belirtilen eşya dışında,  yer alan listede bulunması,
 
 c) Gümrük vergilerinin tahakkuk ettirilmesi, muafiyet hükümlerinin uygulanması ya da uygulanacak ticaret politikası önlemlerinin belirlenmesi için eşyanın gümrük tarife istatistik pozisyonunun muayene ile görevli memurca tespitinin mümkün olmaması,
@@ -18876,6 +19270,8 @@ b) Laboratuvara gönderilen numune ile birlikte LARA Programı üzerinden numune
 
 c) Tahlile yeterli miktarda numunenin laboratuvara gelmediğinin kimyagerce tespiti durumunda yeniden usulüne uygun olarak alınan numunenin laboratuvara gönderilmesi talep edilir.
 
+> 🔥 **Çıkmış:** GMY 2022/S96
+
 ç) Eşya sahibi veya temsilcileri gümrük beyanına konu eşyanın tahlili için Gümrük Laboratuvarlarına doğrudan numune gönderemeyecekleri gibi, laboratuvarlar da bunları kabul edemez.
 
 d) Her beyannameye ait tahlili gereken numuneler laboratuvara bir defada gönderilir. İlk numunelerin tahlilinden ve rapora bağlanmasından sonra laboratuvara her ne sebeple olursa olsun tekrar numune gönderilmesi idare amirinin iznine bağlıdır.
@@ -18918,19 +19314,29 @@ g) Numunelerin kargo ile gönderilmesine ilişkin masraflar yükümlüsüne aitt
 
 **Serbest Dolaşıma Giriş Rejimi**
 
+> 🔥 **Çıkmış:** GMY 2025/S36
+
 **GÜMRÜK KANUNU ****MADDE 74- **Türkiye Gümrük Bölgesine gelen eşyanın serbest dolaşıma girişi; ticaret politikası  uygulanması, eşyanın ithali için öngörülen diğer işlemlerin tamamlanması ve kanunen ödenmesi gereken vergilerin tahsili ile mümkündür.
 
 Eşyanın Türkiye Gümrük Bölgesine getirilmeden serbest dolaşıma girişine ilişkin usul ve esasları belirlemeye Cumhurbaşkanı yetkilidir.* (07.07.2009/27281 R.G. 5911 **s.k**. ile eklenmiştir)*
+
+> 🔥🔥 **Çıkmış:** GM 2026/S73 · GMY 2025/S30
 
 **GÜMRÜK KANUNU ****MADDE 75- l. **Beyan sahibi, tarımsal mali yükler dışında kalan ithalat vergilerinin oranlarının serbest dolaşıma giriş beyannamesinin tescil tarihinden sonra, fakat eşyaya ilişkin gümrük vergilerinin ödenmesinden veya teminata bağlanmasından önce indirilmesi halinde, lehine olan oranın uygulanmasını isteyebilir.
 
 **2. **Beyan sahibinden kaynaklanan nedenlerle gümrük işlemlerinin tamamlanamaması halinde, 1 inci fıkra hükmü uygulanmaz.
 
+> 🔥 **Çıkmış:** GMY 2024/S43
+
 **GÜMRÜK KANUNU ****MADDE 76- **Bir taşıma belgesi içeriği eşyanın değişik tarife pozisyonlarına girdiği hallerde; her bir eşya için kendi tarife pozisyonuna göre işlem yapılmasının ek bir iş yükü ve masrafa sebep olması halinde, beyan sahibinin talebi üzerine, gümrük idareleri, eşyanın tamamına en yüksek ithalat vergi oranına tabi eşyanın tarife pozisyonuna göre vergi uygulayabilirler.
+
+> 🔥 **Çıkmış:** GMY 2026/S31
 
 **GÜMRÜK KANUNU ****MADDE 77****- 1. **Nihaikullanım nedeniyle indirimli veya sıfır vergi oranından yararlanarak serbest dolaşıma girmiş eşyanın gümrük gözetimi, nihai kullanım olarak kabul edilen üretim veya kullanım faaliyetiyle sona erer. Ayrıca, indirimli veya sıfır vergi uygulamasına ilişkin koşulların sona erdiği, eşyanın ihraç veya imha edildiği, eşyanın indirimli veya sıfır vergi uygulaması için belirlenmiş amaçlar dışında kullanılması nedeniyle tahsili gereken vergilerin ödendiği hallerde de gümrük gözetimi sona erer.
 
 **2. **Nihai kullanım nedeniyle serbest dolaşıma giren eşyaya, duruma göre  maddenin 2 nci* *fıkrası veya  madde hükümleri uygulanır.
+
+> 🔥🔥🔥 **Çıkmış:** GMY 2021/S42 · GMY 2022/S39 · GMY 2025/S31 · GMY 2026/S39
 
 **GÜMRÜK KANUNU ****MADDE 78- **Serbest dolaşımda bulunan eşya, aşağıda belirtilen hallerde bu statüsünü kaybeder:
 
@@ -18951,6 +19357,8 @@ d)  madde hükmü uyarınca, eşyanın ihracına, geri gönderilmesine veya güm
 **Gemilerin serbest dolaşıma girişi**
 
 *Genelgeler *
+
+> 🔥 **Çıkmış:** GMY 2022/S40
 
 **MADDE 13**- (1) Kanunun  maddesinin ikinci fıkrası hükmü çerçevesinde Türk Bayrağı çekilmiş gemilerin Türkiye Gümrük Bölgesine getirilmeksizin serbest dolaşıma giriş işlemlerinde;
 
@@ -18990,9 +19398,13 @@ hususlarının bir arada bulunması gerekir.
 
 **Özet beyana ve gümrüğe sunulmaya istisna**
 
+> 🔥🔥 **Çıkmış:** GM 2024/S42 · GM 2026/S74
+
 **MADDE 15- **(1) 13 ve 14 üncü maddeler kapsamında eşyanın serbest dolaşıma giriş işlemlerinde, Kanunun özet beyana ve eşyanın gümrüğe sunulmasına ilişkin hükümleri uygulanmaz.
 
 **Birden fazla tarifedeki eşyanın aynı tarifede vergilendirilmesi**
+
+> 🔥 **Çıkmış:** GM 2025/S23
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 204 - **(1) Herhangi bir ticaret politikası önlemine tabi olmayan eşyaya Kanunun  maddesi hükmünün uygulanması halinde, taşıma belgesi içeriği eşyanın cins, tür, miktar, kıymet ve gümrük tarife istatistik pozisyonunu içeren listenin beyannameye eklenmesi zorunludur.
 
@@ -19000,9 +19412,15 @@ hususlarının bir arada bulunması gerekir.
 
 **GÜMRÜK YÖNETMELİĞİ**** ****MADDE 205 -** (1) Eşyanın serbest dolaşıma girişinde, o tarihte yürürlükte bulunan ticaret politikası  ilave gümrük vergisine veya ek mali yükümlülük gibi diğer mali yükümlülüklere ilişkin mevzuat ile konulmuş hükümler de uygulanır.
 
+> 🔥 **Çıkmış:** GMY 2026/S35
+
 (2) Bu maddede bahsi geçen önlemlerin, ilave gümrük vergisinin veya diğer mali yükümlülüklerin uygulanmasında serbest dolaşıma giriş beyannamesinin tescil tarihi esas alınır. Önlem kararının düzenlenecek bir belgeye istinaden uygulanması durumunda, gümrük beyannamesinin tescil tarihi itibariyle geçerlilik süresi sona eren belgeler kabul edilmez.
 
+> 🔥 **Çıkmış:** GM 2024/S43
+
 (3) Serbest dolaşıma girişte, ticaret politikası önlemlerine, ilave gümrük vergisine veya ek mali yükümlülük gibi diğer mali yükümlülüklere tabi eşyanın menşei, menşe şahadetnamesi ile ispat olunur. Menşe şahadetnamesi, eşyanın serbest dolaşıma girişine ilişkin beyanname ekinde ibraz edilir.
+
+> 🔥 **Çıkmış:** GM 2025/S35
 
 (4) Bu maddede bahsi geçen önlemlere, ilave gümrük vergisine veya ek mali yükümlülük gibi diğer mali yükümlülüklere tabi eşyadan;
 
@@ -19013,6 +19431,8 @@ b) Serbest ticaret anlaşmaları veya Genelleştirilmiş Tercihler Sistemi çer�
 c) Doğrudan ticaret politikası önleminin uygulandığı ülkeden ithal edilen veya ticaret politikası önlemi, ilave gümrük vergisi veya ek mali yükümlülük gibi diğer mali yükümlülük uygulanan ülke menşeli olduğu beyan edilen eşyanın serbest dolaşıma girişinde,
 
 ç) Türkiye ile AB arasında gümrük birliği tesis eden 1/95 sayılı Ortaklık Konseyi  ticaret politikası  ilişkin  maddesi hükümleri saklı kalmak üzere, AB'ye üye ülkelerden A.TR Dolaşım Belgesi eşliğinde gelen eşyanın serbest dolaşıma girişinde,
+
+> 🔥 **Çıkmış:** GM 2023/S45
 
 menşe şahadetnamesi aranmaz. Ancak, (c) bendinin istisnası olarak, eşyanın aynı zamanda birden fazla ticaret politikası önlemi, ilave gümrük vergisi veya ek mali yükümlülük gibi diğer mali yükümlülüklere tabi olması ya da aynı düzenleme kapsamında ülkesine göre farklı oranların belirlenmiş olması durumunda menşe şahadetnamesi aranır. Menşe şahadetnamesi ibraz edilmemesi halinde, tahsil edilmesi gerekenlerden en yüksek tutarlar esas alınarak işlem yapılır.* (Son iki cümle 01.04.2020 tarih ve 31086 sayılı R.G. ile eklenmiştir)*
 
@@ -19045,6 +19465,8 @@ hallerinde, bu eşyanın tabi olduğu gümrük vergisinin uygulanabilecek vergi 
 (4) İzin hak sahibinin, izin belgesinde öngörülen sürenin sona ermesinden itibaren otuz gün içerisinde izni veren gümrük idaresine müracaatı üzerine yerinde yapılan denetimlere ilişkin bilgilerin yer aldığı,  yer alan Nihai Kullanım Denetim Formu esas alınarak, izin belgesi kapsamına giren işlemler itibariyle ilgili izin hak sahibinin mali kayıtları üzerinden nihai kullanıma konu eşyanın nihai kullanım amacına uygun kullanımda olup olmadığının tespiti ve teminat iadesine ilişkin diğer iş ve işlemler yetkilendirilmiş gümrük müşavirince düzenlenecek rapora istinaden yerine getirilir. İzin belgesinde öngörülen sürenin sona ermesinden itibaren otuz gün içinde izni veren gümrük idaresine herhangi bir müracaatta bulunulmaması halinde eşyaya ilişkin indirimli veya sıfır vergi oranı uygulanması nedeniyle alınmamış olan fark vergiler tahsil edilir. Eşyaya ilişkin olarak alınmış bir teminat olmaması halinde izin belgesinde öngörülen sürenin sona ermesinden itibaren otuz günlük süreden sonra izin hak sahibi tarafından yetkilendirilmiş gümrük müşavirince düzenlenmiş raporun izni veren gümrük idaresine sunulmasına kadar geçen her gün için   maddesinin birinci fıkrası hükmü uyarınca işlem yapılır.* (03.05.2023 / 32179 sayılı R.G. ile değişik)*
 
 **Nihai kullanım başvuru formu, izin belgesi, izin belgesinin iptali veya değiştirilmesi**
+
+> 🔥 **Çıkmış:** GM 2026/S67
 
 **GÜMRÜK YÖNETMELİĞİ**** ****MADDE 208 - **(1) Serbest dolaşıma girecek eşyanın nihai kullanımı nedeniyle indirimli veya sıfır vergi oranı uygulanması talepleri Türkiye Gümrük Bölgesinde yerleşik kişilerce, bilgisayar veri işleme tekniği yoluyla eşyanın serbest dolaşıma gireceği yetkili gümrük idaresine yapılır.* (22.03.2018 tarihli, 30268 sayılı R.G .ile değişik)*
 
@@ -19085,6 +19507,8 @@ b) Montajda kullanılan araç parçaları, bunların tahsis edildiği araçlar d
 c) Sivil hava taşıtlarının yapım, bakım, tadilatı veya donanımına yönelik eşya, izin hak sahibinden başka bir kişiye devredildiğinde veya bakımını, onarımını veya tadilatını müteakip üçüncü şahıslarca tekrar sahibinin kullanımına verildiğinde,
 
 ç) Sivil deniz taşıtları ile sondaj veya inşaat platformlarının yapımı, onarımı, bakımı, tadilatı ve donatılması amaçlarına yönelik olarak sağlanan eşya, gemi ve sondaj platformu izin hak sahibinden başka bir kişiye devredildiğinde bakımı, onarımını ya da tadilatını müteakip üçüncü şahıslarca tekrar sahibinin kullanımına verildiğinde,
+
+> 🔥 **Çıkmış:** GM 2023/S44
 
 d) Doğrudan güverte teslimi yapılan donatım amaçlı eşyanın teslimatı gerçekleştiğinde,
 
@@ -19182,7 +19606,11 @@ sona erer.
 
 **İthalatçılar tarafından yapılacak devir, satış ve eşyanın başka bir gümrük idaresine gönderilmesi**
 
+> 🔥 **Çıkmış:** GMY 2022/S37
+
 **MADDE 6 -** (1) Nihai kullanım kapsamı eşya gümrük idaresinin izniyle bir izin hak sahibinden başka bir izin hak sahibine devredilebilir.
+
+> 🔥 **Çıkmış:** GMY 2025/S28
 
 (2) Eşyanın başka bir izin hak sahibine devredilebilmesi için izni veren gümrük idaresine Gümrük Yönetmeliğinin  ekinde yer alan form ile başvurulur. Gümrük idaresince devir işlemine taraf kişilere ve nihai kullanıma tahsis edilecek eşyaya ilişkin bilgiler, başvuru formu ile diğer belgeler dikkate alınarak devir talebi değerlendirilir. Devir işlemine izin verilmesi durumunda, devralan izin hak sahibi tarafından devralınan nihai kullanım izni kapsamında beyanname tescil edilebilmesini teminen devralınan nihai kullanım iznine ilişkin firma bilgileri Tek Pencere Sistemi üzerinde güncellenir. Eşyanın başka bir izin hak sahibine devredilmesi halinde söz konusu eşyaya ilişkin hak ve yükümlülükler eşyayı devralan izin hak sahibine geçer.
 
@@ -19190,13 +19618,19 @@ sona erer.
 
 **Nihai kullanım izninde değişiklik ve iptal**
 
+> 🔥 **Çıkmış:** GM 2025/S21
+
 **MADDE 7 -** (1) Gümrük idarelerince iznin verilmesinde göz önünde bulundurulan şartlardan birinde veya birkaçında değişiklik olduğunda izin belgesinde değişiklik yapılabilir. Değişiklik işlemi izni veren gümrük idaresi tarafından Tek Pencere Sistemi üzerinden yapılır.
 
 (2) Nihai kullanım izninin verilmesini müteakip gümrük idaresince gerek üretim mahallinde gerekse de firma kayıtları üzerinde yapılan denetimlerde nihai kullanım izni verilirken dikkate alınan unsurların birinde veya birkaçında değişiklik olduğu ve bu değişikliğin iznin kullanılmasına artık imkan vermediği durumlarda izin belgesi derhal iptal edilir. İptal işlemi izni veren gümrük idaresi tarafından Tek Pencere Sistemi üzerinden yapılır. Denetleyici ve izni veren gümrük idaresinin farklı olması durumunda, izin iptaline ilişkin ilgili bilgi ve belgeler, izin iptalini gerektiren durumun tespitini takip eden beş iş günü içinde iznin iptalini teminen izni veren gümrük idaresine gönderilir. İznin iptali durumunda, nihai kullanıma tahsis edilmemiş eşya ile ilgili gümrük vergileri ilgili mevzuat uyarınca tahsil edilir.
 
 **Nihai kullanım izninin sonradan verilmesi**
 
+> 🔥 **Çıkmış:** GM 2025/S22
+
 **MADDE 8 -** (1) Tam beyanlı yaygın basitleştirilmiş usule tabi eşya ile sivil hava taşıtları ve parçaları hariç olmak üzere geçici depolama yeri veya antrepodaki eşya için, nihai kullanım izni beyannamenin kapatılmamış olması şartı ile sonradan verilebilir.
+
+> 🔥 **Çıkmış:** GMY 2025/S27
 
 (2) Yetkilendirilmiş yükümlü sertifikası veya onaylanmış kişi statü belgesi sahibi kişilere, eşyanın ayniyatının veya nihai kullanıma tahsis edildiğinin tespit edilmesi şartı ile beyannamenin tescilinden itibaren üç ay içinde başvuruda bulunulması halinde nihai kullanım izni sonradan verilebilir.
 
@@ -19570,6 +20004,8 @@ ayrıca uygun görülmesi gerekir.
 
 **Başvuru, beyannamenin tescili ve tahlil**
 
+> 🔥🔥 **Çıkmış:** GM 2025/S25 · GM 2026/S63
+
 **MADDE 4 - **(1) Bu Tebliğ kapsamına giren eşyanın serbest dolaşıma giriş beyannamesi, 4458 sayılı Kanunun 46 ncı  belirtilen süreler içinde, eşyanın boşaltılmasına başlanmadan önce tescil edilir.
 
 (2) Bu Tebliğ ile belirlenen usulde beyanda bulunulmak istenmesi halinde gümrük beyannamesi ekranından "BS-19" kodu seçilir.
@@ -19766,6 +20202,8 @@ Gümrük laboratuarı dışında yapılacak tahlillere ilişkin ücretler yükü
 
 **GÜMRÜK KANUNU ****MADDE 79- 1. **Bu Kanunun 80 ila 83 üncü maddelerinde geçen;
 
+> 🔥🔥 **Çıkmış:** GMY 2022/S62 · GMY 2023/S83 · GMY 2024/S30
+
 a) "Şartlı muafiyet düzenlemesi"deyimi, serbest dolaşımda olmayan eşyaya,
 
 - Transit,
@@ -19777,6 +20215,8 @@ a) "Şartlı muafiyet düzenlemesi"deyimi, serbest dolaşımda olmayan eşyaya,
 - Gümrük kontrolü altında işleme,
 
 - Geçici ithalat;
+
+> 🔥🔥 **Çıkmış:** GMY 2021/S43 · GMY 2022/S33
 
 b) "Ekonomik etkili gümrük rejimi" deyimi,
 
@@ -19851,6 +20291,8 @@ i) Rejime giriş gümrük idaresi: İzin belgesinde belirtilen, ekonomik etkili 
 j) Rejimi kapatan gümrük idaresi: İzin belgesinde belirtilen, ekonomik etkili gümrük rejimine tabi eşyanın rejime girişi sonrasında yeni bir gümrükçe onaylanmış işlem veya kullanıma tabi tutulmasına veya hariçte işleme rejiminde eşyanın serbest dolaşıma girişine ilişkin gümrük işlemlerini yapan gümrük idaresini veya idarelerini,
 
 k) Rejimin kapatılma süresi: Geri ödeme sisteminin kullanıldığı dahilde işleme sonrası ithalat vergilerinin iadesi için veya hariçte işleme sonrası serbest dolaşıma girişte ithalat vergilerinin tam veya kısmi muafiyeti için geçen süre de dahil olmak üzere rejim kapsamındaki eşyanın gümrükçe onaylanmış yeni bir işlem veya kullanıma tabi tutulmasının zorunlu olduğu süreyi,
+
+> 🔥 **Çıkmış:** GMY 2021/S52
 
 l)** **Üçgen trafik: Gümrük idarelerinden sadece birinin Türkiye Gümrük Bölgesinde olması kaydıyla, rejime giriş gümrük idaresi ile rejimi kapatan gümrük idaresinin farklı olduğu durumu,
 
@@ -20024,6 +20466,8 @@ eşyaya, hariçte işlemeyi müteakip serbest dolaşıma girişi veya yeniden it
 
 (5) Yeniden ihracat amacıyla eşyanın çıkış gümrük idaresine nakli, rejim kapsamında yapılabilir. Bu durumda, yeniden ihracı için beyan edilen eşya Türkiye Gümrük Bölgesini terk etmediği sürece rejim kapatılamaz.
 
+> 🔥 **Çıkmış:** GMY 2025/S80
+
 (6) Ekonomik etkili gümrük rejimlerine tabi eşyanın, bir hak sahibinden diğerine devri yalnızca eşyanın devredildiği hak sahibinin kayıt yoluyla beyan izni kapsamında devrolunan eşyayı ilgili rejime tabi tutmasıyla mümkündür. ***(…)***
 
 (7) Geçici ithalat rejiminde eşyanın bir izin hak sahibinden diğerine devri, devralan kişinin normal usulde yazılı bir gümrük beyanı ile eşyayı rejime tabi tutmasıyla da mümkün olur.
@@ -20152,6 +20596,8 @@ b) Dahilde işleme rejiminde:
 
 c) Geçici ithalat rejiminde, yer değiştirmiş eşyanın gümrük yükümlüğünün tespitine veya halihazırda tahakkuk ettirilmiş vergilere ilişkin bilgilerin bildirimi için **INF 6** bilgi formu.
 
+> 🔥 **Çıkmış:** GMY 2022/S58
+
 ç) Hariçte işleme rejiminde üçgen trafikte, işlem görmüş ürünlerde kısmi veya tam muafiyetten yararlanmak için, geçici ihraç eşyasına ilişkin bilgilerin bildirimi için **INF 2** bilgi formu.
 
 **İzin verilmesine ilişkin ilave şartlar**
@@ -20196,6 +20642,8 @@ hariç olmak üzere, izin verilebilir.
 
 **B. Transit Rejimi****-****I. Genel Hükümler**
 
+> 🔥 **Çıkmış:** GMY 2021/S28
+
 **GÜMRÜK KANUNU ****MADDE 84-** ** ****1.** Transit rejimi;
 
 a) İthalat vergileri ve ticaret politikası önlemlerine tabi tutulmayan serbest dolaşıma girmemiş,
@@ -20232,6 +20680,8 @@ f) Yönetmelik ile belirlenecek hallerde, demiryolu ile taşımada CIM Taşıma 
 
 yapılır.
 
+> 🔥🔥 **Çıkmış:** GM 2025/S69 · GMY 2024/S92 · GMY 2025/S62
+
 **4.** a) Transit rejimine tabi tutulan eşya ve gerekli belgeler, rejimi düzenleyen hükümlere uygun olarak varış gümrük idaresine sunulduğunda, transit rejimi sona erer.
 
 b) Hareket gümrük idaresindeki bilgi ve belgeler ile varış gümrük idaresindeki bilgi ve belgelerin karşılaştırılması sonucunda, transit rejiminin usulüne uygun olarak sonlandırıldığının belirlenmesi halinde rejim ibra edilir.
@@ -20239,6 +20689,8 @@ b) Hareket gümrük idaresindeki bilgi ve belgeler ile varış gümrük idaresin
 **5.** Transit rejiminin uygulanmasında ekonomik etkili bir gümrük rejimine tabi eşyanın taşınmasına ilişkin olarak Müsteşarlıkça belirlenecek özel hükümler saklıdır. Müsteşarlık, transit eşyanın cinsine, niteliğine ve taşımanın özelliğine göre veya Türkiye'nin uluslararası anlaşmalardan kaynaklanan yükümlülükleri çerçevesinde, bu Bölümdeki madde hükümlerine bağlı kalmaksızın transit rejimine ilişkin düzenlemeler yapılması konusunda yetkilidir.
 
 **II. Özel Hükümler**
+
+> 🔥🔥 **Çıkmış:** GMY 2021/S47 · GMY 2024/S60
 
 **GÜMRÜK KANUNU ****MADDE 85-**  1. Transit eşyası için tahakkuk edebilecek gümrük vergilerinin ödenmesini sağlamak üzere teminat verilmesi zorunludur. Ancak;
 
@@ -20318,6 +20770,8 @@ Yukarıda belirtilen önlemler, gemilerin Türkiye karasularından çıkışı �
 
 Transit eşyanın, söz konusu taşıttan diğer bir taşıta aktarılması gümrük idarelerinin gözetimi altında yapılarak, bu durum bir tutanakla belgelendirilir.
 
+> 🔥 **Çıkmış:** GMY 2026/S64
+
 **2.** Türkiye Gümrük Bölgesi içinde transit halindeki eşyanın beklenmeyen haller veya mücbir sebeplerle telef veya kaybının kanıtlanması halinde, gümrük vergileri aranmaz.* (07.07.2009/27281 R.G. 5911 s.k. ile değişik)*
 
 **Kapsam ve tanımlar **
@@ -20338,6 +20792,8 @@ d) Kefil: Teminat tutarına kadar doğabilecek gümrük vergileri ve diğer yük
 
 e) Ortak transit rejimi: Eşyanın yetkili makamların denetimi altında Ortak Transit Rejimine İlişkin Sözleşme kapsamında Akit Taraflardan birinin idaresinden en az bir sınır geçerek aynı Akit Tarafın başka bir idaresine veya başka bir Akit Tarafın idaresine taşınmasında uygulanan gümrük rejimini,
 
+> 🔥 **Çıkmış:** GMY 2026/S65
+
 f) Rejim hak sahibi (asıl sorumlu): Transit rejimi beyanında bulunan veya hesabına transit rejimi beyanında bulunulan ve transit rejimi kapsamında gümrük idaresine karşı mali olarak sorumlu olan kişiyi,
 
 g) Sistem: Ortak ve ulusal transit rejimlerine ilişkin işlemlerin yürütüldüğü Yeni Bilgisayarlı Transit Sistemini (NCTS),
@@ -20354,6 +20810,8 @@ h) Transit idaresi: Ortak transit rejiminde;
 
 i) Ulusal transit rejimi: Türkiye Gümrük Bölgesi içerisinde başlayıp biten transit rejimini,
 
+> 🔥 **Çıkmış:** GMY 2025/S63
+
 j) Varış gümrük idaresi: Transit rejimine tabi tutulan eşyanın, rejimin sonlandırılması için sunulması gereken gümrük idaresini,
 
 k) Yetkili makamlar: Gümrük idaresini veya Ortak Transit Rejimine İlişkin Sözleşmenin uygulanmasından sorumlu başka bir makamı,
@@ -20364,6 +20822,8 @@ ifade eder.
 
 **Transit beyanı ***(01.08.2017 tarihli, 30141 sayılı R.G. ile değişik) (Mülga *
 
+> 🔥🔥 **Çıkmış:** GMY 2024/S39 · GMY 2024/S59 · GMY 2025/S64
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 213 -** (1) Transit beyanı olarak;
 
 a) Ortak ve ulusal transit rejimi hükümleri çerçevesinde transit refakat belgesi,
@@ -20371,6 +20831,8 @@ a) Ortak ve ulusal transit rejimi hükümleri çerçevesinde transit refakat bel
 b) TIR Sözleşmesi kapsamında kullanılan bir TIR Karnesi,
 
 c) Geçici İthalat Sözleşmesi kapsamında kullanılan bir ATA Karnesi,
+
+> 🔥 **Çıkmış:** GMY 2022/S75
 
 ç) Kuvvetlerin Statüsü Hakkında Kuzey Atlantik Anlaşmasına Taraf Devletler Arasındaki Sözleşme ile öngörülen Form 302,
 
@@ -20383,6 +20845,8 @@ f) Ulusal transit rejiminde, 220 nci maddenin birinci fıkrası çerçevesinde  
 kullanılır.
 
 (2) Transit beyanı Türkçe olarak, rejim hak sahibi tarafından ve kağıt usulde işlem yapıldığı durumlar hariç sistem üzerinden yapılır. Kanunun 5 inci maddesi uyarınca, transit beyanı rejim hak sahibi adına ve hesabına doğrudan temsil yoluyla veya rejim hak sahibi hesabına olmak üzere rejim hak sahibinin dolaylı temsilcisi tarafından da yapılabilir.
+
+> 🔥 **Çıkmış:** GMY 2025/S61
 
 (3) Sistem üzerinden yapılan ve beyanın yapıldığı tarihten itibaren otuz gün içerisinde kabul işlemi yapılmak üzere hareket gümrük idaresine sunulmayan transit beyanları hareket gümrük idaresince reddedilir. Bu durumdaki transit beyanları da dâhil olmak üzere, hareket gümrük idaresince kabul işlemi yapılmayan transit beyanlarının reddedilmesi durumunda Kanunun 241 inci maddesi uyarınca işlem yapılmaz.
 
@@ -20436,6 +20900,8 @@ yükümlüdür.
 
 **Transit rejiminde teminat **
 
+> 🔥🔥 **Çıkmış:** GM 2021/S74 · GMY 2022/S76
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 222 - **(1) Transit rejimi kapsamında taşınan eşya için tahakkuk edebilecek gümrük vergilerinin ödenmesini garanti altına almak amacıyla teminat verilmesi zorunludur. Ancak;
 
 a) Havayolu,
@@ -20447,6 +20913,8 @@ c) Denizyolu,
 ç)  inci madde çerçevesinde basitleştirilmiş usulde demiryolu,
 
 ile yapılan taşımalarda teminat aranmaz.
+
+> 🔥 **Çıkmış:** GM 2025/S65
 
 (2) Ortak transit rejimi çerçevesinde Bakanlıkça verilen kapsamlı teminat kullanma izni kapsamındaki teminatlar, ulusal transit işlemlerinde de kullanılabilir.
 
@@ -20488,11 +20956,15 @@ ile yapılan taşımalarda teminat aranmaz.
 
 (5) Türk bandıralı geminin, kazan, makine veya teknesinde ortaya çıkan bir arıza sebebiyle yoluna devam edememesi halinde, kurtarma amacıyla, yükü, yabancı bir gemiye aktarılabilir.
 
+> 🔥 **Çıkmış:** GM 2026/S26
+
 (6) Yabancı bir limana götürmek üzere Türk limanlarından eşya alan yabancı bayraklı gemilerin, kazaya uğraması, makinelerinin bozulması, haciz altına alınması, sefer değiştirmesi için emir alması gibi yoluna devamına mani sebeplerden ötürü, yükünü bir Türk limanında başka bir gemiye nakletmesine izin verilir. Yabancı bir limana sevk edilmek üzere, bir Türk limanından diğer bir Türk limanında bulunan başka gemilere taşınacak söz konusu eşya, nakliyatının deniz üstünde olmak şartıyla, yabancı bandıralı gemilerle yapılmasına da izin verilir.
 
 (7) Bir Türk limanına denizyolu ile gelen serbest dolaşımda olmayan eşyanın gemiden indirilmeksizin aynı gemi ile bir başka Türk limanına taşınması durumunda transit beyannamesi düzenlenmez.
 
 **Telef veya kayıp olan eşya **
+
+> 🔥 **Çıkmış:** GM 2025/S67
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 228 -** (1) Transit rejimine tabi eşyanın mücbir sebep veya beklenmeyen haller nedeniyle telef veya kaybının kanıtlanması halinde, gümrük vergileri aranmaz. Ancak;
 
@@ -20507,6 +20979,8 @@ kanıtlanır.
 (2) Birinci fıkrada sayılan belgeler, ulusal transit işlemlerinde hareket gümrük idaresine sunulur. Söz konusu belgelerin incelenmesi ve kabulü, ilgili idareye aittir. İlgili idare, gerektiğinde bunları veren makamlarla yazışma yaparak eksikliklerini tamamlatır.
 
 **Basitleştirmeler **
+
+> 🔥 **Çıkmış:** GM 2025/S66
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 229 -** (1) Bakanlık, rejim hak sahibinin başvurusu üzerine, duruma göre aşağıdaki basitleştirmelere izin verebilir:
 
@@ -20531,6 +21005,8 @@ c) İzinli gönderici yetkisi,* *
 (4) İzinli gönderici yetkisi başvurularında, 230 ila 234 üncü madde hükümleri uygulanmaz.* *
 
 **Basitleştirme izninin genel koşulları **
+
+> 🔥 **Çıkmış:** GM 2025/S70
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 230 -** (1) 229 uncu maddede belirtilen basitleştirmelere ilişkin izinlerin verilebilmesi için başvuru sahibinde aşağıdaki şartlar aranır:
 
@@ -20620,6 +21096,8 @@ durumlarından birinin gerçekleşmesi halinde, durumun niteliğine göre, izin 
 
 **Boru hattı ile taşımalara ilişkin basitleştirilmiş usul **
 
+> 🔥 **Çıkmış:** GM 2023/S90
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 238 -** (1) Boru hattıyla transit rejimi hükümleri;
 
 a) Boru hattıyla Türkiye Gümrük Bölgesine gelen eşya için Türkiye Gümrük Bölgesine girişte,
@@ -20687,6 +21165,8 @@ b) Beyan edilen eşyada 239 ve 240 ıncı maddeler çerçevesinde bir eksiklik
 (5) 239 ve 240 ıncı maddelerin uygulanması bakımından, "beyanda belirtilen cinsine uygun" ifadesinden, beyan edilen eşya ile tespit edilen eşyanın 6'lı tarife alt pozisyonunun aynı olması durumu anlaşılır.
 
 **Serbest dolaşımda bulunan eşyada beyana aykırılık **
+
+> 🔥 **Çıkmış:** GMY 2024/S57
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 242 -** (1) Varış gümrük idaresince yapılan muayene neticesinde, miktar ve cins bakımından transit beyannamesine göre aykırı çıkan ihraç eşyası için sonradan ihraç edilsin veya edilmesin Kanunun  maddesi uygulanır. Söz konusu aykırılığın Kanunun diğer hükümlerini ve/veya  sayılı Kaçakçılıkla Mücadele Kanununu da ihlal ettiği sonucuna varılması durumunda ilgili hükümler uyarınca gerekli işlemler yapılır.
 
@@ -20796,6 +21276,8 @@ z) TIR işleminin ibrası: Varış gümrük idaresince eşyanın tam ve eksiksiz
 
 aa)
 
+> 🔥 **Çıkmış:** GM 2024/S77
+
 TIR işleminin sona ermesi: Karayolu taşıtının, taşıt dizisinin veya konteynerin yükü ve bu yüke ilişkin TIR karnesi ile birlikte, kontrol amacıyla varış veya çıkış (yol boyu) gümrük idaresine sunulmasını,
 
 bb) TIR karnesi: TIR Sözleşmesi  yer alan örneğe uygun olarak Uluslararası Karayolu Taşımacılığı Birliği (IRU) tarafından basılarak akit tarafların kefil kuruluşları aracılığıyla taşıyıcıların kullanımına sunulan ve TIR sistemi altında eşya taşımaya mahsus belgeyi
@@ -20828,11 +21310,15 @@ ifade eder.
 
 (2) Ulaştırma ve Altyapı Bakanlığı tarafından verilen özel izin belgesi veya özel yük taşıma izin belgesinde bir güzergâh belirlenmesi halinde, bu güzergâh gümrük idaresi tarafından esas alınır ve taşıtların bu güzergâhı izlemeleri zorunludur.
 
+> 🔥 **Çıkmış:** GMY 2022/S74
+
 (3) Güzergâh ihlali yaptığı tespit edilen taşıtlar için  sayılı Gümrük Kanununun 241 inci maddesinin altıncı fıkrası gereğince para cezası uygulanır. Ayrıca, bu taşıtlar fiziki kontrole tabi tutulur.
 
 (4) Güzergâh ihlallerinin tespitinde, taşıyıcı firmalar tarafından kullanılan araç takip sistemlerinden de yararlanılabilir.
 
 **Güzergâh katetme süresi **
+
+> 🔥 **Çıkmış:** GMY 2024/S61
 
 **MADDE 8 -** (1) Giriş veya hareket gümrük idaresi tarafından, işlemleri tamamlanıp varış veya çıkış gümrük idaresine sevk edilecek taşıtın güzergâh kat etme süresi mevsim ve yol şartlarına göre en uzun mesafe için;
 
@@ -20861,6 +21347,8 @@ saate kadar belirlenir. Kaçakçılık yapılacağına dair ihbar, istihbarat, k
 (4) Genel Müdürlükçe yapılacak inceleme sonucunda TIR Sözleşmesi, gümrük mevzuatı ve diğer mevzuat hükümleri doğrultusunda TIR rejimine kabulü uygun bulunan firmalar tezkiye edilir.
 
 (5) Tezkiye edilen firmaların bilgileri, TIR/Transit Takip Programı ile Uluslararası TIR Veri Bankasına girilir. Ayrıca tezkiye edilen firmalar Bakanlık internet sitesinde yayımlanır.* (11.02.2017 tarihli, 29976 sayılı R.G. TIR İşlemleri Seri No: 6 GGT ile değişik)*
+
+> 🔥 **Çıkmış:** GM 2026/S22
 
 (6) Firmalar adres, unvan ve ortak değişikliklerini Ticaret Sicil Gazetesinde yayımlanmasını müteakip en geç yedi gün içinde kefil kuruluşa bildirir.
 
@@ -20893,6 +21381,8 @@ b) Konteynerler için, konteyner onay plakası,
 düzenlenir.
 
 **Taşıt onay belgesi düzenlenecek taşıtlar**
+
+> 🔥 **Çıkmış:** GMY 2022/S73
 
 **MADDE 14 -** (1) TIR Sözleşmesinin 12, 13 ve 14 üncü maddeleri doğrultusunda;
 
@@ -21004,7 +21494,11 @@ d) Genel Müdürlüğe bilgi verilir.
 
 (2) TIR karnesi tek bir yolculuk için geçerlidir. TIR karnesinde hareket, yol boyu ve varış gümrük idarelerinde işlem yapılmasına yetecek sayıda koparılabilir yaprak bulunması gümrük idaresi tarafından aranır.
 
+> 🔥 **Çıkmış:** GM 2024/S79
+
 (3) Her bir taşıt, konteyner veya yük kompartımanı için tek bir TIR karnesi düzenlenir. Ancak, bir taşıt dizisi ile tek bir karayolu taşıtına veya taşıt dizisine yüklenen birden fazla konteyner için de tek bir TIR karnesi düzenlenebilir. TIR karnesinin bir taşıt dizisi veya birden fazla konteyner için düzenlendiği durumda, her taşıtın veya konteynerin muhteviyatı TIR karnesinin eşya manifestosu bölümünde ayrı ayrı belirtilir.
+
+> 🔥 **Çıkmış:** GM 2024/S78
 
 (4) Normal eşya ile ağır veya havaleli eşyanın tek bir TIR taşıması kapsamında taşınması durumunda, normal eşya ile ağır veya havaleli eşya için ayrı TIR karnesi düzenlenir. Ağır veya havaleli eşyanın taşınması için kullanılan TIR karnesinin kapak sayfası ile tüm yapraklarında büyük harflerle İngilizce olarak "HEAVY OR BULKY GOODS" veya Fransızca olarak "MARCHANDISES PONDÉREUSES OU VOLUMINEUSES" ibaresi yer alır.
 
@@ -21017,6 +21511,8 @@ d) Genel Müdürlüğe bilgi verilir.
 (8) TIR karnesinde yer alan bilgilerde hata olduğunun tespit edilmesi durumunda, hatalı yazının üzeri okunaklı olarak çizilerek doğru verinin yazılması ve bu değişikliğin düzeltme ve ilaveyi yapan kişi tarafından imzalanmasından sonra gümrük memuru tarafından resmi mühürle mühürlenmesi halinde bu TIR karnesi gümrük idaresi tarafından kabul edilir.
 
 (9) Hareket gümrük idaresine ibraz edilen TIR karnesinin, karne hamilince doldurulması gereken 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 ve 15 no.lu kutularının doldurulmamış olması halinde bu TIR karnesi gümrük idaresi tarafından kabul edilmez.
+
+> 🔥 **Çıkmış:** GM 2022/S46
 
 (10) Giriş gümrük idaresine ibraz edilen TIR karnesinin yurtdışındaki bir hareket gümrük idaresi tarafından tam olarak doldurulmadığının anlaşılması halinde, TIR karnesi ve eki belgelerde yer alan bilgiler doğrultusunda eksik bilgiler doldurulur. Bu bilgiler TIR karnesi hamili tarafından paraflanır ve gümrük idaresi tarafından resmi mühür ile mühürlenir.
 
@@ -21061,6 +21557,8 @@ b) Aynı anda birden fazla TIR taşıması: Bir taşıt dizisi veya birden fazla
 *Tasarruflu Yazılar**** ***
 
 **MADDE 22 - (**1) Kefil kuruluş, TIR karnesinin geçerlilik süresini tespit eder. Geçerlilik süresi biten TIR karneleri gümrük idarelerince kabul edilmez.
+
+> 🔥🔥 **Çıkmış:** GM 2025/S72 · GM 2026/S24
 
 (2) Geçerlilik süresinin bitiş tarihinde veya bu tarihten önce hareket gümrük idaresi tarafından kabul edilen TIR karnesi, TIR taşıması sonlandırılıncaya kadar geçerli kabul edilir.
 
@@ -21408,6 +21906,8 @@ b) Kaza veya kaymanın bir gümrük idaresine uzak bir yerde meydana gelmesi hal
 
 2) Kaza halinde, görevli polis ve jandarma birimleri tarafından gerekli emniyet tedbirleri alınarak en yakın gümrük idaresinden görevli istenir. Görevli gümrük memuru geldikten sonra durum bir tutanakla tespit edilir ve taşıt veya yükün aktarıldığı yeni taşıta mühür tatbik edildikten sonra üçüncü fıkranın (a) bendinde belirtilen işlemler yapılır. Gümrük memurunun zamanında gelmesinin mümkün olmadığı durumlarda (b) bendinin (1) inci alt bendi hükümleri uygulanır.
 
+> 🔥 **Çıkmış:** GM 2026/S25
+
 (4) Bu madde hükümlerine göre eşyanın başka bir taşıta aktarılmasının gerekli olduğu ve taşıt onay belgesi bulunan bir taşıt temin edilemediği durumlarda; eşya muayene edilir ve eşyanın TIR karnesine uygun olduğunun tespit edilmesi halinde TIR karnesi, ilgili bölümlerine gerekli meşruhat düşülerek sonlandırılır ve taşıt transit beyannamesi kapsamında sevk edilir. Ayrıca, bu husus giriş veya hareket gümrük idaresine bildirilir.
 
 **Usulsüzlüklerin bildirilmesi**
@@ -21419,6 +21919,8 @@ b) Kaza veya kaymanın bir gümrük idaresine uzak bir yerde meydana gelmesi hal
 **Tütün ve alkol taşımacılığı - ***095(İth.İhr)*
 
 *Tasarruflu Yazılar*** **
+
+> 🔥 **Çıkmış:** GM 2023/S93
 
 **MADDE 61 -** (1)  yer alan içki, sigara ile bunların türevlerinin miktarı ne olursa olsun normal TIR karneleri (Model 1) kapsamında taşınmasına izin verilmez.
 
@@ -21754,9 +22256,13 @@ c) Beyan sahibi: Rejim hak sahibi sıfatıyla kendi adına veya doğrudan ya da 
 
 ç) Birlik: Avrupa Birliğini,
 
+> 🔥🔥 **Çıkmış:** GM 2022/S61 · GMY 2026/S66
+
 d) GRN: Teminat gümrük idaresince kabul edilen kapsamlı teminat mektubu için sistem tarafından verilen teminat referans numarasını,
 
 e) Kanun: 27/10/1999 tarihli ve 4458 sayılı Gümrük Kanununu,
+
+> 🔥 **Çıkmış:** GM 2024/S73
 
 f) LRN: Transit beyanına ilişkin verilerin hareket gümrük idaresine elektronik ortamda iletilmesi üzerine sistem tarafından verilen yerel referans numarasını,
 
@@ -21786,7 +22292,11 @@ ifade eder.
 
 **Teminatlara ilişkin genel hususlar**
 
+> 🔥 **Çıkmış:** GMY 2024/S56
+
 **MADDE 4** - (1) Ulusal ve ortak transit rejimlerinde teminat tek bir transit işlemini kapsayan bireysel teminat veya birden fazla işlemi kapsayan kapsamlı teminat şeklinde olabilir. Bireysel ve kapsamlı teminat türleri birlikte kullanılabilir. Ancak, ortak transit rejiminde bireysel teminat olarak nakit TL veya Türkiye Cumhuriyet Merkez Bankası tarafından kabul edilen dövizlerin kullanılmasına izin verilmez*(Cümle 31.12.2023 / **32416** sayılı R.G. Seri No:15 Tebliğ ile eklenmiştir)*.
+
+> 🔥 **Çıkmış:** GMY 2026/S63
 
 (2) Teminat aranmayan haller dışında, transit beyanında teminata ilişkin bir bilgi bulunmadığı veya gerekli teminatın hareket gümrük idaresine sunulmadığı durumlarda beyanname kabul edilmez.
 
@@ -21803,6 +22313,8 @@ ifade eder.
 *Tasarruflu yazılar*** **** **
 
 **MADDE 5** - (1) Teminat gümrük idaresi;
+
+> 🔥 **Çıkmış:** GMY 2024/S58
 
 a) Kapsamlı teminat için Bakanlığın kurumsal internet sayfasında yayımlanan kılavuzda yer alan tabloya göre başvuru sahibinin şirket merkezinin ticaret siciline kayıtlı bulunduğu ilin karşısında yer alan gümrük ve dış ticaret bölge müdürlükleri; teminattan vazgeçme için Gümrükler Genel Müdürlüğü,* (31.12.2023 / ** sayılı R.G. Seri No:15 Tebliğ ile değişik)****[3]***
 
@@ -21873,6 +22385,8 @@ ilişkin bilgilere yer verir.
 (3) GRN'ler sisteme teminat mektubunun teminat gümrük idaresince kabulü tarihinden itibaren beş***[9]*** yıl geçerli olacak şekilde tanımlanır ve bu kapsamda düzenlenen sertifikaların geçerlilik süresi beş***[10]*** yıldır.
 
 (4) Sistemde tanımlı GRN'lerin ve sertifikaların geçerlilik süresinin uzatılması için, geçerlilik süresinin dolmasından en geç bir ay önce varsa***[11]*** ilgili sertifika aslı ile birlikte teminat gümrük idaresine yazılı olarak başvurulur.
+
+> 🔥 **Çıkmış:** GM 2022/S66
 
 (5) Teminat mektubunun teminat gümrük idaresince kabulü tarihinden itibaren 6 ay geçmedikçe söz konusu teminat mektubunun iadesi talep edilemez.
 
@@ -22002,13 +22516,19 @@ b) Teminat mektubu kapsamında işlem yapılan transit beyannamelerine ilişkin 
 
 c) İlgili kapsamlı teminat sertifikalarının teminat gümrük idaresine iade edilmesi.
 
+> 🔥 **Çıkmış:** GM 2022/S51
+
 (2) Ortak transit rejimi kapsamında sisteme tanımlı bir teminat mektubunun iade edilebilmesi için birinci fıkradaki koşullara ilave olarak, ilgili GRN'nin sistemde kullanıma kapatıldığı tarihten itibaren 10 ay geçmiş olması gerekir. İlgili GRN kapsamında bir gümrük yükümlülüğünün doğduğu veya ödenmesi gereken ya da gerekebilecek gümrük vergileri ve diğer yüklerin bulunduğu yönünde usulüne uygun olarak kefile bir bildirim yapılmış olması durumunda, teminat gümrük idaresince teminat mektubunun iade edilmesi kefilin yükümlülüğünü ortadan kaldırmaz.
 
 (3) 11 inci maddenin sekizinci fıkrası uyarınca teminattan vazgeçme izninin verilmesini müteakip teminat mektubunun iade edilebilmesi için, iznin verildiği tarihten önce teminat mektubu kapsamında tescil edilmiş olan tüm transit beyannamelerinin nihai statüye getirilmiş olması ve birinci fıkranın (b) ve (c) bentlerinde belirtilen koşulların sağlanması gerekir. Ortak transit rejimi kapsamında sisteme tanımlı bir teminat mektubunun iade edilebilmesi için, ayrıca iznin verildiği tarihten itibaren 10 ay geçmiş olması gerekir.
 
 **Kefil**
 
+> 🔥 **Çıkmış:** GM 2024/S75
+
 **MADDE 14** - (1) Kefil, Türkiye'de yerleşik, teminat mektubu vermeye yetkili banka ve finans kuruluşları olabilir.
+
+> 🔥 **Çıkmış:** GM 2024/S74
 
 (2) Kefil ve rejim hak sahibi aynı kişi olamaz. Kefil ve rejim hak sahibi arasında ana firma bağlı firma ilişkisi varsa, bağlı firmanın, ana firmadan ayrı bir tüzel kişiliği olmalıdır.
 
@@ -22060,6 +22580,8 @@ d) (ç) bendinde belirtilen eşyanın antrepo rejimi kapsamında depolandıktan 
 
 *Tasarruflu yazılar*** **
 
+> 🔥 **Çıkmış:** GM 2025/S68
+
 **MADDE 17** - (1) Transit beyanı Türkçe yapılır ve ilgili hareket gümrük idaresine sistem üzerinden elektronik imzalı olarak gönderilir [DEC_DAT (IE015)]. Gönderilen transit beyanı, geçerliliği sistem tarafından kontrol edilerek hareket gümrük idaresi tarafından alındığında, bir yerel referans numarası (LRN) tahsis edilir [POS_ACK (IE928)]. Beyan, bu durumda hareket gümrük idaresine sunulmuş kabul edilir.
 
 (2) Beyanın eşyanın gümrüğe sunulmasından sonra verildiği ve Ek Beyan Türü'nün "A" seçildiği durumda, beyanın hareket gümrük idaresince kabul edilebilmesi için LRN numarasının 18 inci maddenin birinci fıkrasındaki belgelerle birlikte hareket gümrük idaresine ibraz edilmesi gerekir.
@@ -22079,6 +22601,8 @@ b) Demiryolu yolcu veya yük vagonları dizisi,
 c) Tek bir zincir oluşturan gemiler,
 
 ç) Tek bir taşıma aracına yüklenmiş konteynerler.
+
+> 🔥 **Çıkmış:** GM 2023/S91
 
 (7) Her bir transit beyanı, yalnız bir hareket gümrük idaresinden bir varış gümrük idaresine yapılacak taşıma için tek bir taşıma aracına yüklenen eşyayı kapsar. Bir taşıma aracına birden fazla hareket gümrük idaresinde eşya yüklenmesi durumunda her bir hareket gümrük idaresinde, bu idarede yüklenen eşyayı kapsayacak şekilde transit beyanında bulunulur. Bir taşıma aracında farklı varış gümrük idarelerine gönderilecek eşya bulunması halinde de her bir varış gümrük idaresi için ayrı transit beyanı verilir.
 
@@ -22290,6 +22814,8 @@ c) Konteynerin demiryolundan karayoluna veya karayolundan demiryoluna aktarılac
 
 **Transit idaresi**
 
+> 🔥 **Çıkmış:** GM 2026/S23
+
 **MADDE 32** - (1) Ortak transit rejimi kapsamında yapılacak olan taşımalarda, ortak transit rejimi beyanında transit idaresi olarak Sözleşmeye akit taraflardan birinin giriş gümrük idaresi (Bulgaristan'a giden bir araç için Kapitan Andreevo Gümrük Müdürlüğü gibi) belirtilmelidir. Sözleşmeye akit taraflardan birinden üçüncü bir ülkeye çıkış yapılması durumunda, çıkışın yapıldığı gümrük idaresi transit idaresi olur.
 
 (2) Transit idaresi belirlenirken AB üyesi ülkelerin toprakları tek bir ülke gibi kabul edilir.
@@ -22421,6 +22947,8 @@ c) "3"- MRN bilinmemektedir (teknik sebeplerden veya sahtecilikten dolayı),
 **MADDE 42** - (1) Alternatif kanıt, eşyayı tanımlayan ve eşyanın varış gümrük idaresine sunulmuş olduğunu belirleyen, varış gümrük idaresi tarafından onaylanan bir belgedir.
 
 (2) Rejimin sonlandırılmasının alternatif kanıtı olarak;
+
+> 🔥 **Çıkmış:** GM 2023/S86
 
 a) TRB'nin fotokopisi veya kağıt usülde 5 no.lu iade nüshasının fotokopisi,
 
@@ -22567,6 +23095,8 @@ durumunda doğar.
 (4) Üçüncü fıkrada belirtilen telef veya kayıp, Yönetmeliğin 228 inci maddesinde belirtilen şekilde kanıtlanır.
 
 **Yükümlünün belirlenmesi**
+
+> 🔥 **Çıkmış:** GM 2023/S88
 
 **MADDE 55 **- (1) 54 üncü maddenin birinci fıkrasının (a) bendinde belirtilen durumda yükümlü;
 
@@ -22858,11 +23388,15 @@ a) Basitleştirme izni kapsamında taşıma yapılacak havalimanlarına ilişkin
 
 b) 7 nci maddede yer alan bilgileri hareket ve varış gümrük idarelerinin elektronik ortamda anlık erişimine hazır bulundurmakla ve hareket ve varış gümrük idarelerine iletilmek üzere gümrük idaresinin sistemine elektronik veri değişimi sistemi ile iletmekle,
 
+> 🔥 **Çıkmış:** GM 2024/S76
+
 c) Belirli bir tarih aralığında izin kapsamında gerçekleştirmiş olduğu işlemlere ilişkin manifesto ve manifesto kapsamı konşimentoların gümrük idaresince sorgulanabilmesi için işlem tarihinden itibaren üç yıl süre ile gerekli erişimi sağlamakla ve gümrük idaresince talep edilmesi halinde, liste halinde gümrük idaresine ibraz etmekle,
 
 ç) Gümrük idaresince talep edilmesi veya sistemdeki bilgilere anlık erişimin sağlanamadığı hallerde hareket ve varış gümrük idarelerine manifestonun ve manifesto kapsamı konşimentoların çıktısını sunmakla,
 
 d) İzin kapsamında taşınacak eşyanın Türkiye Gümrük Bölgesine girmesinin belli kurumların kontrolüne tabi olması durumunda varış gümrük idaresine sevkinden önce giriş gümrük idaresinde eşyaya ilişkin gerekli kontrollerin yapılmasını sağlamakla,
+
+> 🔥 **Çıkmış:** GM 2023/S87
 
 e) Kayıtlarında, izin kapsamı sevkiyatlara konu eşyanın statüsüne ilişkin gerekli ayrımı sağlamakla,
 
@@ -23010,6 +23544,8 @@ izin makamına sunması gerekir.
 
 (2) İzin sahibi tarafından basitleştirme izni kapsamında işlem yapılan CIM Taşıma Belgesi, sevkiyat kayıtları ve muhasebe kayıtları, gümrük idaresinin elektronik ortamda anlık erişimine açık olmalıdır.
 
+> 🔥 **Çıkmış:** GM 2022/S63
+
 (3) Basitleştirme izni kapsamında gümrük idaresine, her bir taşımaya ilişkin olarak vagon bazında;
 
 a) Vagon numarası,
@@ -23039,6 +23575,8 @@ kullanılır.
 (5) Basitleştirme izni kapsamında, üçüncü ve dördüncü fıkralarda yer alan bilgiler, taşıtın hareketine kadar izin sahibi tarafından gümrük idaresinin sistemine elektronik veri değişimi sistemi ile elektronik imzalı olarak iletilir ve CIM Taşıma Belgesi bilgileri, eşyaya ilişkin giriş özet beyan ya da ihracat beyannamesi kayıtları ile ilişkilendirilir. Söz konusu bilgilerin gümrük idaresinin sistemi tarafından kabul edilmesi ile birlikte izin sahibine kayıt numarası bilgisi iletilir. İzin sahibi tarafından gümrük idaresinin sistemine iletilen bilgilerde değişiklik yapılmak istenirse, ilgili kayıt numarası kullanılarak değişiklik bilgileri taşıtın varış istasyonuna varışına kadar gümrük idaresinin sistemine elektronik veri değişimi sistemi ile iletilir.
 
 (6) İzin sahibi, gümrük idaresince talep edilmesi halinde, belirli bir tarih aralığında basitleştirme izni kapsamında gerçekleştirmiş olduğu işlemlere ilişkin bilgileri, liste halinde gümrük idaresine ibraz eder.
+
+> 🔥 **Çıkmış:** GM 2023/S92
 
 (7) Altıncı fıkrada belirtilen ve gümrük idaresine ibraz edilecek listede üçüncü fıkrada belirtilen bilgiler ile her bir CIM Taşıma Belgesi için asgari olarak aşağıdaki bilgilere yer verilir:
 
@@ -23211,6 +23749,8 @@ c) Belirli bir tarih aralığında izin kapsamında gerçekleştirmiş olduğu i
 ç) Gümrük idaresince talep edilmesi veya sistemdeki bilgilere anlık erişimin sağlanamadığı hallerde gümrük idaresine CIM Taşıma Belgesi ve ilgili belgelerin birer örneğini sunmakla,
 
 d) İzin kapsamında taşınacak eşyanın Türkiye Gümrük Bölgesine girmesinin belli kurumların kontrolüne tabi olması durumunda, varış gümrük idaresine sevkinden önce giriş gümrük idaresinde eşyaya ilişkin gerekli kontrollerin yapılmasını sağlamakla,
+
+> 🔥 **Çıkmış:** GM 2023/S87
 
 e) Kayıtlarında, izin kapsamı sevkiyatlara konu eşyanın statüsüne ilişkin gerekli ayrımı sağlamakla,
 
@@ -23473,6 +24013,8 @@ c) Belirli bir tarih aralığında izin kapsamında gerçekleştirmiş olduğu i
 ç) Hareket veya varış gümrük idarelerince talep edilmesi halinde, manifestonun ve manifesto içeriği konşimentoların çıktıları ile eşyaya ve taşımaya ilişkin ilgili diğer belgeleri sunmakla,
 
 d) İzin kapsamında taşınacak eşyanın Türkiye Gümrük Bölgesine girmesinin belli kurumların kontrolüne tabi olması durumunda varış gümrük idaresine sevkinden önce giriş gümrük idaresinde eşyaya ilişkin gerekli kontrollerin yapılmasını sağlamakla,
+
+> 🔥 **Çıkmış:** GM 2023/S87
 
 e) Kayıtlarında, izin kapsamı sevkiyatlara konu eşyanın statüsüne ilişkin gerekli ayrımı sağlamakla,
 
@@ -23758,6 +24300,8 @@ b) Gümrük antreposuna alınması halinde ihracata ilişkin önlemlerden yararl
 
 Bir gümrük antreposuna konulmasına ilişkin hükümleri belirler.
 
+> 🔥 **Çıkmış:** GMY 2026/S59
+
 **2.** Antrepo işleticisi, gümrük antreposu işletmesine izin verilen kişidir.
 
 Kullanıcı, eşyanın antrepo rejimi beyanında bulunan kişi veya bu kişinin hak ve yükümlülüklerinin devredildiği kişidir.
@@ -23773,6 +24317,8 @@ Kullanıcı, eşyanın antrepo rejimi beyanında bulunan kişi veya bu kişinin 
 *Danıştay İdari Dava Daireleri Kurulu ** Kararı*
 
 ---------------------------------------------------------------------------------------------------------
+
+> 🔥 **Çıkmış:** GMY 2026/S62
 
 **GÜMRÜK KANUNU ****MADDE 94- 1. **Gümrük antreposu, genel antrepo veya özel antrepo olabilir.
 
@@ -23794,7 +24340,11 @@ Gümrük antrepolarıdır.
 
 **2.** Gümrük antreposu işletmek isteyen kişiler, izin verilmesi için gerekli bilgileri ihtiva eden ve özellikle antrepoculuğa ekonomik yönden ihtiyaç bulunduğunu belirten yazılı bir talepte bulunmak zorundadır. Gümrük antreposunun işletilmesine ilişkin şartlar verilen izinde gösterilir.
 
+> 🔥 **Çıkmış:** GMY 2021/S23
+
 **3.** İzin, yalnızca Türkiye'de yerleşik kişilere verilir.
+
+> 🔥 **Çıkmış:** GMY 2026/S57
 
 **4. **Antrepo işleticisinin hak ve yükümlülükleri, Gümrük Müsteşarlığının izni ile başka bir kişiye devredilebilir.
 
@@ -23859,6 +24409,8 @@ Gümrük idareleri, birinci fıkrada belirtilen eşyanın 99 uncu maddede belirt
 *Yönetmelik Maddeleri* **, **
 
 ---------------------------------------------------------------------------------------------------------
+
+> 🔥🔥 **Çıkmış:** GMY 2022/S72 · GMY 2023/S74
 
 **GÜMRÜK KANUNU ****MADDE 101- 1. **Eşyanın antrepo rejimi altında kalış süresi sınırsızdır. Ancak, gümrük idarelerince gerek görülen hallerde, eşyaya gümrükçe onaylanmış yeni bir işlem veya kullanım tayin edilmesi için bir süre belirlenebilir.
 
@@ -23958,11 +24510,17 @@ ifade eder.
 
 *Genelgeler*  *Tasarruflu Yazılar *
 
+> 🔥 **Çıkmış:** GMY 2023/S85
+
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****329 -**** **(1) Gümrük antrepoları, genel ve özel antrepo olmak üzere ikiye ayrılır. Uygulamadaki özellikleri sebebiyle, genel antrepoların, A, B ve F tipleri; özel antrepoların, C, D ve E tipleri bulunur.
+
+> 🔥 **Çıkmış:** GMY 2021/S54
 
 a) A tipi antrepo, işleticisinin, stok kayıtlarını tuttuğu ve antrepoya konulan eşyada her hangi bir noksanlık olması halinde gümrük vergilerini ödemekten sorumlu olduğu genel antrepo tipidir.
 
 b) B tipi antrepo, antrepoya konulan eşyadan, Kanunun 97 nci maddesinin birinci fıkrasında belirtilen kullanıcının sorumlu olduğu, antrepo beyannamesini kullanıcının verdiği genel antrepo tipidir. Antrepo işleticisinin sorumluluğu sınırlıdır. Antrepo işleticisi sadece antrepoyu kiralar. Antrepo stok kayıtları tutulmadığından, beyanname ve belgeler gümrük kontrolüne esas teşkil eder.
+
+> 🔥 **Çıkmış:** GMY 2024/S63
 
 c) C tipi antrepo, işleticisi ve kullanıcısı aynı kişi olan ve antrepoya alınan eşyadan bu kişinin sorumlu olduğu özel antrepo tipidir.
 
@@ -23995,6 +24553,8 @@ a) Serbest dolaşıma girmemiş eşya, ithalat vergilerine ve ticaret politikas�
 b) Gümrük antreposuna konulması halinde ihracata bağlı önlemlerden yararlanabilen serbest dolaşımda bulunan eşya,
 
 konulabilir. Serbest dolaşımda bulunan eşyanın antrepoya konulması durumunda söz konusu eşyanın ihraç edilmesi veya gümrükçe onaylanmış diğer bir işlem ya da kullanıma tabi tutulması zorunludur. Ancak eşyanın ihracının veya gümrükçe onaylanmış bir işlem ya da kullanıma tabi tutulmasının mümkün olmadığı hallerde bir takvim yılında beş defayı geçmemek üzere yetkilendirilmiş gümrük müşaviri veya gümrük memuru gözetiminde eşyanın antrepodan çıkartılmasına izin verilerek beyanname iptal edilir.
+
+> 🔥🔥 **Çıkmış:** GM 2023/S97 · GM 2025/S78
 
 (2) Satıcı veya göndericisi belli, alıcısı emre olan eşya, antrepo işleticilerinin sorumluluğu altında genel antrepolara konulabilir. Bu şekilde genel antrepoya konulan eşyanın, alıcısının belirlenmesinden sonra tamamen veya kısmen gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulmasına izin verilir. Satıcı veya göndericisi ile yurtdışındaki alıcısı belli olan eşya ise 6/7/2018 tarihli ve 30470 sayılı Resmî Gazete'de yayımlanan Taşıma İşleri Organizatörlüğü Yönetmeliği kapsamında yetki belgesi sahibi olan ve taşıma belgesinde bildirim tarafı olarak yer alan taşıma işleri organizatörleri tarafından antrepo beyannamesi verilerek genel antrepolara konulabilir. Elleçleme işlemine tabi tutulması ve yurtdışındaki alıcısına sevki dışında bu eşya hakkında başka bir tasarrufta bulunulmasına izin verilmez. Kullanıcı olarak taşıma işleri organizatörleri, 522 nci maddede belirtilen yükümlülükleri yerine getirmekten sorumludur*(**Son üç cümle 25.05.2022 / 31846 sayılı R.G. ile eklenmiştir)*.
 
@@ -24056,6 +24616,8 @@ b) Devir işlemine ilişkin belgeler, eşyanın gümrükçe onaylanmış yeni bi
 
 c) Antrepoda devredilmiş olan eşya için yeni bir antrepo beyannamesi verilmeden söz konusu eşya antrepoda başka bir devre konu olamaz. Aksi takdirde, her bir devralana Kanunun 241 inci maddesinin birinci fıkrası uyarınca işlem yapılır.
 
+> 🔥🔥 **Çıkmış:** GM 2025/S81 · GMY 2024/S64
+
 (4) Özel antrepoda bulunan eşyanın devrine ilişkin talepler, eşyanın devrini müteakip beş iş günü içinde gümrükçe onaylanmış yeni bir işlem veya kullanıma tabi tutulmak suretiyle antrepodan çıkarılması şartıyla kabul edilir.* *Belirtilen süre içinde eşyanın antrepodan çıkarılmaması halinde bu sürenin aşıldığı tarihten itibaren antrepo işleticisine ve devralana ayrı ayrı olmak üzere, aşılan her gün için Kanunun 241 inci maddesinin birinci fıkrası uyarınca işlem yapılır*(**Son cümle 30.06.2015 tarihli ve 29402 sayılı R.G. ile eklenmiştir)*.
 
 (5) *(22.01.2016 tarih ve 29601 sayılı R.G. ile eklenmiştir) *Devralanın onaylanmış kişi veya yetkilendirilmiş yükümlü statüsüne sahip olması ya da aşağıdaki koşulları taşıması ve ilgili Gümrük ve Ticaret Bölge Müdürlüklerince yıllık kontroller sonucunda (b) ile (ç) bentlerindeki koşulların sağlandığının tespit edilmesi halinde gümrük antrepolarında depolanan solvent ve baz yağın satış suretiyle devrinde birinci fıkranın ikinci cümlesi uygulanmaz:
@@ -24087,6 +24649,8 @@ c) Gümrük ve vergi mevzuatları uyarınca haklarında ödenmemiş herhangi bir
 **Elleçleme işlemleri için başvuru**
 
 *Genelgeler *** **** ***Tasarruflu Yazılar*** **** **** **** **
+
+> 🔥 **Çıkmış:** GMY 2023/S35
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****335** - (1) Elleçleme izin başvuruları denetleyici gümrük müdürlüğüne yazılı olarak ve her işlem için münferiden yapılır. Bu başvuru, yapılacak işlemleri ve gümrük antrepo rejimi hükümlerinin uygulanması için gerekli bütün ayrıntıları içermek zorundadır. Başvuru, elleçlemenin antrepo içerisinde yapılmasının talep edilmesi halinde denetleyici gümrük müdürlüğünce, elleçlemenin antrepo dışında yapılmasının talep edilmesi halinde gümrük müdürlüğünün görüşü üzerine Bölge Müdürlüğünce sonuçlandırılır.* (20.04.2024 / 32523 sayılı R.G. ile değişik)****[63]***
 
@@ -24316,6 +24880,8 @@ uygulanır.
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 518 -** *(01.08.2017 tarihli, 30141 sayılı R.G. ile değişik) *(1) Antrepo açma ve işletme izni almak üzere başvuracak ***(…)******[101]*** kişiler, yatırım yapmadan önce, antreponun bağlı bulunacağı gümrük müdürlüğüne dilekçe ile başvurur. Akaryakıt antrepoları hariç olmak üzere, özel antrepolar için yatırım izni aranmaz. *(**Gecici** ** de atıf yapılmıştır)*
 
+> 🔥 **Çıkmış:** GMY 2026/S58
+
 (2) *(22.08.2025 / ** R.G. ile değişik. Geçici **)****[102]**** *Yatırım izni yalnızca kamu kurum ve kuruluşları ve belediyeler ile  sayılı Türk Ticaret Kanunu hükümlerine göre kurulmuş, asgari üç yıldır faaliyette bulunan, 29/5/2025 tarihli ve  sayılı Cumhurbaşkanı Kararı ile yürürlüğe konulan Yatırımlarda Devlet Yardımları Hakkında Kararın  yer alan Yatırım Teşvik Uygulamalarında Bölgeler başlıklı tablosunda sayılan ve ödenmiş sermayesi;
 
 a) 1. ve 2. Bölge kapsamındaki iller için 40.000.000 TL,
@@ -24348,6 +24914,8 @@ olan anonim veya limited şirketlere verilebilir. Başvuru sahibi şirketleri
 
 **GÜMRÜK YÖNETMELİĞİ**** ****MADDE 519 - **(1) Antrepo açma ve işletme izni, kamu kurum ve kuruluşları ve belediyeler ile 6102 sayılı Türk Ticaret Kanunu hükümlerine göre kurulmuş anonim ve limited şirketlere verilebilir***[110]***. Antrepolar için antrepo açma ve işletme izinleri süresiz olarak verilir. Yapılan kontrol, inceleme ve denetimlerde bu Yönetmelikte belirtilen yükümlülükleri yerine getirmeyen antrepolarla ilgili olarak 525 inci madde hükümleri uygulanır. *(25.05.2022 / 31846 sayılı R.G. ile değişik)****[111]***
 
+> 🔥 **Çıkmış:** GM 2022/S60
+
 (2) Genel antrepo olarak açılıp işletilmesi istenen yerlerin mutat yolların izlenmesi kaydıyla gümrük müdürlüğüne en fazla 50 km. mesafede olması gereklidir.
 
 (3) Genel antrepo olarak açılıp işletilmesi istenen yerlerin açık ve/veya kapalı alanları toplamı, en az % 20'si kapalı alan olmak üzere***[112]*** büyükşehir belediyesi sınırları içerisinde 5.000 m²'den, diğer yerlerde ise 3.000 m²'den küçük olamaz. Soğuk hava tertibatı ya da yanıcı, parlayıcı, patlayıcı nitelikteki eşya için özel tertibat gerektiren veya kıymetli maden ve kıymetli taşların konulduğu antrepolar***[113]***, antrepo alanının en az yarısı bu nitelikte eşyanın depolanacağı bölümlerden oluşan antrepolar ile havalimanı, demiryolu istasyonu/aktarma tesisi ve deniz limanı sahasında bulunan, havayolu ile kargo taşımacılığında kullanılan antrepolar bu şarta tabi değildir.* (03.01.2019 tarihli, 30644 sayılı R.G. ile değişik) (22.08.2025 / ** R.G.)*
@@ -24376,11 +24944,15 @@ olan anonim veya limited şirketlere verilebilir. Başvuru sahibi şirketleri
 
 (5)  uncu maddesinin altıncı fıkrası uyarınca, aynı antrepo açma ve işletme izni kapsamında bir antreponun belirli bir bölümünde parlayıcı, patlayıcı, yanıcı ve yanmayı artırıcı eşyanın depolanmasının istenmesi durumunda, ayrıca buna uygun itfaiye raporu, taahhütname ve ilgili diğer belgelerin de gümrük idaresine sunulması gerekir.* (12.06.2012 tarih ve 28321 sayılı **R.G.ile** eklenmiştir)*
 
+> 🔥 **Çıkmış:** GMY 2025/S75
+
 (6) Antrepo açma ve işletme yeri izni almak üzere başvuracak limited veya anonim şirketlerin, gümrük mevzuatı uyarınca kesinleşmiş vergi ve ceza borcu ile vergi mevzuatı uyarınca kesinleşmiş vergi borcu bulunmaması şarttır.* (01.04.2020 tarih ve 31086 sayılı R.G. ile eklenmiştir)*
 
 **Gümrük idaresine karşı sorumluluk ***374*
 
 *Genelgeler *** ** *Tasarruflu Yazılar*** **** **
+
+> 🔥 **Çıkmış:** GMY 2025/S74
 
 **GÜMRÜK YÖNETMELİĞİ**** ****MADDE ****522 -**** **(1) Antrepo işleticileri ve kullanıcıları; eşyanın gümrük antreposunda bulunduğu süre içerisinde gümrük gözetimi altında bulunmasını sağlamak, eşyanın iyi muhafaza edilmesi konusunda yükümlülüklerini yerine getirmek ve izinde belirtilen şartlara uymak zorundadır.
 
@@ -24434,6 +25006,8 @@ b) Eşyanın mahrecinden fazla yüklendiğinin süresi içinde kanıtlanması ha
 
 (8) Açtıkları genel ve özel antrepoları kapatmak isteyenler, bu taleplerini yazılı olarak ilgili gümrük müdürlüğüne bildirir.
 
+> 🔥 **Çıkmış:** GM 2024/S86
+
 (9) Sahiplerinin isteği üzerine genel ve özel antrepoların tamamen veya kısmen kapatılmasının talep edilmesi halinde, antreponun boş ve faaliyet gösterdiği yıllara ilişkin harç makbuzlarının tamam olduğunun ve antrepodaki eşyanın 536 ncı madde uyarınca tutulan kayıtlara uygunluğunun tespit edilmesi üzerine Açma ve İşletme İzin Belgesi, ilgili gümrük müdürlüğünce antrepo işleticisinden geri alınır ve belgenin üzerine geri alınma tarihi yazılarak iptal edilir.* (09.01.2024 / 32424 sayılı R.G. ile değişik)****[116]***
 
 (10) Kapatılacak antrepolara yeniden eşya konmasına izin verilmez ve varsa buradaki eşya, her türlü masrafı antrepo sahiplerine ait olmak üzere en geç altı ay içerisinde gümrük müdürlüğünce gösterilen diğer antrepolara nakil veya yabancı memleketlere ihraç olunur ya da Kanunun  maddesi çerçevesinde serbest dolaşıma sokulur. Bu işlemler tamamlanıncaya kadar antrepo işleticisi ve/veya kullanıcısının taahhüt ve sorumluluğu devam eder.
@@ -24449,6 +25023,8 @@ b) Eşyanın mahrecinden fazla yüklendiğinin süresi içinde kanıtlanması ha
 *Tasarruflu yazılar*** **
 
 **GÜMRÜK YÖNETMELİĞİ**** ****MADDE 524 -***(01.08.2017 tarihli, 30141 sayılı R.G. ile değişik)*** **(1) Antrepolarda yapılmak istenilen ve antrepo planında değişiklik yapılmasını gerektiren tadilat, genişletme ve daraltma talepleri antreponun mevcut işletmecisinin taahhütlerini tamamen yerine getirip getirmediğinin incelenmesi neticesine göre gümrük müdürlüğünün görüşü ile birlikte bölge müdürlüğüne aktarılır ve bölge müdürlüğünce sonuçlandırılarak Bakanlığa bilgi verilir. Genişletme ve daraltma taleplerinde antrepo işletme iznine hak kazanılmasından sonra talep edilen değişikliğe ilişkin gerçekleştirilen mevzuat değişiklikleri dikkate alınır. Söz konusu talepler dışında kalan ve antrepo planında değişiklik yapılmasını gerektirmeyen değişiklik talepleri ise gümrük müdürlüğünce sonuçlandırılır ve bölge müdürlüğünce Bakanlığa bilgi verilir.
+
+> 🔥🔥 **Çıkmış:** GM 2024/S85 · GM 2025/S83
 
 (2) Antreponun aynı gümrük idaresi veya aynı Bölge Müdürlüğü bağlantısı farklı gümrük idaresi***[120]*** denetiminde bulunan başka bir adrese taşınması talepleri ile akaryakıt antrepolarına ilişkin tank ilavesi talepleri gümrük müdürlüğünce görüş belirtilmek suretiyle bölge müdürlüğüne intikal ettirilir. Talep bölge müdürlüğünün görüşü ile birlikte Bakanlığa aktarılır ve Bakanlıkça sonuçlandırılır.
 
@@ -24472,6 +25048,8 @@ b) Eşyanın mahrecinden fazla yüklendiğinin süresi içinde kanıtlanması ha
 
 (5) İznin geri alındığı hallerde de antrepodaki eşya için 523 üncü maddenin onuncu fıkra hükmü uygulanır.
 
+> 🔥 **Çıkmış:** GM 2022/S67
+
 (6) 523 üncü madde hükümleri çerçevesinde sahiplerinin isteği ile kapatılma hali hariç, antrepo açma izni geri alınan; 6102 sayılı Türk Ticaret Kanunu hükümlerine göre kurulmuş, anonim şirketlerin yönetim kurulu üyelerinin, limited şirketlerin ortakları ile şirket müdürünün ve şirket sermayesinin % 10 veya daha fazlasına sahip gerçek kişilerin yer aldığı diğer tüzel kişilere iznin geri alındığı tarihten itibaren 5 yıl süre ile yeniden antrepo açma izni verilmez. Bu süre geçtikten sonra, bu fıkrada sayılan kişilerin antrepo açmak veya devralmak istemeleri halinde; müracaatlar, ilgili bilgi, belge ve veriler dikkate alınarak Bakanlıkça sonuçlandırılır. *(15.01.2025 / 32783 sayılı R.G. ile değişik)****[123]***
 
 (7) *(07.10.2016 tarihli ve 29850 sayılı R.G. ile yeniden düzenlenmiştir) *Yapılacak denetleme neticesinde;
@@ -24486,6 +25064,8 @@ ilgili antrepoya eşya alınmasına izin verilmez.
 
 (9) Antrepoda kaçakçılık gibi bir suistimal ve/veya yolsuzluk saptanması veya sekizinci fıkrada belirtilen durum nedeniyle antrepo açma ve işletme izni geri alınan kişilere, yeni bir antrepo açma ve işletme izni verilmez.* (22.01.2016 tarih ve 29601 sayılı R.G. ile eklenmiştir)*
 
+> 🔥🔥 **Çıkmış:** GM 2023/S98 · GM 2026/S54 · GMY 2026/S56
+
 (10) Bu maddenin uygulanmasında,  II. ANTREPOLARDA ARANACAK ŞART VE NİTELİKLER bölümünün "C. ANTREPO ŞARTLARINA İLİŞKİN KUSURLAR" kısmında yer alan hafif, orta ve ağır kusurlar dikkate alınır. Yapılan inceleme, denetim veya işlemlerde antrepoda Ek-80'de sayılan kusurların tespiti halinde antrepo işleticilerine ilk tebligat tarihinden başlamak üzere "Hafif Kusur"da üç ay, "Orta Kusur"da bir ay süre verilerek yükümlülüklerin yerine getirilmesi bildirilir ve bu sürede antrepoya eşya girişine izin verilir. "Hafif Kusur" veya "Orta Kusur"un verilen süre içerisinde giderilememesi ile "Ağır Kusur" durumlarında antrepoya eşya girişine izin verilmez ve ikinci fıkra uyarınca işlem yapılır. Bu fıkra kapsamında verilen süreler en fazla bir kez ve verilen süre kadar uzatılır.*(**01.08.2017 tarihli, 30141 sayılı R.G. ile eklenmiştir)*
 
 (11) Genel antrepolarda uygulanacak yıllık fiyat tarifesi, antrepo işleticileri tarafından Ocak ayı sonuna kadar ilgili gümrük ve dış ticaret bölge müdürlüğüne gönderilir ve gümrük ve dış ticaret bölge müdürlüğünce kurumsal internet sitesinde yayımlanır. Faaliyete yeni başlayan genel antrepoların yıllık fiyat tarifesi ise açma ve işletme izninin verildiği ayı takip eden ayın sonuna kadar ilgili gümrük ve dış ticaret bölge müdürlüğüne gönderilir ve gümrük ve dış ticaret bölge müdürlüğünce kurumsal internet sitesinde yayımlanır. Aksi halde, ilgili antrepoya eşya girişine izin verilmez. *(22.08.2025 / ** R.G. ile eklenmiştir. Geçici **)*
@@ -24495,6 +25075,8 @@ ilgili antrepoya eşya alınmasına izin verilmez.
 *Genelgeler*    *Tasarruflu Yazılar*** **** **** **** **
 
 **GÜMRÜK YÖNETMELİĞİ**** ****MADDE ****526 -**** **(1) Antrepo işleticileri ve kullanıcıları tarafından  96 ve 97 nci  belirtilen sorumlulukları çerçevesinde, tahakkuk edebilecek gümrük vergilerini karşılamak amacıyla teminat verilir.
+
+> 🔥 **Çıkmış:** GM 2024/S83
 
 (2) Teminat, antrepoya alınan eşya için ayrı ayrı verilebileceği gibi 493 üncü maddenin birinci fıkrası uyarınca toplu teminat ya da 527 nci madde uyarınca antrepo işleticileri tarafından götürü veya yaygın götürü teminat olarak verilebilir. Ancak akaryakıt antrepoları ile 4760  Özel Tüketim Vergisi Kanununun eki (I)  liste kapsamı eşya için 527 nci madde hükümleri uygulanmaz.
 
@@ -24514,7 +25096,11 @@ ilgili antrepoya eşya alınmasına izin verilmez.
 
 **GÜMRÜK YÖNETMELİĞİ**** ****MADDE ****527 -** (1) Antrepo işleticilerince, antrepo rejiminde kullanılmak üzere götürü teminat verilebilir. Götürü teminat verilen antrepoya konulan eşya için başka bir teminat aranmaz.
 
+> 🔥 **Çıkmış:** GM 2022/S41
+
 (2) Antrepo işleticilerince her bir antrepo için verilecek götürü teminat aşağıda belirtilen şekilde hesaplanır:
+
+> 🔥 **Çıkmış:** GM 2023/S99
 
 a) 1.000 m² veya 2.000 m³'e kadar olanlar için 3.000.000***[128]*** TL.
 
@@ -24522,13 +25108,19 @@ b) 1.000 m²'den sonraki her 1.000 m² için 1.000.000***[129]*** TL (1.000 m²'
 
 c) 2.000 m³'den sonraki her 2.000 m³ için 1.000.000***[130]*** TL (2.000 m³'ün altındaki artışlar 2.000 m³'e tamamlanır).
 
+> 🔥 **Çıkmış:** GM 2025/S82
+
 ç) Bir antrepo için hesaplanan götürü teminatın 40.000.000***[131]*** TL'yi aşması durumunda aşan miktar dikkate alınmaz.
 
 (3)  uygun şekilde ve ikinci fıkraya göre hesaplanmış tutarda teminat mektubu, antrepo işleticilerince antreponun bağlı bulunduğu bölge müdürlüğüne sunulur. İşlemler, bölge müdürlüğünce sonuçlandırılır.
 
 (4) Birden fazla antreposu bulunan antrepo işleticilerince, birden fazla antrepoyu kapsayacak şekilde yaygın götürü teminat verilebilir. Yaygın götürü teminat verilen antrepolara konulan eşya için başka bir teminat aranmaz.
 
+> 🔥 **Çıkmış:** GM 2024/S84
+
 (5) Antrepo işleticilerince yaygın götürü teminatın kullanılacağı antrepo sayısının 5 ve üzeri olduğu durumda, ikinci fıkra uyarınca hesaplanan götürü teminatların toplam tutarının % 75'i kadar yaygın götürü teminat verilebilir.
+
+> 🔥🔥 **Çıkmış:** GM 2022/S68 · GMY 2025/S69
 
 (6) Yaygın götürü teminata ilişkin başvurular, ilgili bölge müdürlüğüne yapılır. Yaygın götürü teminat kullanılması talep edilen antrepoların, birden fazla bölge müdürlüğü bağlantısı gümrük müdürlüğü denetiminde olması halinde başvuru, antrepo işleticisinin bu kapsamdaki en fazla antreposunun bulunduğu bölge müdürlüğüne, bu şekilde belirleme yapılamaması halinde antrepo işleticisinin şirket merkezinin bulunduğu ilin bağlı olduğu bölge müdürlüğüne yapılır. İşlemler ilgili bölge müdürlüğünce sonuçlandırılır.
 
@@ -24609,6 +25201,8 @@ mecburdurlar.
 **Stok kayıt işlemleri ***(Ek-** 50.sırasında atıf yapılmıştır)*
 
 **GÜMRÜK YÖNETMELİĞİ**** ****MADDE ****537 -**** **(1) Özel hükümler saklı kalmak kaydıyla, antrepo rejimine tabi olarak antrepoya giren ve antrepo rejimini sona erdirerek antrepodan çıkarılan eşya antrepo stok kayıtlarında gösterilir.
+
+> 🔥 **Çıkmış:** GMY 2022/S68
 
 a) Eşya antrepoya girdiğinde, stok kayıtlarına giriş işlemi;
 
@@ -24718,6 +25312,8 @@ a) Gümrüğe ibraz edilecek yurtdışı analiz raporu ile bu eşyaya ilişkin f
 
 b) Hazine haklarının korunması amacıyla, tankta bulunan ve yeni gelen sıvının birbirinin kimyasal özelliklerini bozması olasılığına karşı yeni gelen sıvının aynı cins ve nev'iden ve aynı vergi oranına tabi olduğuna dair talep sahibi firmadan taahhütname alınması,
 
+> 🔥 **Çıkmış:** GM 2026/S58
+
 şartlarına bağlıdır. Ancak, yeni konulan sıvının tankta bulunan sıvı ile aynı cins ve nev'iden ve aynı vergi oranına tabi olduğuna ilişkin analiz raporu alınmadan bu tanktan eşya çıkışına izin verilmez.
 
 (5) Antrepoya konulan farklı gümrük tarife istatistik pozisyonu ve vergi oranına tabi eşyanın birbirleri ile karıştırılmasına izin verilebilir. Karışım sonucunda elde edilen eşya ile ilgili olarak, karışımda yer alan eşyadan tarife pozisyonuna göre dahil olduğu faslın en yüksek vergiye tabi pozisyonuna sahip eşya üzerinden hesaplanacak gümrük vergileri esas alınarak işlem yapılır.
@@ -24804,9 +25400,13 @@ b) Rafineri mevcudunun tespiti:
 
 1) Antrepo işleticileri tarafından tutulan stok kayıtlarının rafineri sahasındaki mevcudu her zaman göstermesi zorunludur. Verimlilik oranı da göz önünde bulundurularak tespit edilen miktarlar, rafineri idaresinin yıl sonu envanter rakamları ile karşılaştırılır
 
+> 🔥 **Çıkmış:** GM 2026/S53
+
 2) Karşılaştırma sonucunda kayden antrepo sahasında mevcut görülen miktar ile envanter miktarları arasında bulunacak ve yıllık ithal tutarının % 2'sini aşmayan eksik veya fazlalıklar verim marjı kabul edilir.
 
 **Fuar ve sergi yerlerine ilişkin özel hükümler**
+
+> 🔥 **Çıkmış:** GMY 2023/S34
 
 **GÜMRÜK YÖNETMELİĞİ**** ****MADDE ****551 -**** **(1) Serbest dolaşımda olmayan eşyanın sergilendiği fuar ve sergiler, özel antrepo sayılır ve izin belgesi düzenlenirken antrepo tipi gösterilir. Fuar ve sergi yerlerinde sergilenmek üzere getirilen eşyaya geçici ithalat rejimi hükümleri uygulanır.
 
@@ -24815,6 +25415,8 @@ b) Rafineri mevcudunun tespiti:
 **Ayrı dosya açılması, açma ve işletme izin belgesi düzenlenmesi ve harçların tahsili ***(01.08.2017 tarihli, 30141 sayılı R.G. ile değişik)*
 
 **GÜMRÜK YÖNETMELİĞİ**** ****MADDE ****553 -** (1) Gümrük idarelerinin gözetim ve denetimi altında bulunan her antrepo ve geçici depolama yeri için bu idarelerde ayrı bir dosya açılır. Bu dosyalarda izinler, yazışmalar ve benzeri belgeler muhafaza edilir. Antrepolar ve geçici depolama yerleri kapatılsa dahi, bu belgeler kapanış tarihinden itibaren beş yıl süre ile saklanır.
+
+> 🔥 **Çıkmış:** GM 2026/S57
 
 (2)  sayılı Harçlar Kanununa bağlı (8) sayılı tarifede yazılı olan ve harca tabi bulunan antrepo ve geçici depolama yerleri açma izni belgelerine ilişkin harcın peşin olarak ödenmesi, harcın ödenmesini müteakip söz konusu belgenin düzenlenmesi gerekmektedir. Harç ödenmeden açma ve işletme izin belgesi verilmesi halinde, bu belgelere ilişkin harçlardan belgeleri veren memurlar mükellef ile müteselsilen sorumludurlar. Her yıl tahsil edilecek bu harçlar, antrepo veya geçici depolama yerlerinin bağlı bulunduğu vergi dairesince tahsil edilir.
 
@@ -24902,6 +25504,8 @@ e) Bu yerler kapatıldığında söz konusu belgeler geri alınarak dosyasında 
 
 **Eşyanın Geçici Depolanması**
 
+> 🔥 **Çıkmış:** GMY 2023/S38
+
 **GÜMRÜK KANUNU ****MADDE 47-** Eşya, gümrüğe sunulmasından sonra gümrükçe onaylanmış bir işlem veya kullanıma tabi tutuluncaya kadar geçici depolanan eşya statüsünde bulunur ve bu şekilde adlandırılır.
 
 * Yönetmelik Maddeleri* ,
@@ -24913,6 +25517,8 @@ e) Bu yerler kapatıldığında söz konusu belgeler geri alınarak dosyasında 
 **GÜMRÜK KANUNU ****MADDE 48- 1. **Geçici depolanan eşya, sadece gümrük idarelerinin uygun gördüğü yerlerde ve bu idarelerin belirlediği koşullarda depolanabilir.
 
 Gümrük idareleri, geçici depolanan eşya için  veya 184 üncü madde hükümlerine göre***[61]*** tahakkuk edebilecek gümrük vergilerinin ödenmesini sağlamak üzere eşya sahibinden teminat isteyebilir.
+
+> 🔥🔥 **Çıkmış:** GMY 2023/S50 · GMY 2025/S71
 
 **2.** Yolcu beraberinde getirilip gümrüğe sunulmasından sonra gümrükçe onaylanmış bir işlem veya kullanıma tabi tutuluncaya kadar yolcu eşyasına mahsus gümrük ambarlarına konulan eşyanın buralarda kalabileceği süre üç aydır.
 
@@ -24938,6 +25544,8 @@ Gümrük idareleri, geçici depolanan eşya için  veya 184 üncü madde hüküm
 
 **Geçici depolanan eşya**
 
+> 🔥🔥 **Çıkmış:** GMY 2024/S100 · GMY 2025/S73
+
 **GÜMRÜK ****YÖNETMELİĞİ ****MADDE ****77 -**** **(1) Türkiye Gümrük Bölgesine getirilen serbest dolaşımda olmayan eşya gümrüğe sunulmasından sonra gümrükçe onaylanmış bir işlem veya kullanıma tabi tutuluncaya kadar geçici depolanan eşya statüsünde bulunur ve bu şekilde adlandırılır. Talep halinde ihracat eşyasının da bu kapsamda değerlendirilmesi mümkündür.
 
 (2) Özet beyanın eşyanın gümrüğe sunulmasından önce verildiği hallerde, Kanunun  maddesinde belirtilen süreler eşyanın gümrüğe sunulduğu tarihten itibaren başlar. Deniz veya hava taşıtlarının Türkiye Gümrük Bölgesinde birden fazla liman veya havalimanına uğradığı hallerde, Kanunun 46 ncı maddesinde belirtilen süreler, taşıt aracının eşyanın boşaltılacağı gümrük idaresine girişine ilişkin gümrük veya gümrük muhafaza yetkililerince tutulan kayıt tarihinden itibaren başlar.* (Son cümle 02.11.2011 tarih ve 28103 sayılı R.G. ile eklenmiştir. ****Yürürlük 01.1.2012****)*
@@ -24958,6 +25566,8 @@ Gümrük idareleri, geçici depolanan eşya için  veya 184 üncü madde hüküm
 
 (4) Türkiye Gümrük Bölgesine denizyolu ile getirilen dolu konteynerlerin, denize iskele bağlantısı olmayan geçici depolama yerlerine alınmasına, Bakanlıkça belirlenecek zorunlu haller dışında izin verilmez.* (02.12.2014 tarihli, 29193 sayılı R.G. ile eklenmiştir) (Danıştay 10.Daire 2014/** sayılı Yürütülmesinin Durdurulması Kararı) Tasarruflu Yazılar *
 
+> 🔥 **Çıkmış:** GM 2021/S35
+
 (5) Türkiye Gümrük Bölgesine havayolu ile getirilen hızlı kargo eşyası dışındaki eşyanın havaalanı dışında bulunan geçici depolama yerlerine alınmasına, Bakanlıkça belirlenecek zorunlu haller dışında izin verilmez.* (30.06.2015 tarihli ve 29402 sayılı R.G. ile eklenmiştir. ****Yürürlük 01.01.2016****) (Hukuk Müşavirliğinin 25.08.2015 tarihli, 10069191 sayılı ** istinaden Danıştay 15. Dairenin 07.07.2015 tarihli 2015/5712 Esas **No'lu** Kararı ile ****yürütülmesi durdurulmuştur****) (Danıştay 10. Dairenin 31.12.2015 tarihli E 2015-** sayılı Kararı)*
 
 **Geçici depolama yerleri**
@@ -24967,6 +25577,8 @@ Gümrük idareleri, geçici depolanan eşya için  veya 184 üncü madde hüküm
 *Tasarruflu yazılar*** **
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****79 -**** **(1) Geçici depolanan eşyanın her türlü dış etken ve müdahalelerden korunmasını sağlayacak şekilde yapılmış ve taşıtların durduğu, yanaştığı veya indiği yerlerdeki ambar, depo, ardiye veya hangar gibi yerler geçici depolama yerleridir.* (16.07.2011 tarih ve 27996 sayılı R.G. ile 05.08.2011 tarihi itibariyle değişik)*
+
+> 🔥🔥 **Çıkmış:** GMY 2021/S40 · GMY 2025/S84
 
 (2) Ağır ve havaleli eşyanın konulmasına mahsus olmak üzere, limanlar gibi gümrük işlemlerinin yapıldığı yerlerde bulunan geçici depolama yerlerinin mütemmim cüz'ü niteliğindeki açık alanlar; yolcu eşyasının, yolcu beraberinde getirilip gümrüğe sunulmasından sonra gümrükçe onaylanmış bir işlem veya kullanıma tabi tutuluncaya kadar konulduğu gümrük ambarları ile bu ambarların mütemmim cüz'ü niteliğindeki ithalat vergilerinden tam muafiyet suretiyle geçici ithal edilen ve yurt dışı edilmek ya da gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulmak üzere gümrük idarelerince teslim alınan kişisel kullanıma mahsus kara taşıtlarının konulduğu yerler de geçici depolama yeri addolunur. Yolcu eşyası ve taşıtlar buralarda üç ay kalabilir. Bu süre, talep halinde mücbir sebep belgesi aranmaksızın ilgili gümrük müdürlüğünce üç aya kadar uzatılabilir.* (22.01.2016 tarih ve 29601 sayılı R.G. ile değişik)*
 
@@ -25069,6 +25681,8 @@ c) Önceki beyana ilişkin aşağıdaki bilgilerden biri,
 **Elleçleme faaliyetleri**
 
 *Tasarruflu Yazılar*
+
+> 🔥 **Çıkmış:** GM 2026/S55
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE ****90 -**** **(1) Geçici depolanan eşya; görünüş ve teknik özelliklerinin değiştirilmemesi koşuluyla aynı durumda muhafazalarını sağlamak üzere, gümrük idaresinin izni ve denetlemesi altında, geçici depolama yerlerinde bulunan diğer eşyaya zarar vermeyecek şekilde kaplarının tamiri veya sağlamlaştırılması, kaplarının yenilenmesi, havalandırılması, kalburlanması gibi elleçleme faaliyetlerine tabi tutulabilir. Bu işlerin yapılabilmesi için geçici depolama yerlerinde gerekirse ayrı bir bölüm tahsis edilir.
 
@@ -25216,6 +25830,8 @@ e) Memur çalışma yerine sahip
 
 olduğunun tespiti ve ilgili diğer hususların da belirtildiği görgü raporunu görüşleri ile birlikte bölge müdürlüğüne gönderir.
 
+> 🔥 **Çıkmış:** GM 2022/S58
+
 (3) İkinci fıkranın (b) bendinde belirtilen yerler dışında geçici depolama yeri açma talepleri ile ilgili olarak, açılması düşünülen geçici depolama yerinde gümrük gözetimi ve denetimini olumsuz etkileyecek bir durumun olup olmadığı, geçici depolama yeri açılmasına ekonomik yönden ihtiyaç bulunup bulunmadığı ve yatırım yapılacak yere eşya sevkiyatının gümrük denetimi altında güvenli bir şekilde yapılıp yapılamayacağı hususlarına ilişkin Bölge Müdürlüğünce yapılacak değerlendirme dikkate alınarak Bakanlıkça ön izin verilebilir. Ekonomik yönden ihtiyaç bulunup bulunmadığına dair değerlendirme; geçici depolama yeri açılacak yerdeki diğer geçici depolama yerlerinin fiziki kapasiteleri, dönemsel doluluk oranları, başvurunun yapıldığı gümrük müdürlüğünün işlem hacmi, gümrük müdürlüğünün idari kapasitesi ve geçici depolama yeri açılmasının öngörüldüğü yerdeki ticari ve sınai yatırımları da dikkate alacak şekilde yapılır. Ön izin başvuruları, dilekçe, birinci fıkranın (a), (c) ve (ç) bentlerinde belirtilen belgeler***[95]*** ile birlikte ilgili gümrük müdürlüğüne yapılır.* (01.08.2017 tarihli, 30141 sayılı R.G. ile değişik)*
 
 (4) *(16.07.2011 tarih ve 27996 sayılı R.G. ile değişik) *Bölge müdürlüğü durumu inceleyerek görüşü ile birlikte ilgili dosyasını Bakanlığa intikal ettirir. Müracaatlar Bakanlıkça sonuçlandırılır.
@@ -25230,11 +25846,15 @@ olduğunun tespiti ve ilgili diğer hususların da belirtildiği görgü raporun
 
 (9) Geçici depolama yeri açma izni almak üzere başvuracak limited veya anonim şirketlerin, gümrük mevzuatı uyarınca kesinleşmiş vergi ve ceza borcu ile vergi mevzuatı uyarınca kesinleşmiş vergi borcu bulunmaması şarttır.* (01.04.2020 tarih ve 31086 sayılı R.G. ile eklenmiştir)*
 
+> 🔥 **Çıkmış:** GM 2023/S96
+
 (10) Ekonomik yönden ihtiyaç olması halinde, ön izinle açılacak geçici depolama yerlerinde geçici depolama yeri açma talebinde bulunan kişinin liman işleticisi olması, geçici depolama yeri için 10.000.000 TL tutarında teminat verilmesi, geçici depolama yerinin mutat yolların izlenmesi kaydıyla liman işleticisinin gümrük işlemlerinin gerçekleştirildiği ve limanın bağlı bulunduğu gümrük müdürlüğüne en fazla 20 km mesafede olması şartlarıyla, yedinci fıkrada belirtilen kapalı alan şartı aranmaksızın geçici depolama yeri açılmasına izin verilebilir.* (03.01.2023 / 32062 sayılı R.G. ile eklenmiştir)*
 
 **Geçici depolama yeri bulunmayan yerler ***(01.08.2017 tarihli, 30141 sayılı R.G. ile değişik)*
 
 *Tasarruflu yazılar*** **
+
+> 🔥 **Çıkmış:** GM 2022/S59
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 514 - **(1) Gümrük Yönetmeliğinin  maddesi kapsamında geçici depolama yeri bulunmayan yerlerdeki eşyanın konulduğu yerin geçici depolama yeri olarak kabul edilmesine ilişkin başvuru ve buna ilişkin işlemler, gümrük müdürlüğünün görüşü üzerine bağlı bulunulan bölge müdürlüğünce sonuçlandırılır ve Bakanlığa bilgi verilir. Geçici depolama yeri olarak kabul edilen söz konusu yerlere konulan eşyaya ilişkin gümrük işlemlerinin tamamlanmasını müteakip bu yerin geçici depolama yeri statüsü sona erer.
 
@@ -25285,6 +25905,8 @@ içerecek şekilde, geçici depolama yeri işleticilerince eşyanın girişine 
 **Geçici depolama yerinde yapılacak değişiklikler ***(09.01.2024 / 32424 sayılı R.G. ile eklenmiştir)*
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 516/A-** (1) Geçici depolama yerinde yapılacak genişletmenin, aynı bina veya aynı saha içerisinde, geçici depolama yerinden bağımsız olarak kullanılması mümkün bulunmayacak şekilde, geçici depolama yeri ile doğrudan irtibatlı yer, bölüm veya saha gibi açık veya kapalı alan şeklinde yapılması gerekir.
+
+> 🔥 **Çıkmış:** GMY 2026/S61
 
 (2) Geçici depolama yerinde yapılmak istenen ve plan değişikliği gerektirmeyen talepler, ilgili gümrük müdürlüğünün görüşü ile birlikte ilgili bölge müdürlüğüne aktarılır ve ilgili bölge müdürlüğünce sonuçlandırılarak Bakanlığa bilgi verilir. Bununla birlikte geçici depolama yerlerinde yapılmak istenen ve plan değişikliği gerektiren talepler, ilgili bölge müdürlüğünün görüşü ile birlikte Bakanlıkça sonuçlandırılır.
 
@@ -25404,6 +26026,8 @@ ifade eder.
 
 (2) Hudut kapılarında yolcular ile nakil vasıtası sürücü ve hizmetlilerine satış yapmak üzere; girişte mağaza açılabilmesi için başvuru tarihinden önceki aydan başlamak üzere son on iki ay ya da bir önceki takvim yılı içinde toplam en az 30.000 yolcu, nakil vasıtası sürücü ve hizmetlisinin giriş; çıkışta mağaza açılabilmesi için başvuru tarihinden önceki aydan başlamak üzere son on iki ay ya da bir önceki takvim yılı içinde toplam en az 10.000 yolcu, nakil vasıtası sürücü ve hizmetlisinin çıkış yapmış olması gerekir.
 
+> 🔥 **Çıkmış:** GMY 2025/S72
+
 (3) Ankara ve İstanbul'daki hava hudut kapılarında yolcu girişi yapılan yerlerde bulunan mağazalardan, diplomatik muafiyetlerden yararlananlar ile yabancı basın yayın organlarının yabancı uyruklu mensuplarına satış yapılabilir.
 
 (4) İstanbul Boğazı'nda bir adet, Çanakkale Boğazı'nda bir adet olmak üzere toplam iki adet gemilere satış mağazası açılmasına izin verilebilir. Gemilere satış mağazaları açılmasında birinci fıkrada belirtilen şartlar aranmaz.* (20.04.2023 / 32169 sayılı R.G. ile değişik)****[7]***
@@ -25413,6 +26037,8 @@ ifade eder.
 *Tasarruflu Yazılar *
 
 **MADDE 5 - **(1) Gümrüksüz satış mağazası açılmak istenilen her bir hudut kapısı ve yerde mağaza işletmeciliği tek bir işletmeci tarafından yapılır. Her bir hudut kapısı ve yerde bulunan mağaza için açma izni başvuruları ayrı ayrı yapılarak sonuçlandırılır.
+
+> 🔥 **Çıkmış:** GM 2025/S79
 
 (2) Çıkışa yönelik mağazalarla sınırlı olarak, bu yerdeki tek işletmeci ile işletme sözleşmesi bulunan ve 6 ncı maddede belirtilen şartları taşıyan firmalara alkollü içki, tütün ve tütün mamulleri dışında eşya satışı yapmak üzere mağaza açma izni verilebilir.* (14.02.2018 tarihli ve 30332 sayılı R.G. ile değişik)****[8]***
 
@@ -25435,6 +26061,8 @@ b) Asgari iki yıldır faaliyette bulunan, ödenmiş sermayeleri ve ihtiyatları
 (3) Mağaza veya depo açma izni almak üzere başvuracak tüzel kişilerin yönetim kurulu üyeleri, sermayesinin yüzde onundan fazlasına sahip gerçek kişiler ile limited şirketlerde ortaklar ile şirket müdürünün, affa uğramış olsalar dahi devletin güvenliğine karşı suçlar, anayasal düzene ve bu düzenin işleyişine karşı suçlar, devlet sırlarına karşı suçlar ve casusluk, uluslararası suçlar, zimmet, irtikap, rüşvet, güveni kötüye kullanma, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma, hileli iflas, yalan tanıklık, suç uydurma ve iftira suçları ile ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan mal varlığı değerlerini aklama suçlarından mülga 1/3/1926 tarihli ve 765 sayılı Türk Ceza Kanunu ile 26/9/2004 tarihli ve  sayılı Türk Ceza Kanununa, vergi kaçakçılığı veya vergi kaçakçılığına teşebbüs suçlarından 4/1/1961 tarihli ve  sayılı Vergi Usul Kanununa, mülga 7/1/1932 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanuna, mülga 10/7/2003 tarihli ve 4926 sayılı Kaçakçılıkla Mücadele Kanununa, 21/3/2007 tarihli ve  sayılı Kaçakçılıkla Mücadele Kanununa, 19/4/1990 tarihli ve 3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanununa, 20/2/1930 tarihli ve  sayılı Türk Parasının Kıymetini Koruma Hakkında Kanuna, 4/12/2003 tarihli ve 5015 sayılı Petrol Piyasası Kanununa, 11/10/2006 tarihli ve  sayılı Suç Gelirlerinin Aklanmasının Önlenmesi Hakkında Kanuna, 12/6/1933 tarihli ve  sayılı Uyuşturucu Maddelerin Murakabesi Hakkında Kanuna ve 3/6/1986 tarihli ve  sayılı Uyuşturucu Maddelerle İlgili Kanuna muhalefetten ve 12/4/1991 tarihli ve  sayılı Terörle Mücadele Kanunu kapsamı suçlardan kesinleşmiş ceza veya mahkûmiyet kararı bulunmaması şarttır.* (14.02.2018 tarihli ve 30332 sayılı R.G. ile değişik)****[10]***
 
 (4) Mağaza veya depo açma izni almak üzere başvuracak limited veya anonim şirketlerin, gümrük mevzuatı uyarınca vadesi geçmiş***[11]*** vergi ve ceza borcu ile vergi mevzuatı uyarınca vadesi geçmiş***[12]*** vergi borcu bulunmaması şarttır.
+
+> 🔥 **Çıkmış:** GM 2023/S95
 
 (5) Ödenmiş sermayeleri ve ihtiyatları toplamı en az 50.000.000 (elli milyon) TL olan şirketlerde, birinci fıkranın (b) bendinde yer alan 2 yıl faaliyette bulunma ve kurumlar vergisi şartları aranmaz.* (20.04.2023 / 32169 sayılı R.G. ile eklenmiştir)*
 
@@ -25944,9 +26572,13 @@ e) Yapmaları gereken iş ve işlemleri başkasına yaptıramaz. Bu şekilde dav
 
 (4) Birden fazla genel antrepo ile tespit sözleşmesi imzalayan yetkilendirilmiş gümrük müşavirlerinin her bir antrepo için en az bir gümrük müşavir yardımcısı görevlendirmeleri gerekir.* (03.01.2019 tarihli, 30644 sayılı R.G. ile eklenmiştir)*
 
+> 🔥 **Çıkmış:** GMY 2023/S32
+
 (5) Genel ve özel antrepolara eşya giriş çıkış işlemleri ile antrepoda stok kayıtlarının altışar aylık dönemler itibariyle tespiti işlemlerini yapacak yetkilendirilmiş gümrük müşavirleri, iki genel antrepoyu geçmemek üzere toplam dört antrepo için rapor düzenleyebilir. *(03.01.2019 tarihli, 30644 sayılı R.G. ile eklenmiştir)*
 
 (6) Yetkilendirilmiş gümrük müşavirlerince kurulan şirketlerin, Bakanlıkça belirlenecek tespit işlemlerini yapabilmesi için şirket ortaklarının tamamı ile şirketi temsil ve ilzama yetkili müdürlerinin ve anonim şirketlerde yönetim kurulu üyelerinin***[141]*** yetkilendirilmiş gümrük müşaviri olması şarttır.* (03.01.2019 tarihli, 30644 sayılı R.G. ile eklenmiştir)*
+
+> 🔥🔥 **Çıkmış:** GM 2026/S79 · GMY 2025/S97
 
 (7) Şirket ortağı yetkilendirilmiş gümrük müşavirlerinin, Bakanlıkça belirlenecek antrepoya ilişkin tespit işlemlerini yapabilmesi için şirketteki hisselerinin en az % 20 olması gerekir.* (03.01.2019 tarihli, 30644 sayılı R.G. ile eklenmiştir)*
 
@@ -25963,6 +26595,8 @@ e) Yapmaları gereken iş ve işlemleri başkasına yaptıramaz. Bu şekilde dav
 *Tasarruflu Yazılar* ** **
 
 **GÜMRÜK YÖNETMELİĞİ ****MADDE 576 -** (1) Yetkilendirilmiş gümrük müşavirlerinin aşağıda belirtilen niteliklere sahip olmaları gerekir:
+
+> 🔥 **Çıkmış:** GM 2026/S78
 
 a) Kanunun  maddesinin ikinci fıkrasının (a) ve (b) bentleri ile geçici 5 inci maddesinin üçüncü fıkrası uyarınca gümrük müşavirliği izin belgesine sahip olmak ya da  228 inci maddesinin birinci fıkrası ile geçici 5 inci maddesinin birinci ve ikinci fıkrası uyarınca hak sahibi olup, en az yedi yıl süre ile gümrük müşavirliği izin belgesine sahip olmak,
 
@@ -26054,6 +26688,8 @@ b) Genel Müdürlük: Gümrükler Genel Müdürlüğünü***[1]***,
 
 c) Gümrük müşaviri: Eşyanın gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulmasına ilişkin gümrük işlemlerini dolaylı temsil yoluyla takip eden, sonuçlandıran ve kendilerine Bakanlıkça gümrük müşaviri izin belgesi verilen kişiyi,
 
+> 🔥 **Çıkmış:** GMY 2021/S48
+
 ç) Günlük rapor: Sayım tutanakları ve diğer önemli olaylara ilişkin bilgileri içeren ve yetkilendirilmiş gümrük müşavirince sunulan raporu,
 
 d) Olumlu tespit raporu: Yetkilendirilmiş gümrük müşavirince gerçekleştirilen tespit işlemleri sonucunda, tespit raporlarının sonuç bölümü için rehberde öngörülen tüm bilgileri içerecek şekilde, olumlu görüşü ihtiva eden raporu,
@@ -26063,6 +26699,8 @@ e) Olumsuz tespit raporu: Yetkilendirilmiş gümrük müşavirince gerçekleşti
 f) Sistem: Bakanlıkça hazırlanan ve internet ortamında erişimi elektronik olarak sağlanan Yetkilendirilmiş Gümrük Müşaviri Sistemini,
 
 g) Rehber: Bu Tebliğin uygulanmasına ilişkin her türlü usul ve esasın belirlendiği Genel Müdürlükçe yayımlanan yetkilendirilmiş gümrük müşavirliği rehberini,
+
+> 🔥 **Çıkmış:** GMY 2021/S57
 
 ğ) Şartlı tespit raporu: Yetkilendirilmiş gümrük müşavirince gerçekleştirilen tespit işlemleri sonucunda, rapor kapsamında ortaya konulması gereken tespitlerden birinin ya da bazılarının, raporun sonuç bölümünde yer alan nihai görüşün olumlu olmasını engelleyecek şekilde yapılamadığı durumları ihtiva eden raporu,
 
@@ -26164,6 +26802,8 @@ a) Genel ve özel antrepolara ilişkin tespit işlemleri;
 
 2) AN2, antrepoda genişletme, daraltma işlemlerine ilişkin başvuru dosyalarının ön incelemesini,
 
+> 🔥 **Çıkmış:** GM 2021/S31
+
 3) AN3, antrepodaki tadilatlara ilişkin başvuru dosyalarının ön incelemesini,
 
 4) AN4, antrepodaki adres değişikliğine ilişkin başvuru dosyalarının ön incelemesini,
@@ -26173,6 +26813,8 @@ a) Genel ve özel antrepolara ilişkin tespit işlemleri;
 6) AN6, özel antrepoya eşya giriş çıkış işlemlerinin tespiti ile gümrük yükümlülüğü sona erdikten sonra varsa ilgili kurumlarca yapılacak kontrol sonuçlarına göre gümrük gözetiminin sonlandırılmasının tespitini,
 
 7) AN7, antrepoda stok kayıtlarının altışar aylık dönemler itibariyla tespitini,
+
+> 🔥 **Çıkmış:** GMY 2022/S67
 
 8) AN8, genel antrepoya eşya giriş çıkış işlemlerinin tespiti ile gümrük yükümlülüğü sona erdikten sonra varsa ilgili kurumlarca yapılacak kontrol sonuçlarına göre gümrük gözetiminin sonlandırılmasının tespitini,
 
@@ -26202,6 +26844,8 @@ d) Dâhilde işleme rejimine ilişkin tespit işlemleri;
 
 1) DR1, dâhilde işleme rejimi kapsamındaki eşyaya verilen izinlerle ilgili süre uzatımlarına esas teşkil edecek işlemlerin tespitini,
 
+> 🔥 **Çıkmış:** GM 2025/S98
+
 2) DR2, dâhilde işleme izni kapsamında ithal edilen eşyanın ihraç edilen işlem görmüş ürünün bünyesinde kullanılıp kullanılmadığının teknik, bilimsel veya idareden kaynaklanan bir nedenle tespit edilememesi halinde yapılacak tespiti,
 
 kapsar.
@@ -26222,6 +26866,8 @@ f) Onaylanmış kişi statüsüne ilişkin tespit işlemleri; OK1, onaylanmış 
 
 g) Çok zor duruma ilişkin tespit işlemleri;
 
+> 🔥 **Çıkmış:** GMY 2021/S87
+
 1) ZD1, 21/7/1953 tarihli ve  sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 48 inci maddesi ve 21/1/2014 tarihli ve 28889 sayılı Resmî Gazete'de yayımlanan Gümrük Genel Tebliği (Tahsilat İşlemleri) ()'nin 20 ve 21 inci maddeleri gereğince, tecil ve taksitlendirme talebinde bulunan yükümlülerin çok zor durumda olup olmadıklarının tespitini kapsar.
 
 ğ) Beyannamenin belirli alanlarında yapılacak düzeltmeye ilişkin tespit işlemleri;
@@ -26233,6 +26879,8 @@ h) Takas işlemlerinde KKDF muafiyeti uygulanmasına ilişkin tespit işlemleri;
 1) TK1, Takas kapsamında yapılan ithalat ve ihracat işlemlerinin farklı gümrük idarelerinden yapılması halinde KKDF muafiyeti uygulanmasına esas teşkil edecek tespitleri kapsar.
 
 ı) MH1, metal hurda olarak beyan edilen eşyanın firma tesisinde yapılacak işlem sonucunda başka bir eşya haline gelip gelmediğinin tespitini kapsar.* (11.01.2024 / 32426 sayılı R.G. ile eklenmiştir)*
+
+> 🔥 **Çıkmış:** GMY 2024/S91
 
 i) TP1, kapanmış beyannamelerde 31/12/2020 tarihli ve 3350 sayılı Cumhurbaşkanı Kararı ile yürürlüğe konulan İthalat Rejimi Kararının 4 üncü maddesinde sayılan önlemlere tabi eşyanın kapsam dışı olup olmadığının tespitini kapsar.* (11.01.2024 / 32426 sayılı R.G. ile eklenmiştir)*
 
@@ -26268,6 +26916,8 @@ g) AN6, AN8 ve AN9 tespit işlemlerinde rehberin ekinde yer alan sayım tutanağ
 
 h) Tespit işlemi yapılacak süre içinde antrepoya eşya giriş ve çıkışı olmaması halinde AN7 tespit raporu düzenlenmez.
 
+> 🔥 **Çıkmış:** GM 2025/S100
+
 ı) Genel antrepolarda AN7, AN8 ve AN9 tespit işlemleri, özel antrepolarda ise AN6, AN7 ve AN9 tespit işlemlerinin aynı yetkilendirilmiş gümrük müşavirince yapılması zorunludur. Bunların dışında kalan tespit işlemleri için yükümlü aynı veya başka bir yetkilendirilmiş gümrük müşaviri ile sözleşme yapabilir.
 
 i) 8/8/2017 tarihli ve 30148 sayılı Resmî Gazete'de yayımlanan Gümrüksüz Satış Mağazaları Yönetmeliği hükümlerine göre açılmasına izin verilen depolar, diplomatik satış mağazaları, uçakta satış mağazaları ve gemilere eşya satış mağazaları için bu Tebliğ hükümleri çerçevesinde işlem yapılır. Gümrüksüz Satış Mağazaları Yönetmeliği hükümleri uyarınca yolcu giriş ve çıkış kapılarında açılışına izin verilen mağazalar için 11 inci maddenin birinci fıkrasının (a) bendinin (1), (2), (3), (4) ve (5) numaralı alt bentlerinde belirtilen tespit işlemleri bu Tebliğ hükümleri çerçevesinde; aynı bendin (6), (7), (8) ve (9) numaralı alt bentlerinde belirtilen tespit işlemleri ise gümrük müdürlüğünce yapılır.
@@ -26283,6 +26933,8 @@ j) Bu Tebliğ hükümleri çerçevesinde yetkilendirilmiş gümrük müşaviri t
 a) 31/12/2010 tarihli ve 27802 beşinci mükerrer sayılı Resmî Gazete'de yayımlanan Gümrük Genel Tebliği (TIR İşlemleri) (Seri  33, 34 ve 35 inci maddelerinde yer alan, antrepoda görevli memurlarca yapılması öngörülen boşaltma, sonlandırma ve sevk işlemleri ile rehberde yer alan teslim tesellüm tutanağının düzenlenmesi işlemleri,
 
 b) Transit beyannamesine ilişkin varış, boşaltma ve bir sonraki boşaltma yerine sevk işlemleri,
+
+> 🔥 **Çıkmış:** GMY 2023/S82
 
 yetkilendirilmiş gümrük müşaviri veya yetkilendirilmiş gümrük müşavirince çalıştırılan gümrük müşavir yardımcısı tarafından yapılır. Yetkilendirilmiş gümrük müşavirleri, çalışma usul ve esasları ile yetki ve sorumlulukları bakımından bu Tebliğin genel hükümleri ile AN6 ve AN8 kodlu tespit işlemlerinin özel hükümlerine tabidir. Ancak, TIR ve transit işlemlerine ilişkin görevlerle ilgili olarak tespit raporu düzenlenmez.
 
@@ -26360,11 +27012,15 @@ d) Sayım tutanakları ve diğer önemli olaylara ilişkin bilgiler esas alınar
 
 e) OK1 tespit işleminin sözleşmenin yapıldığı tarihi izleyen otuz gün içerisinde olumlu veya olumsuz olarak rapora bağlanılması zorunludur. Bu süre geçirildikten sonra düzenlenen raporlar geçersizdir. Yapılan tespit neticesinde süresi içerisinde düzenlenen rapor olumluysa iki nüsha halinde, olumsuzsa bir nüsha halinde yükümlüye verilir.
 
+> 🔥 **Çıkmış:** GM 2026/S33
+
 f) TK1 tespit işlemine ilişkin düzenlenen raporun bir örneği takas işlemlerinin bitirilmesi gereken süre sonundan itibaren en geç bir ay içerisinde sunulur ve bir örneği yükümlüye verilir.
 
 g) AN9 tespit raporunun bir örneği elleçlemeye ilişkin tutanağın sistem üzerinden gönderildiği tarihi takip eden ayın ilk yedi iş günü içerisinde sunulur, bir örneği tespit işlemini yaptıran kişiye verilir.
 
 ğ) GK2 tespit işlemlerine ilişkin olarak düzenlenmesi gereken tespit raporları, nihai ürünün serbest dolaşıma girmesinden itibaren bir ay içerisinde hazırlanıp takip eden ayın en geç 10'una kadar sunulur.
+
+> 🔥 **Çıkmış:** GMY 2024/S88
 
 h) DR2 tespit işlemlerine ilişkin olarak düzenlenmesi gereken tespit raporları, tespit raporu düzenlenmesi için gümrük idaresince firmaya tebligatta bulunulmasını müteakip en geç bir ay içerisinde sunulur.
 
@@ -26552,7 +27208,11 @@ yürürlüğe girer.
 
 **I. Genel Hükümler**
 
+> 🔥🔥 **Çıkmış:** GMY 2021/S21 · GMY 2023/S65 · GMY 2023/S99 · GMY 2024/S51
+
 **MADDE 108- 1. **Serbest dolaşımda olmayan eşya, işlem görmüş ürünlerin üretiminde kullanılmasından sonra Türkiye Gümrük Bölgesinden yeniden ihraç edilmesi amacıyla, gümrük vergileri ve ticaret  önlemlerine tabi tutulmaksızın ve vergileri teminata bağlanmak suretiyle, dahilde işleme rejimi kapsamında geçici olarak ithal edilebilir. Eşyanın işlem görmüş ürünler şeklinde ihracı halinde, teminat iade olunur. Eşyanın bu şekilde dahilde işleme rejiminden yararlanmasına şartlı muafiyet sistemi denir.
+
+> 🔥 **Çıkmış:** GM 2021/S53
 
 **2.** Serbest dolaşımda bulunan eşyanın işlem görmüş ürünlerin üretiminde kullanılmasından sonra Türkiye Gümrük Bölgesinden ihraç edilmesi halinde, bu eşyanın serbest dolaşıma girişi esnasında tahsil edilmiş olan ithalat vergileri, dahilde işleme rejimi kapsamında geri verilir. Eşyanın bu şekilde dahilde işleme rejiminden yararlanmasına geri ödeme sistemi denir.
 
@@ -26568,11 +27228,17 @@ d) İşleme sırasında tamamen veya kısmen tüketilseler dahi, işlem görmü�
 
 Anlamına gelir.
 
+> 🔥 **Çıkmış:** GMY 2026/S51
+
 **4. "**İşlem görmüş ürün" deyimi, işleme faaliyetleri sonucunda elde edilen tüm ürünler anlamına gelir.
+
+> 🔥 **Çıkmış:** GMY 2025/S56
 
 **5.** "Asıl işlem görmüş ürün" deyimi, dahilde işleme rejimi kapsamında elde edilmesi amaçlanan ürün anlamına gelir.
 
 **6.** "İkincil işlem görmüş ürün" deyimi, işleme faaliyetleri sonucunda elde edilen asıl işlem görmüş ürün dışındaki ürünler anlamına gelir.
+
+> 🔥 **Çıkmış:** GMY 2023/S55
 
 **7. "**Eşdeğer eşya" deyimi, işlem görmüş ürünlerin imali için ithal eşyasının yerine kullanılan serbest dolaşımda bulunan eşya anlamına gelir.
 
@@ -26584,11 +27250,15 @@ Anlamına gelir.
 
 ---------------------------------------------------------------------------------------------------------
 
+> 🔥 **Çıkmış:** GM 2026/S1
+
 **MADDE 109****-** İşlem görmüş ürünlerin eşdeğer eşyadan elde edilmesine veya eşdeğer eşyadan elde edilen işlem görmüş ürünlerin ithal eşyasının serbest dolaşıma girmesinden önce Türkiye Gümrük Bölgesi dışına ihraç edilmesine izin verilebilir. Eşdeğer eşya kullanımına kolaylaştırma,***[106]**** *yasaklama veya kısıtlama getirilebilir.
 
 Eşdeğer eşyanın, ithal eşyası ile aynı özellik ve aynı nitelikleri taşıması gerekir. Ancak, belirlenecek özel hallerde eşdeğer eşyanın ithal eşyasından daha kaliteli veya daha ileri bir imalat aşamasında olmasına izin verilebilir.
 
 İşlem görmüş ürünlerin eşdeğer eşyadan elde edilmesi durumunda, gümrük işlemlerinde ithal eşyası eşdeğer eşya, eşdeğer eşya ise ithal eşya olarak değerlendirilir.
+
+> 🔥 **Çıkmış:** GM 2021/S15
 
 Henüz ithal edilmemiş eşyanın yerine ihracat vergilerine tabi eşdeğer eşyadan elde edilen işlem görmüş ürünlerin ihracı halinde, ithal eşyasının süresi içinde ithal edilmesine karşılık olarak izin hak sahibinden, ihracat vergileri kadar teminat alınır.
 
@@ -26600,6 +27270,8 @@ Henüz ithal edilmemiş eşyanın yerine ihracat vergilerine tabi eşdeğer eşy
 
 **MADDE 110- 1. **Dahilde işleme izni,  madde çerçevesinde, işleme faaliyetlerini yapan veya yaptıran kişinin talebi üzerine verilebilir.
 
+> 🔥 **Çıkmış:** GMY 2025/S55
+
 **2.** Dahilde işleme izni sadece;
 
 a) Türkiye Gümrük Bölgesinde yerleşik kişilere,
@@ -26610,6 +27282,8 @@ c) Türkiye Gümrük Bölgesindeki üreticilerin temel ekonomik çıkarlarının
 
 Verilebilir. (c) bendinde belirtilen halleri belirlemeye Cumhurbaşkanı***[107]*** .***[108]***
 
+> 🔥🔥 **Çıkmış:** GM 2022/S28 · GMY 2024/S50
+
 **3. **Ticari nitelikte olmayan dahilde işleme amaçlı ithalat için Türkiye Gümrük Bölgesi dışında yerleşik kişilere de izin verilmesi mümkündür.
 
 *Yönetmelik Maddeleri* ** ***Genelgeler*** **
@@ -26619,6 +27293,8 @@ Verilebilir. (c) bendinde belirtilen halleri belirlemeye Cumhurbaşkanı***[107]
 **III. Rejimin İşleyişi**
 
 **MADDE 111- 1. **İşlem görmüş ürünlerin ihracı veya yeniden ihracı ya da gümrükçe onaylanmış başka bir işleme tabi tutulması için gerekli süreler, işleme faaliyetlerinin gerçekleştirilmesi ve işlem görmüş ürünlerin elden çıkartılması için yeterli olacak şekilde belirlenir.
+
+> 🔥 **Çıkmış:** GM 2025/S64
 
 **2. **Süre, serbest dolaşımda bulunmayan eşya için dahilde işleme rejimine ilişkin iznin alındığı** **tarihten itibaren işlemeye başlar ve bitimin rastladığı ayın son günü sona erer. İzin sahibi tarafından ileri sürülen haklı gerekçelere bağlı olarak ek süre verilebilir.***[109]*** Bu süre ve ek süreler, Cumhurbaşkanı***[110]*** yla belirlenir.
 
@@ -26651,6 +27327,8 @@ Verilebilir. (c) bendinde belirtilen halleri belirlemeye Cumhurbaşkanı***[107]
 *Genelgeler* ** **** **** **** **
 
 ---------------------------------------------------------------------------------------------------------
+
+> 🔥 **Çıkmış:** GMY 2026/S52
 
 **MADDE 115****-*****[112]**** ***1. **İlgili kuruluşların görüşleri alınarak yönetmelikle belirlenen listede yer alan işleme faaliyetleri sonucunda, asıl işlem görmüş ürünlerle birlikte söz konusu listede belirtilen ikincil işlem görmüş ürünlerin elde edilmesi ve bu ikincil ürünlerin serbest dolaşıma sokulması halinde ithalat vergileri; asıl işlem görmüş ürünün ihraç edilen kısmı oranında ikincil işlem görmüş ürünlerin serbest dolaşıma girişine ilişkin beyannamenin tescil tarihindeki vergi oranı ve diğer vergilendirme unsurları esas alınarak hesaplanır.** **Ancak, izin hak sahibi, bu ürünlere ilişkin vergilerin 114 üncü maddede belirtilen usule göre tahakkukunu talep edebilir.
 
@@ -26691,6 +27369,8 @@ Hesaplanır.
 ---------------------------------------------------------------------------------------------------------
 
 **V. Geri Ödeme Sisteminden Yararlanma**
+
+> 🔥🔥 **Çıkmış:** GM 2021/S14 · GM 2024/S67
 
 **MADDE 117- ***(07.07.2009/27281 R.G. 5911 s.k. ile değişik)*[116] 1. Geri ödeme sisteminden her eşya yararlanabilir. Ancak, serbest dolaşıma giriş beyannamesinin tescili sırasında;
 
@@ -26772,6 +27452,8 @@ Belgelendirmek ve rejimin uygulanmasına ilişkin diğer tüm şartlara uyulmuş
 
 a) Eşdeğer eşya: İşlem görmüş ürünlerin imalinde ithal eşyasının yerine kullanılan ve ithal eşyası ile sekiz-oniki'li bazda gümrük tarife istatistik pozisyonu aynı olan ve ticari kalite ve teknik özellikleri itibariyle aynı kalite ve nitelikleri taşıyan serbest dolaşımda bulunan eşyayı,
 
+> 🔥 **Çıkmış:** GM 2024/S65
+
 b) Önceden ihracat: Rejimin şartlı muafiyet sisteminde, ithal eşyasının bu sisteme tabi tutulmadan önce eşdeğer eşyadan üretilen işlem görmüş ürünlerin Türk Gümrük Bölgesinden ihracına ve ithal eşyasının sonradan ithaline imkan veren uygulamayı,
 
 c) Fire ve zayiat: İthal eşyasından, işleme faaliyetleri esnasında buharlaşma, gaz olarak havaya karışma, kuruma veya damıtma sonucu tahrip veya zayi şeklindeki eksilmeleri,
@@ -26825,6 +27507,8 @@ hariç olmak üzere, izin verilebilir.
 (2) Dahilde işleme rejimi kapsamında yapılacak ithalat ve ihracatların izin belgesi süresi içerisinde yapılması gerekir.
 
 **Önceden ihracat durumunda süre**
+
+> 🔥 **Çıkmış:** GMY 2025/S60
 
 **MADDE 354 - **(1) Önceden ihracat durumunda izin belgesinde, eşdeğer eşya karşılığı ithal eşyasının gümrük beyanı için gereken süre belirtilir. Bu süre, ilgili eşdeğer eşyadan elde edilen işlem görmüş ürünler için ihracat beyannamesinin tescil tarihinden itibaren işlemeye başlar.
 
@@ -27042,9 +27726,13 @@ e) Belge süresi sonu: Belge süresi bitiminin rastladığı ayın son gününü
 
 f) Dahilde işleme izin belgesi: İhraç amacıyla gümrük muafiyetli ithalata ve/veya yurt içi alımlara imkan sağlayan Bakanlıkça düzenlenen belgeyi,
 
+> 🔥 **Çıkmış:** GMY 2023/S56
+
 g) Dahilde işleme izni: İhraç amacıyla gümrük muafiyetli ithalata imkan sağlayan ve gümrük idaresince verilen izni,
 
 ğ) Değişmemiş eşya: İşlem görmemiş ithal eşyasını,
+
+> 🔥 **Çıkmış:** GMY 2025/S57
 
 h) Döviz kullanım oranı: Dahilde işleme izin belgesi/dahilde işleme izni kapsamındaki CIF ithal (yurt içi alımlar hariç) tutarının FOB ihraç tutarına (ikincil işlem görmüş ürünün serbest dolaşıma giriş rejimi hükümlerine göre ithalatının yapılması halinde bu ürünün gümrük kıymeti dahil) olan yüzde oranını,* (15.10.2010 tarih ve 27730 sayılı R.G. İhracat 2010/13 tebliğ ile değişik)****[2]***
 
@@ -27090,6 +27778,8 @@ aa) Onaylanmış kişi statü belgesi: Gümrük mevzuatı çerçevesinde Bakanl�
 
 bb) Önceden ihracat: İthal eşyasının şartlı muafiyet sisteminde ithal edilmesinden önce, eşdeğer eşyadan elde edilmiş işlem görmüş ürünün ihraç edilmesini,
 
+> 🔥 **Çıkmış:** GM 2026/S6
+
 cc) Önceden ithalat: İşlem görmüş ürünün ihracından önce bu ürünün elde edilmesinde kullanılacak eşyanın ithalini,
 
 çç) Pan-Avrupa Menşe kümülasyonu: Avrupa'da, aynı menşe kurallarını havi Serbest Ticaret Anlaşmaları ile birbirlerine bağlanmış ülkeler arasında oluşturulan ve taraf ülkeler menşeli eşya kullanılarak elde edilen işlem görmüş ürünün Kümülasyona tabi bir diğer ülkeye tercihli rejim kapsamında ithaline imkan sağlayan ticaret sistemini,
@@ -27134,6 +27824,8 @@ ifade eder.
 
 **Dahilde işleme tedbirleri**
 
+> 🔥 **Çıkmış:** GMY 2025/S54
+
 **MADDE 4 -** (1) Dahilde işleme tedbirleri:
 
 I- Şartlı Muafiyet Sistemi,
@@ -27145,6 +27837,8 @@ oluşur.
 **I-Şartlı muafiyet sistemi**
 
 **Şartlı muafiyetin kapsamı**
+
+> 🔥 **Çıkmış:** GMY 2025/S58
 
 **MADDE 5 -** (1) Şartlı muafiyet sistemi; dahilde işleme izin belgesi/dahilde işleme izni kapsamında ihracı taahhüt edilen işlem görmüş ürünün elde edilmesinde kullanılan (belge/izin sahibi firma ve/veya yan sanayici firma tarafından) ve serbest dolaşımda bulunmayan hammadde, yardımcı madde (katalizör olarak kullanılanlar dahil), yarı mamul, mamul ile değişmemiş eşya, ambalaj ve işletme malzemesinin, Türkiye Gümrük Bölgesinde (serbest bölgeler hariç) yerleşik firmalarca, ticaret politikası önlemlerine tabi tutulmaksızın, vergisi teminata bağlanmak suretiyle bedelli ve/veya bedelsiz ithal edilmesi ve ihracat taahhüdünün gerçekleşmesini müteakip, alınan teminatın iade edilmesidir.
 
@@ -27310,6 +28004,8 @@ b) Kıymetli maden ve taşların,  Türk Parası Kıymetini Koruma Hakkında Kar
 
 c) Eşyanın korunması, görünüş ya da satış kalitesinin iyileştirilmesi, yeniden dağıtım veya yeniden satış için hazırlanmasına yönelik işlemler,
 
+> 🔥 **Çıkmış:** GMY 2025/S59
+
 ç) Eşyanın montajı, kurulması, diğer eşyayla birleştirilmesi, bir araya getirilmesi veya ihraç edilecek eşyanın tamamlanması dahil olmak üzere işçiliğe tabi tutulması,
 
 d) Eşyanın yenilenmesi ve düzenli hale getirilmesi dahil olmak üzere tamir edilmesi veya boyanması, * de atıf yapılmıştır)*
@@ -27428,6 +28124,8 @@ aranmaz.* (15.10.2010 tarih ve 27730 sayılı R.G. İhracat 2010/13 tebliğ ile 
 
 **MADDE 20 -** (1) Dahilde işleme izin belgesinin/dahilde işleme izninin süresi sektörüne göre azami 12 (oniki) aya kadar tespit edilebilir.
 
+> 🔥 **Çıkmış:** GM 2026/S10
+
 (2) Ancak, gemi inşaa, komple tesis v.b. ile üretim süreci 12 (oniki) ayı aşan ürünler ve savunma sanayi alanına giren ürünlerin ihracına ilişkin düzenlenen belgenin/iznin süresi, proje süresi kadar tespit edilebilir.
 
 (3) Sürenin başlangıcı, dahilde işleme izin belgesinin/dahilde işleme izninin tarihidir. Süre sonu ise, belge/izin süresi (ek süre, haklı ve mücbir sebep ile fevkalade hallere ilişkin süreler dahil) bitiminin rastladığı ayın son günüdür.
@@ -27494,6 +28192,8 @@ müracaat etmeleri gerekir.* (25.07.2007 tarih ve 26593 sayılı R.G. - İhracat
 
 a) Deprem, sel, don, fırtına, kasırga vb. tabii afetler ve yangın (Çevre ve Şehircilik Bakanlığı, Gıda, Tarım ve Hayvancılık Bakanlığı il müdürlükleri, itfaiye müdürlükleri veya ilgili diğer kurumlardan alınacak yazı ile),
 
+> 🔥 **Çıkmış:** GMY 2024/S53
+
 b) Ülkemiz veya ithalatçı ülkede; devletçe konulan yasaklar, harp ve abluka hali veya genel salgın hastalık (ilgili kamu kurumundan alınacak yazı ile),* (14.09.2022 / 31953 sayılı R.G. 2022/6 Tebliğ ile değişik)****[44]***
 
 c) Yükümlü firmanın faaliyetinin kamu otoritelerince kısıtlanması, durdurulması veya firmaya el konulması (İlgili kamu kurumundan alınacak yazı ile),
@@ -27548,7 +28248,11 @@ b) Belge/izin sahibi firmanın üretim tesisinin kullanılamaz hale gelmesi duru
 
 **MADDE 28 -** (1) İhracatın gerçekleştirilmesi, dahilde işleme izin belgesinde/dahilde işleme izninde ihracı taahhüt edilen işlem görmüş ürünün, bu Tebliğ ile ihracat rejimi ve gümrük mevzuatı hükümleri çerçevesinde Türkiye Gümrük Bölgesi dışına veya serbest bölgelere ihraç edilmesidir.
 
+> 🔥 **Çıkmış:** GM 2026/S5
+
 (2) Ancak, birinci fıkra hükmüne istinaden şartlı muafiyet sistemi çerçevesinde belge/izin süresi içerisinde serbest bölgelere gerçekleştirilen ihracata konu eşyanın en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde; serbest bölgelerden başka bir ülkeye satışının yapıldığının, Yatırım Teşvik Belgesi veya bir başka belge/izin kapsamında Türkiye Gümrük Bölgesine ithalatının yapıldığının, serbest bölgelerde bulunan tesislerin yapımında kullanıldığının, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanıldığının, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapıldığının, serbest bölgelerden gümrüksüz satış mağazalarına satışının yapıldığının veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapıldığının tevsiki kaydıyla, belge/izin ihracat taahhüdü kapatılır.
+
+> 🔥 **Çıkmış:** GM 2026/S5
 
 (3) Ayrıca, birinci fıkra hükmüne istinaden geri ödeme sistemi çerçevesinde belge/izin süresi içerisinde serbest bölgelere gerçekleştirilen ihracata konu eşyanın en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde; serbest bölgelerden başka bir ülkeye satışının yapıldığının (bu Tebliğin 11, 12 ve 13 üncü maddesi hükümleri çerçevesinde), serbest bölgelerde bulunan tesislerin yapımında kullanıldığının, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanıldığının, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapıldığının, serbest bölgelerden gümrüksüz satış mağazalarına satışının yapıldığının veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapıldığının tevsiki kaydıyla, belge/izin ihracat taahhüdü kapatılır.
 
@@ -27668,7 +28372,11 @@ b) 1/2007 sayılı Türkiye-AT Ortaklık Konseyi Kararı kapsamı dışında ger
 
 (5) Şartlı muafiyet sistemi kapsamında, işlem görmüş ürünlerin A.TR dolaşım belgesi eşliğinde veya menşe ispat belgeleri eşliğinde Avrupa Topluluğuna üye ülkelere ihracatında; işlem görmüş ürünün elde edilmesinde kullanılan üçüncü ülke menşeli hammadde, yardımcı madde, yarı mamul, mamul ile değişmemiş eşyaya ilişkin verginin aynı ithal eşyası için Toplulukta uygulanan vergiden yüksek olması halinde, tarım ürünleri ile 1/95 sayılı Avrupa Topluluğu-Türkiye Ortaklık Konseyi Kararı kapsamı ürünler hariç olmak üzere, Toplulukta uygulanan vergi ödenir.* (30.05.2008 tarihli ve 26891 sayılı R.G. İhracat 2008/4 Tebliğ ile değişik)*[59]
 
+> 🔥 **Çıkmış:** GM 2022/S42
+
 (6) Şartlı muafiyet sistemi kapsamında serbest bölgelere gerçekleştirilen ihracata konu eşyanın en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde; serbest bölgelerden A.TR dolaşım belgesi eşliğinde Avrupa Topluluğuna üye ülkelere veya menşe ispat belgeleri eşliğinde Avrupa Topluluğuna üye ülkelere, Pan-Avrupa Menşe Kümülasyonuna taraf ülkelere, Pan-Avrupa-Akdeniz Menşe Kümülasyonuna taraf ülkelere veya Serbest Ticaret Anlaşması imzalanmış bir ülkeye satışı halinde; birinci, ikinci, üçüncü, dördüncü ve beşinci fıkralardaki hükümler çerçevesinde telafi edici verginin tahsili aranır.
+
+> 🔥🔥 **Çıkmış:** GM 2025/S63 · GM 2026/S7 · GMY 2024/S54
 
 (7) Bu madde hükmü çerçevesinde ödenmesi gereken vergi, serbest bölgelerden gerçekleştirilen satışlar dahil ihracata ilişkin gümrük beyannamesinin tescil tarihindeki Türkiye Cumhuriyet Merkez Bankası döviz satış kuru ve bu tarihte ithalat rejiminde belirtilen gümrük vergisi ve varsa toplu konut fonu üzerinden hesaplanarak ihracat esnasında ödenir. Ancak, belge kapsamında önceden ihracat işleminden sonra ithalat yapılması durumunda, bu vergi serbest bölgelerden gerçekleştirilen satışlar dahil önceden ihracata ilişkin gümrük beyannamesinin tescil tarihindeki Türkiye Cumhuriyet Merkez Bankası döviz satış kuru ve bu tarihte ithalat rejiminde belirtilen gümrük vergisi ve varsa toplu konut fonu üzerinden hesaplanarak, önceden ihracata tekabül eden ithalatın yapılması esnasında ödenir. Tahsil edilen telafi edici vergi bütçeye irat kaydedilir.
 
@@ -27747,6 +28455,8 @@ sunmaları zorunludur.
 (5) Şartlı muafiyet sistemi çerçevesindeki dahilde işleme izin belgesi/dahilde işleme izni kapsamında, A.TR dolaşım belgesi eşliğinde Avrupa Topluluğuna üye ülkelere veya menşe ispat belgeleri eşliğinde Avrupa Topluluğuna üye ülkelere, Pan-Avrupa Menşe Kümülasyonuna taraf ülkelere, Pan-Avrupa-Akdeniz Menşe Kümülasyonuna taraf ülkelere veya Serbest Ticaret Anlaşması imzalanmış bir ülkeye işlem görmüş ürünün ihraç edilmesi halinde, bu ürünün elde edilmesinde kullanılan eşyaya ilişkin varsa telafi edici verginin bu Tebliğin  maddesi hükmü çerçevesinde her bir ihracata ilişkin gümrük beyannamesi bazında ödendiğine dair makbuzun tevsiki aranır. Belge/izin kapsamında ödenen telafi edici vergiye ait makbuz üzerine, ihracatçı birlikleri genel sekreterliklerince/gümrük idaresince belge/izin kapsamında kullanılan tutar belirtilmek suretiyle meşruhat düşülür. Telafi edici verginin fazla ödendiği ihracata ilişkin gümrük beyannameleri ile telafi edici verginin eksik ödendiği ihracata ilişkin gümrük beyannamelerinin birlikte bulunduğu durumlarda; eksik ödenen ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri dikkate alınarak hesaplanan telafi edici vergiye ilişkin kısmın, 4458 sayılı Gümrük Kanununun  inci maddesi saklı kalmak kaydıyla, fazla ödenen telafi edici vergiye ilişkin kısımdan düşülmesi suretiyle belge/izin taahhüt kapatma işlemi tekemmül ettirilir. Belge ihracat taahhüdünün kapatılması için yapılacak müracaat sırasında ibraz edilen ve ek-8'deki telafi edici vergi tablosunda yer alan bilgilerin ilgili ihracatçı birlikleri genel sekreterliğince doğruluğu kontrol edilir. Belge kapsamındaki mahsup işleminde; ilgili firma tarafından mahsup işlemine ilişkin hesaplamalara  yer alan telafi edici vergi tablosunda yer verilmiş olması kaydıyla, tescil tarihi itibarıyla telafi edici verginin fazla ödendiği gümrük beyannamesinin telafi edici verginin eksik ödendiği gümrük beyannamesinden önceki tarihli olması durumunda, telafi edici verginin eksik ödendiği gümrük beyannamesinin tescil tarihi esas alınır; telafi edici verginin eksik ödendiği gümrük beyannamesinin telafi edici verginin fazla ödendiği gümrük beyannamesinden önceki tarihli olması durumunda ise, telafi edici verginin fazla ödendiği gümrük beyannamesinin tescil tarihi esas alınır ve eksik ödenen telafi edici vergiye ilişkin kısım 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri dikkate alınarak hesaplanır. Ancak, belge sahibi firma tarafından talep edilmesi halinde, belge kapsamında ihracat taahhüt kapatma işleminde kullanılmak istenilen ve tescil tarihi itibarıyla, telafi edici verginin eksik yatırıldığı tespit edilen en son tarihli ihracata ilişkin gümrük beyannamesinin tescil tarihi, mahsup işleminde esas alınabilir. Mahsup işlemini müteakip halen ödenmesi gereken telafi edici verginin bulunduğu durumda, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri dikkate alınarak hesaplanan telafi edici vergiye ilişkin eksik kısmın ilgili gümrük beyannamesi itibarıyla yatırıldığına ilişkin bilgi ve belgelerin tevsiki kaydıyla belge taahhüt kapatma işlemi tekemmül ettirilir.* (24.12.2008 tarih ve 27090 sayılı R.G. İhracat 2008/15 ile değişik)****[68]***
 
 (6) Şartlı muafiyet sistemi çerçevesindeki dahilde işleme izin belgesi/dahilde işleme izni kapsamında, ihracatın A.TR dolaşım belgesi eşliğinde Topluluk üyesi ülkelere yapılması durumunda, işlem görmüş ürünlerin elde edilmesinde kullanılan eşyaya ilişkin ithal lisansı (kota) ve/veya gözetim belgeleri bu Tebliğin 32 nci maddesi hükmü çerçevesinde aranır. Aksine bir durumun izin kapsamında tespiti halinde, gümrük idaresince gümrük mevzuatı çerçevesinde işlem yapılır; belge kapsamında tespiti halinde ise bu durum, gümrük idaresince gümrük mevzuatı çerçevesinde değerlendirilmesini teminen, ihracatçı birlikleri genel sekreterlikleri tarafından taahhüt kapatma yazısında belirtilir.
+
+> 🔥 **Çıkmış:** GM 2026/S2
 
 (7) Şartlı muafiyet sistemi çerçevesinde dahilde işleme izin belgesi/dahilde işleme izni kapsamında ithal edilen eşya, asıl işlem görmüş ürün ve/veya ithal edildiği şekliyle belge/izin süresi içerisinde, ticaret politikası önlemlerinin uygulanması, eşyanın gümrük idaresince yerinde tespiti (eşyanın muayenesine ilişkin gümrük mevzuatı hükümleri saklı kalmak kaydıyla, bu Tebliğin 9 uncu maddesinin birinci fıkrasının (a) ve (b) bentlerinde sayılan koşulları haiz firmaların eşyaları hariç olmak üzere), eşyanın ithali için öngörülen dış ticarette teknik düzenlemeler ve standardizasyon mevzuatı dahil diğer işlemlerin tamamlanması ve kanunen ödenmesi gereken vergilerin tahsili kaydıyla 4458 sayılı Gümrük Kanununun 114 üncü maddesinin birinci fıkrası ile 207 nci maddesi hükmüne göre serbest dolaşıma girebilir. Bu durumda serbest dolaşıma giren eşyaya tekabül eden ihracatın gerçekleşmesi aranmaz.* (02.05.2018 tarihli, 30409 Mükerrer Sayılı R.G. İhracat 2018/1 Tebliğ ile değişik. *
 
@@ -27830,7 +28540,11 @@ ilgili firmaya iade edilir.
 
 (2) Bu Tebliğin 32 nci maddesi hükmü saklı kalmak kaydıyla, şartlı muafiyet sistemi çerçevesinde dahilde işleme izin belgesi/dahilde işleme izni kapsamında ithal edilen ancak belge/izin süresi içerisinde işlem görmüş ürün olarak belge/izin şartlarına uygun şekilde Türkiye Gümrük Bölgesi dışına ihracatı gerçekleştirilemeyen veya serbest bölgelere ihraç edildiği halde en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde serbest bölgelerden başka bir ülkeye satışı yapılmayan ithal eşyasına ilişkin alınmayan vergi, bu Tebliğin 45 inci maddesi hükmüne göre tahsil edilir.
 
+> 🔥 **Çıkmış:** GM 2026/S5
+
 (3) Ancak, ikinci fıkra hükmü çerçevesinde serbest bölgelere gerçekleştirilen ihracata konu eşyanın en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde; serbest bölgelerden Yatırım Teşvik Belgesi veya bir başka belge/izin kapsamında Türkiye Gümrük Bölgesine ithalatının yapıldığının, serbest bölgelerde bulunan tesislerin yapımında kullanıldığının, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanıldığının, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapıldığının, serbest bölgelerden gümrüksüz satış mağazalarına satışının yapıldığının veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapıldığının tevsik edilmesi hallerinde, bu Tebliğin 45 inci maddesi hükmü uygulanmaz.
+
+> 🔥 **Çıkmış:** GM 2026/S5
 
 (4) Geri ödeme sistemi kapsamında ithal edilen ancak belge/izin süresi içerisinde işlem görmüş ürün olarak belge şartlarına uygun şekilde Türkiye Gümrük Bölgesi dışına veya serbest bölgelere (serbest bölgelere gerçekleştirilen ihracata konu eşyanın en geç belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde; serbest bölgelerden başka bir ülkeye satışının yapıldığının (bu Tebliğin 11, 12 ve 13 üncü maddeleri çerçevesinde), serbest bölgelerde bulunan tesislerin yapımında kullanıldığının, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanıldığının, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapıldığının, serbest bölgelerden gümrüksüz satış mağazalarına satışının yapıldığının veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapıldığının tevsik edilememesi halinde) ihracatı gerçekleştirilemeyen ithal eşyasına ilişkin alınan vergi iade edilmez.
 
@@ -27854,6 +28568,8 @@ ilgili firmaya iade edilir.
 
 **MADDE 45 -***(02.05.2018 tarihli, 30409 Mükerrer Sayılı R.G. İhracat 2018/1 Tebliğ ile değişik * (1) Dahilde işleme tedbirlerini, dahilde işleme rejimi ve belgede/izinde belirtilen esas ve şartlara uygun olarak yerine getirmeyenlerden;
 
+> 🔥 **Çıkmış:** GM 2024/S68
+
 a) Şartlı muafiyet sistemi kapsamında ithal edilen ve Türkiye Gümrük Bölgesi dışına veya serbest bölgelere ihracatı gerçekleştirilmeyen eşyanın ithali esnasında alınmayan vergi,
 
 b) Şartlı muafiyet sistemi kapsamında ithal edilen ve serbest bölgelere gerçekleştirilen ihracata konu eşyanın, belge/izin süresi bitiminden itibaren 3 (üç) ay içerisinde başka bir ülkeye satışının yapılmaması, Yatırım Teşvik Belgesi veya bir başka belge/izin kapsamında Türkiye Gümrük Bölgesine ithalatının yapılmaması, serbest bölgelerde bulunan tesislerin yapımında kullanılmaması, serbest bölgelerde bulunan tesislerde makine-teçhizat, demirbaşa kayıtlı eşya veya bunların parçası olarak kullanılmaması, serbest bölgelerde yerleşik gemi inşa faaliyetinde bulunan firmalara gemi inşasında kullanılmak üzere tesliminin yapılmaması, serbest bölgelerden gümrük hattı dışı eşya satış mağazalarına satışının yapılmaması veya serbest bölgelerden kara, deniz ve hava taşıtlarına kumanya olarak tesliminin yapılmaması durumunda, bu kapsamdaki ithalat esnasında alınmayan vergi,
@@ -27869,6 +28585,8 @@ e) Geri ödeme sistemi çerçevesinde düzenlenen belge/izin kapsamında A.TR do
 f) Dahilde işleme izin belgesinin/dahilde işleme izninin iptal edilmesi halinde, belge/izin kapsamında varsa alınmayan vergi,
 
 g) Dahilde işleme izin belgesi/dahilde işleme izni kapsamında ithal edilen eşyanın ihraç edilen işlem görmüş ürünün bünyesinde kullanıldığına ilişkin şartların yerine getirildiğinin Bakanlıkça***[82]*** belirlenen şekilde tevsik edilememesi ve bu şartların yerine getirildiğinin belge için İhracat Genel Müdürlüğünce***[83]*** bu maddenin altıncı fıkrasında belirlenen, izin için Gümrükler Genel Müdürlüğünce***[84]*** belirlenen diğer şekillerde de tevsik edilememesi halinde eşyanın ithalinde alınmayan vergi,
+
+> 🔥 **Çıkmış:** GM 2026/S8
 
 ithal tarihi itibarıyla 4458 sayılı Gümrük Kanunu ile 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre tahsil edilir. Ayrıca, ithal edilen ve süresi içerisinde ihracatı gerçekleştirilmeyen eşya için 4458 sayılı Gümrük Kanununun 238 inci maddesi hükmü çerçevesinde müeyyide uygulanır. Dahilde işleme izin belgesinin ihracat taahhüdünün müeyyideli olarak kapatılmasına ilişkin yazıda, bu maddenin hangi fıkrası ve bendine istinaden müeyyide uygulanacağına ilişkin bilgiye, ayrıca tespit edilmesi halinde müeyyide uygulanması öngörülen ithal eşyasının, ithal edildiği şekliyle ve/veya işlem görmüş ürün olarak ihraç edildiğine, serbest dolaşıma sokulduğuna, gümrük gözetiminde imha edildiğine, gümrüğe terk edildiğine ya da mahrece iade edildiğine yönelik bilgiye de yer verilir.
 
@@ -27947,6 +28665,8 @@ belge/izin sahibi indirimli teminat hakkına sahip firma adına (bu firmanın ba
 ## 33. 33-GKAİR
 
 **E. Gümrük Kontrolü Altında İşleme Rejimi**
+
+> 🔥🔥 **Çıkmış:** GMY 2021/S44 · GMY 2024/S73
 
 **MADDE 123- 1.** Gümrük kontrolü altında işleme rejimi, serbest dolaşıma girmemiş eşyanın Türkiye Gümrük Bölgesinde, ithalat vergilerine veya ticaret politikası önlemlerine tabi tutulmaksızın, niteliğini veya durumunu değiştiren işlemlere tabi tutulmaları ve bu işlemlerden elde edilen ürünlerin gümrük vergileri üzerinden serbest dolaşıma girmelerine ilişkin hükümlerin uygulandığı rejimdir. Elde edilen bu tür ürünler, işlenmiş ürün olarak adlandırılır.
 
@@ -28030,6 +28750,8 @@ Hallerde verilir. (d) bendinde belirtilen ekonomik şartların yerine getirildi�
 
 **MADDE ****374 -**** **(1) Rejimin ibrasında, verimlilik oranının tatbiki yoluyla işlem görmüş ürünlere isabet ettiği belirlenen ithal eşya miktarı ya da gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulan değişmemiş ithal eşya miktarı esas alınır.
 
+> 🔥 **Çıkmış:** GM 2025/S86
+
 (2) Değişmemiş eşya veya izinde öngörülene nazaran işlemin ara aşamalarından birinde bulunan ürünler için bir gümrük yükümlülüğü doğduğunda, gümrük vergileri tutarı, ithal eşyanın gümrük kontrolü altında işleme rejimine tabi tutulduğu beyannamenin tescili sırasındaki vergi oranı ve diğer vergilendirme unsurlarına istinaden hesaplanır.
 
 (3) Bu hesaplamalar,  nci madde hükümleri esas alınarak yapılır.
@@ -28039,6 +28761,8 @@ Hallerde verilir. (d) bendinde belirtilen ekonomik şartların yerine getirildi�
 *GGT (Gümrük Kontrolü Altında İşleme)*
 
 **MADDE ****375 -**** **(1)** **Kanunun  maddesinin birinci fıkrası uyarınca, serbest dolaşıma girecek işlem görmüş ürünlerin kıymetinin belirlenmesinde, ilgili kişinin serbest dolaşıma giriş beyannamesinin tescil tarihindeki tercihine göre;
+
+> 🔥 **Çıkmış:** GMY 2022/S56
 
 a) Herhangi bir üçüncü ülkede üretilen aynı veya benzer eşyanın aynı veya yaklaşık bir tarihte tespit edilen kıymeti,
 
@@ -28073,6 +28797,8 @@ GÜMRÜK GENEL TEBLİĞİ (GÜMRÜK KONTROLÜ ALTINDA İŞLEME) SERİ NO: 3
 (3) Gümrük müdürlüğünce izin Gümrük Yönetmeliğinin  ekinde yer alan form kullanılarak verilir.
 
 (4) Yazılı talep üzerine iznin yenilenmesine veya bazı bölümlerinin değiştirilmesine izin verilebilir.
+
+> 🔥 **Çıkmış:** GMY 2024/S74
 
 (5) Rejim kapsamında getirilen eşya için 4458 sayılı Gümrük Kanununun  maddesi uyarınca teminat alınır.
 
@@ -28186,6 +28912,8 @@ c) Bu Tebliğin 3 üncü maddesinin altıncı fıkrası uyarınca izin verilen e
 
 **F. Geçici İthalat Rejimi**
 
+> 🔥🔥🔥 **Çıkmış:** GMY 2021/S45 · GMY 2021/S75 · GMY 2023/S54 · GMY 2025/S79 · GMY 2026/S72
+
 **GÜMRÜK KANUNU ****MADDE 128- **Geçici ithalat rejimi,** **serbest dolaşıma girmemiş eşyanın ithalat vergilerinden tamamen ya da kısmen muaf olarak ve ticaret politikası önlemlerine tabi tutulmaksızın, Türkiye Gümrük Bölgesi içinde kullanılması ve bu kullanım sırasındaki olağan yıpranma dışında, herhangi bir değişikliğe uğramaksızın yeniden ihracına olanak sağlayan hükümlerin uygulandığı rejimdir.
 
 * Yönetmelik Maddeleri*  *Geçici İthalat Sözleşmesi *
@@ -28232,6 +28960,8 @@ c) Bu Tebliğin 3 üncü maddesinin altıncı fıkrası uyarınca izin verilen e
 
 ---------------------------------------------------------------------------------------------------------
 
+> 🔥🔥 **Çıkmış:** GM 2021/S71 · GMY 2021/S53 · GMY 2023/S37
+
 **MA****DDE 133- 1.** Kısmi muafiyet suretiyle geçici ithalat rejimine tabi tutulan eşyadan her ay için alınacak ithalat vergileri, geçici ithalat rejimine ilişkin beyannamenin tescil tarihinde, söz konusu eşyanın serbest dolaşıma girmiş olması halinde alınacak vergiler tutarının % 3'ü olarak tespit edilir.
 
 Söz konusu vergiler eşyanın bu rejimden yararlandığı  için alınır ve bir aydan daha az süreler tam ay olarak değerlendirilir.
@@ -28249,6 +28979,8 @@ Söz konusu vergiler eşyanın bu rejimden yararlandığı  için alınır ve bi
 *Tasarruflu Yazılar*** **** **** **** **
 
 ---------------------------------------------------------------------------------------------------------
+
+> 🔥 **Çıkmış:** GM 2025/S88
 
 **MADDE 134****- 1.** İthal eşyası için gümrük yükümlülüğü doğduğunda, gümrük vergilerinin tutarı, geçici ithalat rejimine ilişkin beyanda bulunulduğu tarihte söz konusu eşyaya ait vergi oranı ve diğer vergilendirme unsurlarına istinaden tespit edilir. Ancak, tam muafiyet suretiyle geçici ithal edilen eşya ile ilgili olarak gümrük yükümlülüğü doğması halinde, maddede belirtilen tarihte söz konusu eşyaya ilişkin vergi oranı ve diğer vergilendirme unsurları esas alınır.
 
@@ -28348,6 +29080,8 @@ c) Kamu kuruluşları, belediyeler ve sermayesinin tamamı devlete ait olan kamu
 
 *Tasarruflu Yazılar *** **
 
+> 🔥 **Çıkmış:** GM 2024/S91
+
 **MADDE ****381** - (1) Geçici ithaline izin verilen eşya, rejim altında kaldığı süre içinde giriş ayniyetine ve tahsis amacına uygun olarak tahsis edildiği yerde kullanılmak zorundadır.
 
 (2) Rejim kapsamındaki eşya, giriş ayniyetini korumaya yönelik olağan bakım faaliyetleri dışında başka bir işleme tabi tutulamaz.
@@ -28380,6 +29114,8 @@ c) Kamu kuruluşları, belediyeler ve sermayesinin tamamı devlete ait olan kamu
 
 **MADDE ****385** - (1) Kanunun  maddesi uyarınca Bakanlar Kurulu Kararında teminat aranmayacağı belirtilen eşya hariç, geçici ithalat eşyasından teminat alınır.
 
+> 🔥 **Çıkmış:** GMY 2024/S72
+
 (2) Kanunun  maddesi hükümleri çerçevesinde kısmi muafiyet suretiyle geçici ithalat rejimine tabi tutulan eşya için her ay itibariyle alınacak ithalat vergileri tutarının yüzde üçü dışında kalan tutar için Kanunun 81 inci maddesi uyarınca teminat alınır.
 
 (3) Teminat, eşya ile ilgili ithalat vergilerini garanti altına almak amacıyla rejime giriş gümrük idaresince alınır.
@@ -28389,6 +29125,8 @@ c) Kamu kuruluşları, belediyeler ve sermayesinin tamamı devlete ait olan kamu
 **Eşyanın serbest dolaşıma giriş rejimine tabi tutulması**
 
 *İthalat Rejim ** Genelgeler *
+
+> 🔥 **Çıkmış:** GM 2025/S87
 
 **MADDE 386 - **(1) Kanunun  maddesi gereğince kısmi muafiyet suretiyle geçici ithalatta gümrük yükümlülüğü gümrük beyannamesinin tescil tarihinde başladığından, bu şekilde geçici ithaline izin verilen eşyanın serbest dolaşıma giriş rejimine tabi tutulması durumunda, Kanunun  maddesi uyarınca tahsil edilen miktar dışında kalan ithalat vergileri alınır.
 
@@ -28427,6 +29165,8 @@ yurt dışına çıkışına izin verilir.
 (7) Geçici ithal edilen eşyanın yeniden ihracına ilişkin 1 ila 6 ncı fıkra hükümleri, geçici ithal edilen eşyanın başka bir gümrükçe onaylanmış işlem veya kullanıma tabi tutulması halinde de uygulanır.* (02.12.2010 tarihli 27773 sayılı R.G. ile değişik)*
 
 **Teminatın çözülmesi**
+
+> 🔥 **Çıkmış:** GMY 2025/S83
 
 **MADDE ****388 -** (1) Geçici ithalat rejimi kapsamında ithal edilen eşyanın izin hak sahibi veya temsilcisi tarafından yeniden ihracından veya başka bir gümrükçe onaylanmış işlem veya kullanıma tabi tutulmasından sonra teminatın çözülmesi için giriş işlemini yapan gümrük idaresine dilekçe ile başvurulması gerekir. Başvuru üzerine, ilgili gümrük beyannameleri incelenerek giren eşyanın şartlarına uygun olarak yeniden ihraç edildiğinin veya başka bir gümrükçe onaylanmış işlem veya kullanıma tabi tutulduğunun anlaşılması durumunda teminat çözülür.* (01.04.2020 tarih ve 31086 sayılı R.G. ile değişik)****[68]***
 
@@ -28790,6 +29530,8 @@ b) Olası bir satış amacıyla, sergilenmek üzere getirilen  listede yer alan 
 
 **Geçici ithalat rejiminden yararlandırılmayacak eşya**
 
+> 🔥🔥 **Çıkmış:** GMY 2024/S70 · GMY 2026/S68
+
 **15481 ****Say.BBK**** ****MADDE 40- **(1) Aşağıda belirtilen eşya, tam muafiyetten yararlandırılmayacağı gibi kısmi muafiyetten de yararlandırılmaz:
 
 a) Türkiye'ye ithali yasak olan eşya.
@@ -28808,9 +29550,13 @@ c) Ayniyet tespitinin yapılması mümkün olmayan eşya.
 
 **Tam muafiyet suretiyle geçici ithalatta teminat**
 
+> 🔥 **Çıkmış:** GM 2023/S24
+
 **15481 ****Say.BBK**** ****MADDE 41- **(1) Tam muafiyet suretiyle geçici ithal edilecek eşyadan ithalat vergilerini karşılayacak tutarda teminat aranır.
 
 (2) Ancak, Kanunun  maddesi hükmü uyarınca;
+
+> 🔥 **Çıkmış:** GM 2024/S94
 
 a) Sözlü beyana konu olan eşya,
 
@@ -28837,6 +29583,8 @@ için teminat aranmaz.
 *Genelgeler*** **** ***Tasarruflu yazılar*** **
 
 **Geçici ithal eşyası için izin hak sahibi tarafından yapılamayacak işlemler**
+
+> 🔥🔥 **Çıkmış:** GMY 2022/S60 · GMY 2024/S69 · GMY 2026/S71
 
 **15481 ****Say.BBK**** ****MADDE 43- **(1)** **Geçici ithalat rejimi kapsamındaki eşya kiralanamaz, ödünç verilemez, bir başkasının kullanımına bırakılamaz ve satılamaz.
 
@@ -28918,6 +29666,8 @@ d) Geçici giriş belgesi:
 
 onayladığı ve buna istinaden kişisel kullanıma mahsus kara taşıtının geçici ithal işleminin yapıldığı taahhütname ve teminat hükmünde olan belgeyi  ve
 
+> 🔥🔥 **Çıkmış:** GMY 2022/S61 · GMY 2026/S70
+
 e) Gümrüklerden geçiş karnesi (Carnet de passages en douane - CPD): Ticari ve kişisel kullanıma mahsus kara taşıtları için ulusal ve uluslararası kefil kuruluşlarca verilen teminat hükmünde olan belgeyi,
 
 f) İkamet tezkeresi: Türkiye Gümrük Bölgesi dışında yerleşik kişilere İçişleri Bakanlığı tarafından verilen ve kişinin geliş amacı doğrultusunda Türkiye'de belirli bir süre kalmasını uygun bulan belgeyi,
@@ -28941,6 +29691,8 @@ l) Ticari kullanıma mahsus kara taşıtı: Bedel karşılığında insan taşı
 m) Türkiye Gümrük Bölgesi dışında yerleşik kişi: Olağan durumda Türkiye Gümrük Bölgesi dışında ikamet eden gerçek kişiyi,
 
 n) Öğrenim belgesi: Öğrenim amacıyla Türkiye'ye gelen öğrencilere kayıtlı olduğu okul idaresi tarafından düzenlenen ve öğrenim gördüğünü belirten belgeyi,
+
+> 🔥 **Çıkmış:** GM 2023/S23
 
 o) Yabancı taşıtlar geçici giriş karnesi: Çift uyruklu Türk vatandaşları hariç olmak üzere, Türkiye Gümrük Bölgesi dışında yerleşik kişilerden, Türkiye'ye belirli bir süre görev yapmak veya öğrenimde bulunmak için gelenler ile Türkiye'de geçici olarak oturma iznini haiz emekli yabancıların ikamet yerlerinde adlarına kayıtlı kişisel kullanıma mahsus kara taşıtları için kefil kuruluşlarca verilen ve yalnız Türkiye için geçerli olan teminat hükmünde olan belgeyi,
 
@@ -29056,6 +29808,8 @@ ifade eder.
 
 (7) Gümrük idaresi, geçici ithali yapılan taşıtın trafiğe tescili ve dâhilde alınmakta olan vergilerin tahsili için  yer alan geçici trafik tescil belgesini düzenler ve bu belgeyi taşıtın tescil işleminin yapılacağı notere***[26]*** gönderir. Geçici trafik tescil belgesinin düzenlenmesi için gümrük idaresine başvurunun, bu taşıtların Türkiye Gümrük Bölgesine ilk giriş tarihinden itibaren 30 (otuz) gün içinde yapılması gerekir. Bu süre içerisinde gümrük idaresine başvurulmaması durumunda Kanunun 241 inci maddesinin birinci fıkrası uygulanarak işlem tesis edilir***[27]***. Verilen MA-MZ plaka numarasının ilgili noterce***[28]*** bildirilmesine müteakip MA ve Takrir Modülüne kayıt işlemi gerçekleştirilir.
 
+> 🔥 **Çıkmış:** GMY 2025/S85
+
 (8) Noterce***[29]*** taşıta plaka takılmasını müteakip, gümrük idaresinde geçici olarak alıkonulmakta olan karne cildi ile giriş ve çıkış parçaları üzerine aracın MA-MZ plaka numarası kaydedildikten sonra yabancı taşıtlar geçici giriş karnesi taşıt sahibine iade edilir.
 
 (9) Geçici trafik tescil belgesinin gönderildiği noterden***[30]*** bir ay içerisinde taşıtın kayıt ve tescil işleminin yapıldığına ilişkin bilgi alınamaması hâlinde gümrük idaresi durumu ilgili kuruluşlara bildirir ve taşıt sahibi hakkında Kanunun 241 inci maddesinin birinci fıkrası uyarınca işlem yapılır.
@@ -29084,6 +29838,8 @@ ifade eder.
 
 **MADDE ****14 -** (1) NCTS ve TIR karnesi kapsamında eşya taşıyan taşıtlar hariç, ticari kullanıma mahsus yabancı plakalı kara taşıtlarının giriş işlemleri, 2 No.lu Taşıt Takip Programına kaydedilerek yapılır. NCTS ve TIR karnesi kapsamı eşyasını transit rejimine uygun olarak Türkiye'ye getirip boşaltan taşıtlar, yükün boşaltıldığı gümrük idaresi tarafından 2 No.lu Taşıt Takip Programına kaydedilir.* (29.05.2018 tarihli ve 30435 sayılı R.G. Seri No 5 Tebliğ ile değişik)****[32]***
 
+> 🔥 **Çıkmış:** GMY 2022/S57
+
 (2) NCTS ve TIR karnesi kapsamında eşya taşıyanlar hariç, tüzel kişilikler adına kayıtlı otomobil, minibüs, arazi taşıtı, kamyonet ve motosikletlerden eşya ve yolcu taşıyanlar 2 No.lu Taşıt Takip Programına; taşımayanlar ise 1 No.lu Taşıt Takip Programına kaydedilir.* (29.05.2018 tarihli ve 30435 sayılı R.G. Seri No 5 Tebliğ ile değişik)****[33]***
 
 (3) Ticari kullanıma mahsus kara taşıtlarının gümrüklü sahadan çıkışı sırasında boş olup olmadıkları görevlendirilen gümrük ya da muhafaza memurları tarafından kontrol edilir.
@@ -29099,6 +29855,8 @@ ifade eder.
 a) Ticari kullanıma mahsus kara taşıtlarına 30 (otuz) güne kadar,* (25.07.2019 tarihli ve 30842 sayılı R.G. Seri No 6 Tebliğ ile değişik)****[34]***
 
 b) Toplu gezilerde kullanılan otobüslere 90 (doksan) güne kadar,
+
+> 🔥 **Çıkmış:** GM 2022/S32
 
 c) Bakanlar Kurulu Kararı uyarınca valiliklerce düzenlenen sınır ticareti uygunluk belgesine istinaden yapılan ithal eşyası taşımacılığında kullanılan taşıtlara 15 (onbeş) güne kadar,
 
@@ -29169,6 +29927,8 @@ f) Süre uzatımına esas çalışma izni, öğrenim belgesi ve ikamet tezkeresi
 **Şartların ihlali**
 
 *Tasarruflu Yazılar*** **** **** **** **** **** **** **** **** **** **
+
+> 🔥 **Çıkmış:** GMY 2026/S67
 
 **MADDE 19 -** (1) Geçici ithaline izin verilen kişisel ve ticari kullanıma mahsus kara taşıtlarının; getiriliş amacı dışında kullanılması, bir başkasına kiralanması, ödünç verilmesi, başka bir şahsa izinsiz devredilmesi, satılması, hak sahibi olmayan kişilerce kullanılması, taşıtla birlikte giren ve belgelerinde kayıtlı olan parçalarının izinsiz olarak değiştirilmesi, *(…)****[38]*** yurtta kalma süreleri içerisinde yurtdışına çıkarılmaması veya herhangi bir gümrük idaresine teslim edilmemesi hâlinde, 5607 sayılı Kaçakçılıkla Mücadele  hükümleri saklı kalmak kaydıyla, Kanunun  maddesi hükümleri uyarınca işlem yapılır ve geçici ithal izni iptal edilerek taşıt gümrük idaresince teslim alınır.
 
@@ -29452,11 +30212,15 @@ b) Yurtta kalma süreleri içerisinde yurt dışına çıkarılmayan veya herhan
 
 **Madde ****2 -** ATA kısaltması; Fransızca "Admission Temporaire", İngilizce "Temporary Admission" kelimelerinin ilk harflerinin birleştirilmesiyle geçici kabul anlamına gelen bir sözcüktür.
 
+> 🔥 **Çıkmış:** GMY 2025/S81
+
 ATA Karnesi; taşıma araçları hariç olmak üzere eşyanın geçici ithali için kullanılan, ayniyet tespitine yarayan ve ithalat vergileri ile ithalatta alınan diğer vergilerin uluslararası alanda geçerli şekilde teminata bağlandığını gösteren, gümrük beyannamesi olarak kabul edilen, uluslararası bir gümrük belgesidir.
 
 **Geçici İthalat Sözleşmesi ve Üye Olduğumuz Ekleri**
 
 **Madde 3 -** Ülkemiz; 31.03.2004 tarihli,  Kanun ile onaylanması uygun bulunan Geçici İthalat Sözleşmesi'ni ve tüm eklerini 21.10.2004 tarih ve 25620 sayılı Resmi Gazete'de yayımlanan 23.09.2004 tarihli,  Bakanlar Kurulu Kararı ile çekincelerle birlikte onaylamıştır.
+
+> 🔥 **Çıkmış:** GM 2026/S81
 
 Buna göre, posta trafiğinde ATA karneleri kabul edilmeyecektir.
 
@@ -29487,6 +30251,8 @@ Söz konusu Ekler kapsamında getirilebilecek eşya listesi ve bu eşyanın taş
 **Rejimin İşleyişi**
 
 **Madde ****4 -** ATA Karnesi ibrazı suretiyle Türkiye'ye geçici ithali yapılacak eşyaya ilişkin olarak, ATA Karnesi, beyanname yerine geçen bir belge olduğundan, ayrıca geçici ithalat beyannamesi düzenlenmesine gerek bulunmamaktadır. ATA Karnesi kapsamında geçici ithal edilecek eşya, giriş gümrük idaresine varışından önce elektronik olarak beyan edilebilir*(**Son **cümle** 02.06.2021 / 31499 **sayılı** R.G. Seri No:7 **Tebliğ** **ile** **eklenmiştir**)*.
+
+> 🔥 **Çıkmış:** GM 2024/S92
 
 a) ATA Karnesinin kabul edilmesi için; eşyayı beraberinde getiren kişi tarafından ibraz edilen ATA Karnesinin, Geçici İthalat Sözleşmesi eki Ek A uyarınca düzenlenmiş olması, Türkiye Gümrük Bölgesinde geçerli olması, eşyanın bu Tebliğin  ekinde yer alan ülkemizin taraf olduğu Geçici İthalat Sözleşmesi ekleri kapsamında getirilebilecek eşya listesinde bulunması ve söz konusu ekteki şartları taşıması gerekmektedir.
 
@@ -29760,6 +30526,8 @@ b) Hariçte işleme rejimine tabi tutulmadan önce geçici ihracat eşyasının 
 
 ---------------------------------------------------------------------------------------------------------
 
+> 🔥 **Çıkmış:** GMY 2022/S59
+
 **MADDE 143-** Eşyanın tamir amacıyla geçici ihraç edildiği ve tamiratın bedel karşılığında yapıldığı hallerde,  maddenin 1 inci fıkrasında belirtilen ithalat vergileri, gümrük kıymeti olarak tamir masraflarına eşit bir tutar dikkate alınarak, işlem görmüş ürünlerin serbest dolaşıma giriş beyannamesinin tescil edildiği tarihte, bu ürünlere uygulanacak vergi oranı ve diğer vergilendirme unsurlarına istinaden belirlenir. Ancak, izin hak sahibinin tamir masrafları dışında başka bir ödeme yapmamış olması ve bu ödemenin izin hak sahibi ile faaliyeti yapan kişi arasındaki ilişkiden etkilenmemesi gerekir.
 
 *Yönetmelik Maddeleri* ** ***Genelgeler*** **
@@ -29767,6 +30535,8 @@ b) Hariçte işleme rejimine tabi tutulmadan önce geçici ihracat eşyasının 
 ---------------------------------------------------------------------------------------------------------
 
 **IV. Standart Değişim Sistemine Dayalı Hariçte İşleme**
+
+> 🔥 **Çıkmış:** GM 2025/S89
 
 **MADDE 144- 1.** Hariçte işleme rejimine ilişkin önceki hükümlerin yanı sıra, bu madde ve 145 ila 148 inci madde hükümlerine göre ikame ürün olarak adlandırılan ithal eşyasının bir işlem görmüş ürün ile değiştirilmesi, standart değişim sistemi kapsamında mümkündür.
 
@@ -30170,6 +30940,8 @@ kriterleri çerçevesinde değerlendirilir.
 
 (2) Ancak, hariçte işleme rejimi kapsamında, izabe suretiyle yabancı maddelerden temizlenmek veya elektrolize edilmek gibi amaçlarla geçici olarak ihraç edilen maden cevherlerinden elde edilen, milletlerarası teamüllere göre mamul sayılmayan ve imalatta ilk madde olarak külçe ve kütük halindeki saf gümüş, kurşun, demir, bakır vb. madenlerden, Sanayi ve Ticaret Bakanlığı'nca bu gibi işlemlerin yurt içinde yapılmasının mümkün olmadığının kabulü kaydıyla, gümrük vergisi oranının %0 olarak uygulanacağı hususu izin üzerinde belirtilmiş ise, bu husus çerçevesinde işlemler gerçekleştirilir.
 
+> 🔥 **Çıkmış:** GM 2024/S93
+
 (3) Ayrıca, serbest bölgeye geçici olarak ihraç edilen eşyanın işleme faaliyeti sonucunda elde edilen işlem görmüş ürünün bünyesinde, herhangi bir üçüncü ülke menşeli girdi kullanılmaması ve işleme faaliyetinin tamamen işçilik olması durumunda, işçilik faturasında belirtilen kıymet üzerinden sadece Katma Değer Vergisi tahsil edilir.
 
 (4) Serbest dolaşımdaki eşyanın geçici ihracı halinde, bu ihracat esnasında alınması gereken vergi tutarı kadar teminat alınır ve söz konusu eşyaya Türkiye Gümrük Bölgesi dışına veya serbest bölgelere çıkışı için öngörülen işlemler uygulanır. Geçici ihraç edilen eşyanın usulüne uygun olarak geri gelmemesi durumunda, söz konusu teminat irat kaydedilir. Ancak, Müsteşarlıkça Destekleme ve Fiyat İstikrar Fonu primi kesintisine tabi eşyanın serbest bölgelere geçici ihracatında teminat aranmaksızın ihracata izin verilir. Serbest bölgelere geçici ihracı gerçekleştirilen eşyaya tekabül eden ithalatın gerçekleşmediğinin tespiti halinde ise, bu ihracata ilişkin alınmayan vergi, ihraç tarihi itibarıyla 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre tahsil edilir.* (20.08.2011 tarih ve 28031 sayılı R.G. 2011/2094 **s.BKK** ile değişik)****[1]***
@@ -30458,6 +31230,8 @@ d) Grev ve lokavt (İlgili ülke nezdinde bulunan yurt dışı temsilciliklerimi
 
 (2) Ancak, hariçte işleme rejimi kapsamında, izabe suretiyle yabancı maddelerden temizlenmek veya elektrolize edilmek gibi amaçlarla geçici olarak ihraç edilen maden cevherlerinden elde edilen, milletlerarası teamüllere göre mamul sayılmayan ve imalatta ilk madde olarak külçe ve kütük halindeki saf gümüş, kurşun, demir, bakır vb. madenlerden, Sanayi ve Teknoloji***[7]*** Bakanlığınca bu gibi işlemlerin yurt içinde yapılmasının mümkün olmadığının kabulü kaydıyla, gümrük vergisi oranının %0 olarak uygulanacağı hususu izin üzerinde belirtilmiş ise, bu husus çerçevesinde işlemler gerçekleştirilir.
 
+> 🔥 **Çıkmış:** GM 2024/S93
+
 (3) Ayrıca, serbest bölgeye geçici olarak ihraç edilen eşyanın işleme faaliyeti sonucunda elde edilen işlem görmüş ürünün bünyesinde, herhangi bir üçüncü ülke menşeli girdi kullanılmaması ve işleme faaliyetinin tamamen işçilik olması durumunda, işçilik faturasında belirtilen kıymet üzerinden sadece Katma Değer Vergisi tahsil edilir.
 
 (4) Serbest dolaşımdaki eşyanın geçici ihracı halinde, bu ihracat esnasında alınması gereken vergi tutarı kadar teminat alınır ve söz konusu eşyaya Türkiye Gümrük Bölgesi dışına veya serbest bölgelere çıkışı için öngörülen işlemler uygulanır. Geçici ihraç edilen eşyanın usulüne uygun olarak geri gelmemesi durumunda, söz konusu teminat irat kaydedilir. Ancak, Bakanlıkça Destekleme ve Fiyat İstikrar Fonu primi kesintisine tabi eşyanın serbest bölgelere geçici ihracatında teminat aranmaksızın ihracata izin verilir. Serbest bölgelere geçici ihracı gerçekleştirilen eşyaya tekabül eden ithalatın gerçekleşmediğinin tespiti halinde ise, bu ihracata ilişkin alınmayan vergi, ihraç tarihi itibarıyla  sayılı Gümrük Kanunu ile  sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre tahsil edilir.* (24.09.2011 tarihli, 28064 sayılı R.G. İhracat 2011-15 Tebliğ ile değişik)****[8]***
@@ -30644,6 +31418,8 @@ Süre uzatımı
 
 **İhracat Rejimi**
 
+> 🔥 **Çıkmış:** GMY 2026/S48
+
 **MADDE 150- l. **İhracat rejimi,** **serbest dolaşımda bulunan eşyanın ihraç amacıyla Türkiye Gümrük Bölgesi dışına çıkışına ilişkin hükümlerin uygulandığı rejimdir.
 
 İhracat, ticaret politikası önlemleri ve gerektiği takdirde ihracat vergileri de dahil olmak üzere çıkış işlemlerine ilişkin hükümlerin uygulanmasıyla gerçekleştirilir.
@@ -30651,6 +31427,8 @@ Süre uzatımı
 **2. **Türkiye Gümrük Bölgesinden ihraç edilecek eşya, ihracata ilişkin gümrük beyannamesi ile yetkili gümrük idaresine beyan edilir.
 
 **3.** Türkiye Gümrük Bölgesinden çıkacak eşyanın gümrük beyannamesine tabi olmayacağı hal ve şartlar yönetmelikle belirlenir.
+
+> 🔥 **Çıkmış:** GMY 2026/S43
 
 **4.** Müsteşarlık, gerektiğinde ihraç eşyasının cinsine, niteliklerine ve ihracatın özelliğine göre ihracatın daha kolay yapılmasını sağlayacak usul ve esasları belirlemeye yetkilidir.
 
@@ -30662,6 +31440,8 @@ Süre uzatımı
 
 ---------------------------------------------------------------------------------------------------------
 
+> 🔥 **Çıkmış:** GMY 2021/S68
+
 **MADDE 151- **İhraç eşyası, buna ilişkin gümrük beyannamesinin tescili sırasında bulunduğu durum ve niteliğini gümrük kontrolünden***[131]*** çıktığı sırada da aynen muhafaza etmesi ve bu haliyle Türkiye Gümrük Bölgesini terk etmesi koşuluyla fiilen ihraç edilmiş sayılır. Bu durumda, ihraç eşyası üzerindeki gümrük kontrolü***[132]*** sona erer.
 
 **İhracat Rejimi**
@@ -30671,6 +31451,8 @@ Süre uzatımı
 **Beyan**
 
 **MADDE ****415 -**** **(1)  ncı madde** **hükümleri saklı kalmak üzere, Türkiye Gümrük Bölgesinden ihraç edilecek eşya, ilgili gümrük idarelerine gümrük beyannamesi ile beyan edilir.
+
+> 🔥🔥 **Çıkmış:** GMY 2024/S45 · GMY 2026/S44
 
 (2) Sözlü beyan formu, özel  kumanya  ATA ve CPD Karneleri ve Form 302 belgesi ile ihracına izin verilen eşyanın gümrük işlemleri bu belgeler ile yürütülür.
 
@@ -30682,9 +31464,15 @@ Süre uzatımı
 
 *Genelgeler*** **** **** ***Tasarruflu Yazılar*
 
+> 🔥🔥 **Çıkmış:** GM 2024/S70 · GMY 2025/S49
+
 **MADDE ****416 -**** **(1) Eşyanın Türkiye Gümrük Bölgesini terk ettiği tarih;
 
+> 🔥 **Çıkmış:** GMY 2024/S55
+
 a) Kara ve demir yoluyla çıkışlarda, gümrük idaresince çıkış işlemleri tamamlanıp kara sınırından yabancı bir ülkeye fiilen çıktığı veya serbest bölgeye fiilen girdiği,
+
+> 🔥🔥 **Çıkmış:** GM 2022/S69 · GM 2023/S25
 
 b) Deniz ve hava yoluyla çıkışlarda, eşyanın yüklendiği deniz veya hava taşıtının hareket ettiği,
 
@@ -30696,15 +31484,21 @@ tarih olarak kabul edilir.
 
 *Genelgeler*** **** **** **** **** ***Tasarruflu Yazlar *** **
 
+> 🔥🔥 **Çıkmış:** GMY 2022/S82 · GMY 2024/S46
+
 **MADDE ****417 -**** **(1)  madde hükümleri uyarınca, ihracat veya yeniden ihracat amacıyla geçici depolama yerlerine konulması talep edilen eşya, buralarda bir ay kalabilir. Sözü edilen eşya ile ilgili olarak beyanname tescil edilip edilmediğine bakılmaksızın bu süre içinde ek süre talebinde bulunulması halinde, gümrük müdürlüklerince en çok üç aya kadar ek süre verilebilir.
 
 (2) Bir aylık süre ve verilen ek süre içinde gümrük işlemleri bitirilerek yerinden kaldırılmayan eşya için gümrük yükümlüsüne tebligat yapılarak, tebliğ tarihinden itibaren otuz gün içinde eşyanın geçici depolama yerinden çıkarılması; aksi takdirde, bu eşyanın gümrüğe terk edilmiş sayılacağı bildirilir. Bu süre içinde de yerinden çıkarılmaması halinde eşya gümrüğe terk edilmiş sayılır ve tasfiye hükümlerine göre işlem yapılır. Bu eşyaya ilişkin olarak tescil edilmiş beyanname varsa iptal edilir.
+
+> 🔥🔥 **Çıkmış:** GMY 2024/S97 · GMY 2025/S95 · GMY 2026/S50
 
 (3) Geçici depolama yerlerine konulmaksızın ihraç edilecek eşyanın beyanname kapatma süresi iki aydır. Bu süre gümrük müdürlüklerince makul sebeplerle en çok iki ay uzatılabilir. Bu süreler içinde işlemleri tamamlanmayan beyannameler iptal edilir.
 
 **Deniz ve hava taşıtlarına kumanya, yağ ve yakıt dışında yapılacak teslimler ***(12.06.2013 tarih ve 28675 sayılı R.G. ile ****yeniden düzenlenmiştir****)*
 
 *Genelgeler*** **** **
+
+> 🔥 **Çıkmış:** GM 2022/S14
 
 **MADDE 418 -** (1)  ila 482 nci maddeler çerçevesinde teslim edilen yakıt, yağ ve kumanya dışında, dış seferde bulunan ya da dış sefere çıkacak olan deniz ve hava taşıtlarına serbest dolaşımda bulunan işletme ve donatım eşyası teslimi ihracat hükmündedir.
 
@@ -30848,6 +31642,8 @@ Kamu kurum ve kuruluşları, madde bazında miktar veya dönem itibariyle ihraca
 
 4) Kayda bağlı ihracatta, İhracatçı Birlikleri Genel Sekreterliğince kaydın verilmiş olmasını,
 
+> 🔥 **Çıkmış:** GM 2023/S32
+
 5) Konsinye ihracat ile yurt dışı müteahhitlik ve teknik müşavirlik kapsamındaki ihracatta, iznin verilmiş olmasını,
 
 6) Müsaadeye bağlı ihracatta müsaadenin verilmiş olmasını,
@@ -30914,13 +31710,19 @@ ifade eder.
 
 *Genelgeler*** **
 
+> 🔥 **Çıkmış:** GM 2025/S60
+
 **MADDE 9-** (1) Konsinye ihracat başvuruları ilgili İhracatçı Birlikleri Genel Sekreterliğine yapılır ve doğrudan İhracatçı Birlikleri Genel Sekreterliğince sonuçlandırılır.
+
+> 🔥 **Çıkmış:** GM 2022/S10
 
 (2) İhracatçı Birlikleri Genel Sekreterliğince konsinye ihracat olarak onaylanmış gümrük beyannamelerinin otuz gün içinde gümrük idarelerine sunulması gerekir.
 
 (3) İhracatçılar, konsinye olarak gönderilen malların kesin satışının yapılmasından sonraki yüz yirmi gün içinde durumu, kendileri tarafından düzenlenmiş kesin satış faturası veya örneği ve gerekli diğer belgeler ile birlikte izni veren İhracatçı Birlikleri Genel Sekreterliğine ve aracı bankaya bildirir.
 
 (4) İhracatçı Birlikleri Genel Sekreterliği, verdikleri konsinye ihracat izinlerine ait bilgileri, malın kesin satışının kendilerine bildirilmesinden itibaren beş gün içinde aracı bankaya ve konsinye ihracata ilişkin gümrük beyannamesinin tescil edildiği gümrük idaresine bildirir.
+
+> 🔥 **Çıkmış:** GM 2024/S63
 
 (5) Konsinye olarak gönderilen malın ihraç tarihinden itibaren bir yıl içinde kesin satışının yapılması gerekir. Bu süre, haklı ve zorunlu nedenlere istinaden müracaat edilmesi halinde, izni veren İhracatçı Birlikleri Genel Sekreterliğince iki yıl daha uzatılabilir.
 
@@ -30954,6 +31756,8 @@ ifade eder.
 
 **Serbest bölgelere yapılacak ihracat**
 
+> 🔥 **Çıkmış:** GM 2025/S58
+
 **MADDE ****12 -** (1) Serbest bölgelere yapılacak ihracat, ihracat mevzuatı hükümlerine tabidir. Ancak, Dahilde İşleme Rejimi, KDV uygulamaları ve Türkiye İhracat Kredi Bankası uygulamalarına dair mevzuat hükümleri saklıdır.
 
 **Diğer ihracat şekilleri ve transit ticaret ***(12.07.2008 tarih ve 26934 sayılı R.G. ile değişik)*[8]
@@ -30961,6 +31765,8 @@ ifade eder.
 *Tasarruflu Yazılar*** **
 
 **MADDE 13 -** (1) Kayda bağlı ihracat, bedelsiz ihracat, savunma sanayii dışındaki alanlarda offset kapsamında yapılacak ihracat ile yurt dışı müteahhitlik ve teknik müşavirlik kapsamında yapılacak ihracata ilişkin usul ve esaslar ***(…)******[9]*** Bakanlıkça belirlenir.
+
+> 🔥🔥 **Çıkmış:** GM 2022/S45 · GM 2024/S72
 
 (2) Ticari kiralama yoluyla yapılacak ihracat gümrük mevzuatı hükümlerine tabidir.*(**Yürürlük 12.09.2008)*
 
@@ -31085,6 +31891,8 @@ ifade eder.
 | MADDE | YASAL DAYANAK |
 | 1-Kültür ve tabiat varlıkları (Eski eserler) | 23/07/1983 tarih ve 18113 sayılı Resmi Gazete'de yayımlanmış bulunan 2863 sayılı 'Kültür ve Tabiat Varlıklarını Koruma Kanunu' |
 | 2-Hint keneviri | 24/06/1933 tarih ve 2435 sayılı Resmi Gazete'de yayımlanmış bulunan 2313 sayılı 'Uyuşturucu Maddelerin Murakabesi Hakkında Kanun' |
+> 🔥 **Çıkmış:** GM 2022/S35
+
 | 3-Tütün tohumu ve fidesi | 04/12/2002 tarih ve 24956 sayılı Resmi Gazete'de yayımlanmış bulunan 'Tütün Üretimi, Üretici Tütünlerinin Pazarlanması, İç ve Dış Ticareti, Denetimi ve Tütün Eksperliği ile İlgili Usul ve Esaslar Hakkında Yönetmelik' |
 | 4-İhracı ön izne bağlı mallar listesinde yer alan türler hariç bütün av ve yaban hayvanları (canlı ve cansız olarak ve tanınabilir en küçük parçaları ile bunlardan mamul konfeksiyon) | 13/4/1990 tarih ve 20491 sayılı Resmi Gazete'de yayımlanmış bulunan 08/03/1990 tarih ve 90/234 sayılı Bakanlar Kurulu Kararı |
 | 5-Ceviz, dut, kiraz, armut, erik, porsuk, dışbudak, karaağaç ve ıhlamur adlı ağaç türlerinin kütük, tomruk, kereste, kalas ve taslak olarak ihracı İhr.044 Tasarruflu Yazılar 1 2 | 11/05/1974 tarih ve 14883 sayılı Resmi Gazete'de yayımlanmış bulunan 24/4/1974 tarih ve 7/8186 sayılı Bakanlar Kurulu Kararı |
@@ -31093,6 +31901,8 @@ ifade eder.
 | 8-Sığla (liquidambar orientalis) | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
 | 9-Yalankoz (pterocarya carpinifolia) | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
 | 10-Datça hurması (Phoenix the ophrasti crenter) | 06/01/1996 tarih ve 22515 sayılı Resmi Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
+> 🔥 **Çıkmış:** GM 2021/S54
+
 | 11-Zeytin (tescili yapılmış ve Milli Çeşit Listesi'nde yayımlanmış olan çeşitlerinin yurt içinde sertifikalandırılmış olanları hariç), incir (tescili yapılmış ve Milli Çeşit Listesi'nde yayımlanmış olan çeşitlerinin yurt içinde sertifikalandırılmış olanları hariç), fındık, antep fıstığı, asma (sultani çekirdeksiz) fidanları (17.05.2011 tarihli ve 27937 sayılı R.G. İhracat 2011/8 Tebliğ ile değişik)[2] | 06/01/1996 tarihli ve 22515 sayılı Resmî Gazete'de yayımlanmış bulunan 95/7623 sayılı İhracat Rejimi Kararı |
 | 12- Salep (toz, tablet ve her türlü formda) (19.09.2009 / 27354 sayılı R.G. Düzeltme ile eklenmiştir) 2018/49 | 06/01/1996 tarih ve 22515 sayılı Resmî Gazete'de yayımlanmış bulunan İhracat Rejimi Kararı |
 
@@ -31104,6 +31914,8 @@ ifade eder.
 |---|---|---|
 | MADDE | İZNİ VEREN KURUM | YASAL DAYANAK |
 | 1-Kontrole Tabi Tutulacak Harp Araç ve Gereçleri ile Silah, Mühimmat ve Bunlara Ait Yedek Parçalar, Askeri Patlayıcı Maddeler, Bunlara Ait Teknolojiler Transit Geçişi ve Yeniden İhracatı hakkında CK 2026-11068 Genelgeler 1 Tasarruflu Yazılar 1 | Milli Savunma Bakanlığı | 03/07/2004 tarih ve 25511 sayılı Resmi Gazete'de yayımlanmış bulunan 5201 sayılı 'Harp Araç ve Gereçleri ile Silah, Mühimmat ve Patlayıcı Madde Üreten Sanayi Kuruluşlarının Denetimi Hakkında Kanun'un 4üncü maddesi gereği her yıl revize edilerek Resmi Gazete'de yayımlanan 'Kontrole Tabi Tutulacak Harp Araç ve Gereçleri ile Silah, Mühimmat ve Bunlara Ait Yedek Parçalar, Askeri Patlayıcı Maddeler, Bunlara Ait Teknolojilere İlişkin Liste' |
+> 🔥 **Çıkmış:** GM 2025/S61
+
 | 2-Afyon ve haşhaş kellesi Genelgeler 1 2 | Sağlık Bakanlığı | 24/06/1933 tarih ve 2435 sayılı Resmi Gazete'de yayımlanmış bulunan 2313 sayılı 'Uyuşturucu Maddelerin Murakabesi Hakkında Kanun' PcGK Not: Afyon ve haşhaş ithalatı/ihracatı hakkında 3298 s.k. ve yönetmelik de bulunmaktadır. |
 | 3-Uyuşturucu maddeler ve 1972 tarihli Protokolle değiştirilen 1961 tarihli Uyuşturucu Maddeler Tek Sözleşmesi, 1971 tarihli Psikotrop Maddelere İlişkin Sözleşme ve 1988 tarihli Uyuşturucu ve Psikotrop Maddelerin Yasadışı Trafiğinin Önlenmesine İlişkin Birleşmiş Milletler Sözleşmesi kapsamındaki mallar. | Sağlık Bakanlığı Genelgeler 1 2 T.Yazılar 1 2 3 | 24/06/1933 tarih ve 2435 sayılı Resmi Gazete'de yayımlanmış bulunan 2313 sayılı 'Uyuşturucu Maddelerin Murakabesi Hakkında Kanun' ve 1972 tarihli Protokolle değiştirilen 1961 tarihli 'Uyuşturucu Maddeler Tek Sözleşmesi', 1971 tarihli 'Psikotrop Maddelere İlişkin Sözleşme' ve 1988 tarihli 'Uyuşturucu ve Psikotrop Maddelerin Yasadışı Trafiğinin Önlenmesine İlişkin Birleşmiş Milletler Sözleşmesi' |
 | 4-Tehlikeli Atıkların Sınırlarötesi Taşınımının ve Bertarafının Kontrolüne İlişkin Basel Sözleşmesi Kapsamındaki mallar Tasarruflu Yazılar 1 Genelgeler 1 | Çevre ve Orman Bakanlığı[3] | 15/5/1994 tarih ve 21935 sayılı Resmi Gazete'de yayımlanmış bulunan 07/03/1994 tarih ve 94/5419 sayılı Bakanlar Kurulu Kararı ile onaylanmış 'Tehlikeli Atıkların Sınırlarötesi Taşınımının ve Bertarafının Kontrolüne İlişkin Basel Sözleşmesi' |
@@ -31378,9 +32190,13 @@ e) Savaş, deprem, sel, salgın hastalık, kıtlık ve benzeri afet durumlarınd
 
 **İhracat destekleri**
 
+> 🔥 **Çıkmış:** GM 2026/S4
+
 **MADDE ****6 -** (1) Bedelsiz ihracata konu mal, ihracatta uygulanan desteklerden yararlandırılmaz.
 
 **Standart ve teknik uygulamalar**
+
+> 🔥 **Çıkmış:** GM 2022/S40
 
 **MADDE ****7 -** (1) Bu Tebliğ kapsamında yapılacak bedelsiz ihracat, standartlar ve ürünlere ilişkin teknik mevzuat hükümlerine tabi değildir.
 
@@ -31406,7 +32222,11 @@ e) Savaş, deprem, sel, salgın hastalık, kıtlık ve benzeri afet durumlarınd
 
 *Tasarruflu Yazılar*** **** **** **** **** **
 
+> 🔥 **Çıkmış:** GMY 2021/S32
+
 **MADDE 6 - **(1) Geçici olarak Türkiye Gümrük Bölgesi dışına çıkarılan taşıtların, 4458 sayılı Gümrük Kanununun 168 inci maddesinde belirtilen 3 yıllık kanuni süre içerisinde, yurtdışında ağır hasar görmesi, getirildiği ya da geçtiği ülkelerin adli makamlarınca el konulması, arızalanması, sürücünün tutuklanması veya hastalanması ya da doğal afet, getirildiği veya geçtiği ülkedeki iç karışıklık gibi beklenmeyen haller veya mücbir sebeplerle Türkiye'ye geri getirilememesi halinde, ilgilinin yazılı talebi üzerine ilgili gümrük müdürlüğünce süre uzatımı yapılır.
+
+> 🔥 **Çıkmış:** GM 2022/S8
 
 (2) Süre uzatımına ilişkin dilekçeye;
 
@@ -31457,6 +32277,8 @@ Noter veya yurtdışı temsilciliklerimiz tarafından onaylı Türkçe tercümes
 (2) Ticari kiralama konusu eşyanın mülkiyetinin kiraya verene ait olmaması durumunda, eşyanın mülkiyetinin başkasına ait olduğuna ilişkin noterde tanzim ettirilmiş muvafakatname ibraz edilir.
 
 (3) Ticari kiralama konusu eşyanın, finansal kiralama yoluyla elde edilmiş olması durumunda, söz konusu eşyanın finansal kiralama yoluyla elde edildiğine ilişkin kiralayan ile kiraya veren arasında yapılan sözleşme ve kiralayan kişi tarafından noterden tanzim ettirilmiş muvafakatname ibraz edilir.
+
+> 🔥🔥 **Çıkmış:** GM 2023/S22 · GMY 2026/S69
 
 (4) Ticari kiralama yoluyla yapılacak ihracatta süre, Gümrük Kanununun  maddesinde belirtilen 3 yıllık süreyi aşamaz. Ancak bu süre, bitiminden önce başvurulmak kaydıyla, ilgili gümrük müdürlüğünce ticari kiralama sözleşmesinde belirlenen süre kadar uzatılabilir.
 
@@ -31512,9 +32334,15 @@ Noter veya yurtdışı temsilciliklerimiz tarafından onaylı Türkçe tercümes
 
 **Geri Gelen Eşya**
 
+> 🔥🔥🔥 **Çıkmış:** GM 2021/S76 · GMY 2021/S30 · GMY 2023/S53 · GMY 2026/S49
+
 **MADDE 168- 1.** Serbest dolaşımda bulunan eşya, Türkiye Gümrük Bölgesinden veya Türkiye'nin anlaşmalarla dâhil olduğu gümrük birliği gümrük bölgelerinin diğer bir noktasından***[155]*** ihraç edildikten sonra üç yıl içinde yeniden serbest dolaşıma girmesi halinde ve beyan sahibinin talebi üzerine, ithalat vergilerinden muaf tutulur. Üç yıllık süre, beklenmeyen haller veya mücbir sebeplerle uzatılabilir.
 
+> 🔥 **Çıkmış:** GM 2021/S22
+
 Geri gelen eşyanın, Türkiye Gümrük Bölgesinden ihraç edilmeden önce, özel amaçlı***[156]**** *kullanımı nedeniyle indirimli veya sıfır vergi oranından yararlanarak serbest dolaşıma girmiş olduğu hallerde, eşyanın aynı amaca yönelik olarak tekrar serbest dolaşıma sokulmak istenmesi durumunda, bu eşyaya indirimli veya sıfır vergi oranı uygulanır. İthal amacının aynı olmaması halinde, söz konusu eşyaya uygulanacak ithalat vergileri tutarı, serbest dolaşıma ilk girişi sırasında alınmış tutar kadar indirilir. Ancak, serbest dolaşıma ilk girişi sırasında alınmış tutarın geri gelen eşyanın yeniden serbest dolaşıma girişi sırasında alınacak tutardan daha fazla olması halinde hiçbir iade yapılmaz.
+
+> 🔥🔥 **Çıkmış:** GM 2024/S61 · GMY 2023/S59
 
 **2. **1 inci fıkrada belirtilen ithalat vergilerinden muafiyet;
 
@@ -31560,6 +32388,8 @@ Bu gibi hallerde, eşyanın yeniden ihraç tarihi, serbest dolaşıma giriş tar
 
 a) Gönderildiği ülkede yürürlükte olan mevzuat nedeniyle serbest dolaşıma girememesi veya kullanıma arz edilmemesi,
 
+> 🔥 **Çıkmış:** GM 2024/S69
+
 b) Kusurlu olması veya sözleşme hükümlerine uygun olmaması nedenleriyle alıcısı tarafından kabul edilmemesi,
 
 c) İhracatçının elinde olmayan sebeplerle amaçlanan kullanıma girememesi,
@@ -31581,6 +32411,8 @@ c) Alıcının fiziksel bir engeli veya yasal bir engel nedeniyle alıcısına t
 d) Türkiye Gümrük Bölgesi dışındaki ülkelere gönderilen ancak, piyasa kuralları gereği gönderildiği ülkede satılamayan sebze ve meyveler,
 
 için uygulanır.
+
+> 🔥🔥 **Çıkmış:** GM 2021/S24 · GM 2023/S27
 
 (4) Serbest dolaşımda iken ihraç edilen, ancak çeşitli nedenlerle geri gelen ticari kullanıma mahsus taşıt araçları, iş makineleri ve üretime yönelik makineler, ayniyet tespiti kaydıyla, yukarıdaki fıkralarda belirtilen şartlara bağlı olmaksızın, geri gelen eşya muafiyetinden faydalandırılır.* (31.12.2010 tarihli ve 27802 sayılı R.G. ile eklenmiştir)*
 
@@ -31622,6 +32454,8 @@ c) 444 üncü maddenin birinci fıkrasının (c) bendindeki diplomatik statüdek
 
 **MADDE ****451 -**** **(1) İhraç edildikten sonra geri gelen eşyanın gümrük vergilerinden muaf olarak serbest dolaşıma girebilmesi için ihracat nedeniyle yararlanılan hak ve menfaat varsa bunların iade edildiğini gösteren belgenin beyannameye eklenmesi gerekir.
 
+> 🔥 **Çıkmış:** GM 2026/S19
+
 (2) İhracat nedeniyle katma değer vergisi ve özel tüketim vergisi iadesinden veya istisnasından yararlanan eşyanın katma değer vergisi ve özel tüketim vergisi tahsil edilir.
 
 (3) İhraç edildikten sonra geri gelen eşyaya tekabül eden katma değer vergisi ve özel tüketim vergisi ile ihracata ilişkin diğer hak ve menfaatlere karşılık gerekli teminatın verilmesi halinde, söz konusu hak ve menfaatlerden yararlanılıp yararlanılmadığının tespit edilmesinden önce eşyanın teslimine Bakanlıkça belirlenecek usul ve esaslar çerçevesinde izin verilir.* (30.12.2021 / 31705 sayılı R.G. ile *
@@ -31633,6 +32467,8 @@ c) 444 üncü maddenin birinci fıkrasının (c) bendindeki diplomatik statüdek
 (2) Üç yıllık süre doğal afet, getirildiği ülkelerdeki ya da geçiş ülkelerindeki iç karışıklık, abluka veya savaş hali, resmi makamlarca getirilen yasaklar veya eşyanın alıkonulması gibi mücbir sebep ve beklenmeyen hallerle uzatılabilir. Özel ve zorunlu durumlar Müsteşarlıkça incelenir ve sonuçlandırılır.
 
 **Süresini aşarak geri getirilen, getirilmeyen ve kesin ihracata dönüştürülen eşya**
+
+> 🔥🔥 **Çıkmış:** GMY 2021/S64 · GMY 2024/S71
 
 **MADDE 453 - **(1) Eşyanın süresi içinde mücbir sebep belgesi ibrazı ile süre uzatımı talebi olmaksızın Kanunun 168 inci maddesinin birinci fıkrasında belirtilen üç yıllık süreyi veya üç yıllık sürenin üzerinde gümrük idaresince uzatılan süre varsa bu süreyi aşarak geri getirilmesi halinde, Kanunun  maddesinin üçüncü fıkrasının (ı) bendi uyarınca usulsüzlük cezası tatbiki ile gümrük vergileri tahsil edilerek serbest dolaşıma giriş rejimi hükümleri uygulanır.
 
@@ -31760,11 +32596,15 @@ Ancak, (a) bendinde belirtilen gümrük rejimi hükümlerinin böyle bir zorunlu
 
 **C. Serbest Bölgelerin İşleyişi**
 
+> 🔥 **Çıkmış:** GMY 2021/S46
+
 **MADDE 156- **Eşyanın serbest bölgelerde kalabileceği süre sınırsızdır.
 
 *Yönetmelik Maddeleri*
 
 ---------------------------------------------------------------------------------------------------------
+
+> 🔥 **Çıkmış:** GMY 2023/S58
 
 **MADDE 157- 1.** Bir serbest bölgeye konulmuş serbest dolaşımda olmayan eşya;
 
@@ -31829,6 +32669,8 @@ eşya, bu durumun tevsiki kaydıyla, bu hükmün dışındadır.* (07.07.2009/27
 *Yönetmelik Maddeleri*
 
 ---------------------------------------------------------------------------------------------------------
+
+> 🔥 **Çıkmış:** GM 2023/S75
 
 **MADDE 161****- 1.** Serbest dolaşımda olmayan eşya için bir gümrük yükümlülüğü doğduğunda, bu eşyanın gümrük kıymetinin serbest bölgede kalış süreleri içinde depolanma ve muhafaza edilme masraflarını da içeren fiilen ödenmiş veya ödenecek fiyata dayandığı hallerde ve söz konusu masraflar bu fiyattan ayrı olarak gösterildiği takdirde, gümrük kıymetine dahil edilmez.
 
@@ -31920,7 +32762,11 @@ c) Serbest Bölge Özel İzin Belgesi.
 
 *Tasarruflu yazılar*** **** **
 
+> 🔥🔥 **Çıkmış:** GMY 2025/S70 · GMY 2026/S60
+
 **MADDE 424 - **(1) Gümrük Statü Belgesi, Kanunun 155 inci maddesinin dördüncü fıkrası uyarınca; ilgilinin talebi üzerine, gümrük idareleri tarafından serbest bölgeye konulmuş eşyanın gümrük statüsünü onaylayan ve bir örneği ek-69'da yer alan belgedir.
+
+> 🔥 **Çıkmış:** GM 2025/S24
 
 (2) Gümrük Statü Belgesi,
 
@@ -31932,6 +32778,8 @@ c) Serbest Bölge Özel İzin Belgesi.
 
 düzenlenir.
 
+> 🔥🔥 **Çıkmış:** GM 2026/S68 · GMY 2024/S99
+
 (3) Gümrük Statü Belgesi, Türkiye Gümrük Bölgesinde serbest dolaşım hakkını kazanmış eşyanın serbest bölgeden Avrupa Topluluğuna ihraç edilmek istenmesi halinde A.TR Dolaşım Belgesi düzenlenmesinde tevsik edici belge olarak kullanılır.
 
 (4) Türkiye'den ihracat beyannamesi ile veya serbest bölge işlem formu ile transit olarak serbest bölgeye giriş yapan eşyaya ilişkin Gümrük Statü Belgesi düzenlenmesi aşamasında, serbest dolaşımda bulunan ve serbest dolaşımda olmayan aynı belge kapsamı eşyanın birlikte gelmesi halinde, bu parti eşyanın her kısmı için ayrı ayrı Gümrük Statü Belgesi düzenlenir.
@@ -31941,6 +32789,8 @@ düzenlenir.
 (6) Gümrük Statü Belgeleri gümrük idaresinde elektronik ortamda kayda alınır ve her yıl birden başlamak üzere müteselsil sıra numarası verilir. Belgelerin arşivlenmesi sırasında, Serbest Bölge İşlem Formunun bir örneği de belgeye eklenir.
 
 (7) Düzenlenmiş bulunan Gümrük Statü Belgelerinin çalınması veya zayi edilmesi halinde, ilgilinin yazılı talebi üzerine tasdikli bir örneği gümrük idaresince verilir.
+
+> 🔥 **Çıkmış:** GMY 2021/S55
 
 (8) Belgelerin düzenlenmesi sırasında hatalı beyan yapıldığının idarece anlaşılması halinde, belge iptal edilerek yeni belge düzenlenir. İptal edilen belgeler tescil defterine gerekli meşruhat verilerek dosyasında saklanır
 
@@ -33211,6 +34061,8 @@ Teminat olarak Türk Lirası, döviz, banka teminat mektubu, devlet tahvili ve h
 
 **5.** *(07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[147]**** *Gerçek kişiler tarafından serbest dolaşıma sokulacak şahsi
 
+> 🔥🔥 **Çıkmış:** GM 2021/S37 · GMY 2026/S88
+
 a) Yerleşim yerlerini Türkiye Gümrük Bölgesine nakleden gerçek kişilere ait, alındığı tarihte üç yaşından büyük olmayan kullanılmış motorlu veya motorsuz özel nakil vasıtaları,
 
 b) Yerleşim yerlerini Türkiye Gümrük Bölgesine nakleden gerçek kişilere ait her türlü kullanılmış ev eşyası,
@@ -33235,6 +34087,8 @@ b) Şeref nişanları veya ödülleri,
 
 c) Uluslararası ilişkiler çerçevesinde alınan hediyeler,
 
+> 🔥 **Çıkmış:** GMY 2021/S74
+
 **7.** *(07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[149]*** Cumhurbaşkanınca***[150]*** belirlenecek kişi, kurum ve kuruluşlar tarafından ticari gaye güdülmemek ve amacı doğrultusunda kullanılmak üzere ithal edilen eşyadan;
 
 a) Eğitim, bilim ve kültürel amaçlı eşya ile bilimsel alet ve cihazlar,
@@ -33248,6 +34102,8 @@ d) İnsan kaynaklı tedavi edici maddeler ile kan gruplama ve doku tipi ayırma 
 e) İlaç özelliği olan ürünlerin kalite kontrolü amacına yönelik maddeler,
 
 f) Ulusal araştırma geliştirme kurumları tarafından yürütülen veya desteklenen araştırma ve geliştirme faaliyetlerinde kullanılmak üzere ithal edilen eşya,
+
+> 🔥 **Çıkmış:** GMY 2021/S58
 
 **8. **Bir ticari faaliyetin yürütülmesi ile bağlantılı ithalat;
 
@@ -33278,6 +34134,8 @@ c) Ulaşım araçları ile özel konteynerlerde mevcut bulunan akaryakıt ve mad
 d) Deniz ve hava ulaşım araçlarına ait donatım ve işletme malzemesi,
 
 e) 1/7/2010 tarihinden itibaren geçerli olmak üzere, yolcu ve yük taşımacılığı faaliyetlerinde bulunan hava yolu şirketlerinin bu faaliyetlerinde kullanılmak üzere ithal edilen hava taşıtları, motorları ve bunların aksam ve parçaları,* (11.04.2013 tarihli, 28615 sayılı R.G. 6455 **s.k**. ile eklenmiştir)*
+
+> 🔥 **Çıkmış:** GMY 2021/S73
 
 **10. **Bilgi materyali ithalatı;
 
@@ -33316,6 +34174,8 @@ Birinci fıkranın (3) ila (12) numaralı bentlerinde yer alan eşyayı geliş s
 a) Yabancı devlet başkanları ve aileleri ile refakatlerine memur olanlar,
 
 b) Diplomatik pasaportu haiz olmak kaydıyla resmi bir ziyaret veya görev için Türkiye'ye gelen delegelerle, sivil ve askeri heyetler,
+
+> 🔥 **Çıkmış:** GMY 2021/S72
 
 c) Yabancı devletlerin Türkiye'deki diplomatik temsilciliklerinde ve konsolosluklarında görevli misyon şefleri, diplomatik memurlar, meslekten konsolosluk memurları ile idari ve teknik personel ve milletlerarası resmi kuruluşların Türkiye'de ikamet eden misyon şefleri, diplomatik memurları ile idari ve teknik personeli,* (02.12.2014 tarihli, 29193 sayılı R.G. ile değişik)*
 
@@ -33368,6 +34228,8 @@ beraberlerinde gelen kişisel eşya ve ev eşyası ile, görevlerinin yapılmas�
 (2) Bu devir veya satış diplomatik muafiyet hakkı olan bir kişiye veya yere yapılıyorsa, gümrük işlemleri ilgililerden yeniden alınacak ve Dışişleri Bakanlığının vizesinden geçmiş elçilik mektuplarıyla yapılır.
 
 (3) Devir veya satış diplomatik muafiyet hakkı bulunmayan, özel bir kanunla vergi muafiyetinden faydalanan bir yere yapılıyorsa, ilgililerden yeniden alınacak serbest dolaşıma giriş beyannamesiyle gümrük işlemleri tamamlanır.
+
+> 🔥 **Çıkmış:** GM 2021/S27
 
 (4) Devir veya satış muafiyet hakkı olmayan yer ve kişilere yapılıyorsa, bunların gümrük işlemleri, ilgiliden alınacak serbest dolaşıma giriş beyannamesiyle yürütülür ve Kanunun  maddesi hükmü gereğince gümrük vergileri tahakkuk ve tahsil olunur.
 
@@ -33435,9 +34297,13 @@ c) Türk vatandaşlığına geçmek suretiyle yerleşim yerini yabancı bir ülk
 
 (3) Evlilik yoluyla Türk vatandaşlığına geçen kişiler için bu madde hükümleri uygulanmaz.
 
+> 🔥 **Çıkmış:** GMY 2026/S86
+
 (4) Sürekli görevle yabancı bir ülkede bulunmakta iken, yine sürekli görevle başka bir yabancı ülkeye atanması nedeniyle yerleşim yerini Türkiye Gümrük Bölgesine kesin olarak nakledemeyen kamu görevlileri için birinci fıkra kapsamı muafiyet uygulanmaz.
 
 **Muafiyet koşulları**
+
+> 🔥🔥 **Çıkmış:** GM 2022/S71 · GM 2024/S21
 
 **MADDE 47- **(1) Bu kişilerin muafiyetten istifade edebilmeleri için, motorlu veya motorsuz özel nakil vasıtalarının, kişilerin Türkiye'ye son giriş tarihinden en az altı ay öncesinde yurt dışında bulundukları ülkede adlarına kayıtlı olması, adlarına kaydının yapıldığı yıl itibarıyla, kayıt ve model yılı dahil, üç yıldan eski olmaması şarttır.
 
@@ -33446,6 +34312,8 @@ c) Türk vatandaşlığına geçmek suretiyle yerleşim yerini yabancı bir ülk
 (3) Muafiyet sadece, yerleşim yeri naklinde kişinin yerleşim yerini nakletmek amacıyla Türkiye'ye son giriş tarihinden, kamu görevlileri için ise görev sürelerinin bitimini müteakip Türkiye'ye giriş tarihinden itibaren altı ay içerisinde getirip serbest dolaşıma giriş beyanında bulunduğu eşya için tanınır.
 
 (4) Motorlu ticari araçlar ve diğer ticari nakil vasıtalarının 46 ncı madde kapsamında muafen serbest dolaşıma girişine izin verilmez.
+
+> 🔥 **Çıkmış:** GMY 2025/S65
 
 (5) Bu Ayırım kapsamında belirtilen şartlar sağlanmış ve yabancı bir ülkede yeniden ikamet tesis edilmiş olsa dahi, serbest dolaşıma giriş tarihinden itibaren beş yıl geçmedikçe, aynı kişilerin motorlu veya motorsuz özel nakil vasıtalarının muafen serbest dolaşıma girişine ilişkin talepleri kabul edilmez.
 
@@ -33477,6 +34345,8 @@ c) Türk vatandaşlığına geçmek suretiyle yerleşim yerini yabancı bir ülk
 
 (2) İlgilinin bu tür eşyayı Türkiye Gümrük Bölgesindeki yerleşim yerinde de aynı amaçla kullanması şarttır.
 
+> 🔥 **Çıkmış:** GMY 2026/S87
+
 (3) Ev eşyasının kişilerin beraberinde veya gelişlerinden önce veya altı ay sonraki süre içerisinde getirilip serbest dolaşıma giriş beyanında bulunulması gerekir.
 
 (4) Taşınabilir alet ve cihazlar hariç olmak üzere, bir ticaret veya meslek icabı kullanılacak malzemelerin bu Ayırımdaki hükümler kapsamında muaf olarak serbest dolaşıma girişine izin verilmez.
@@ -33489,7 +34359,11 @@ c) Türk vatandaşlığına geçmek suretiyle yerleşim yerini yabancı bir ülk
 
 **MADDE 50**- (1) Yerleşim yeri Türkiye'de olan bir Türk vatandaşı ile evlenerek veya evlenmek üzere yerleşim yerini yabancı bir ülkeden Türkiye Gümrük Bölgesine nakleden kişilere ait çeyiz eşyasına muafiyet tanınır.
 
+> 🔥 **Çıkmış:** GM 2025/S74
+
 (2) Birinci fıkrada belirtilen koşulları haiz bir kişiye, yerleşim yeri yabancı bir ülkede olan kişiler tarafından evlilik nedeniyle ve geleneksel olarak gönderilen, ticari miktar ve mahiyette bulunmayan hediyelere, her bir hediyenin kıymeti 430 Avro ve toplam hediye kıymeti 3.000 Avro'yu aşmamak kaydıyla muafiyet tanınır.
+
+> 🔥 **Çıkmış:** GM 2024/S81
 
 (3) Muafiyet, yerleşim yerinin evlilik nedeniyle naklinden önce, en az oniki ay süre ile Türkiye Gümrük Bölgesi dışında bulunan ve evlilik belgesini ibraz eden kişilere tanınır.
 
@@ -33517,9 +34391,13 @@ kişilere tanınır.
 
 **Muafiyetin kapsamı**
 
+> 🔥 **Çıkmış:** GM 2025/S73
+
 **MADDE 53**- (1) Yerleşim yeri Türkiye Gümrük Bölgesi dışında olan gerçek kişilerin ölümü ile Türkiye'de ikamet eden *(…)****[25]*** gerçek kişi mirasçılarına intikal eden kişisel eşya, ev eşyası ve kullanılmış motorlu veya motorsuz özel nakil vasıtalarının serbest dolaşıma girişinde gümrük vergileri aranmaz.
 
 (2) Bu kişilerin muafiyetten istifade edebilmeleri için, motorlu veya motorsuz özel nakil vasıtalarının, kişinin ölüm tarihinden itibaren en az altı ay öncesinde yurt dışında bulundukları ülkede adlarına kayıtlı olması, adlarına kaydının yapıldığı yıl itibarıyla, kayıt ve model yılı dahil, üç yıldan eski olmaması şarttır.
+
+> 🔥 **Çıkmış:** GM 2026/S16
 
 (3) Aşağıda sayılan eşya için bu madde kapsamında muafiyet uygulanmaz:
 
@@ -33603,6 +34481,8 @@ halinde uygulanır.
 
 **MADDE 58**- (1)  listede yer alan kişisel eşyaya muafiyet tanınır.
 
+> 🔥 **Çıkmış:** GMY 2025/S66
+
 (2) Ek-9'daki listenin (A) bölümünde belirtilen eşya sadece yolcu beraberinde, (B) bölümünde belirtilen eşya ise, yolcu beraberinde ya da yolcunun gelişinden bir ay önce veya üç***[27]*** ay sonra getirilebilir.
 
 **ÜÇÜNCÜ BÖLÜM**
@@ -33629,6 +34509,8 @@ halinde uygulanır.
 
 **Yolcu beraberi eşya miktarı**
 
+> 🔥 **Çıkmış:** GMY 2023/S48
+
 **MADDE 60-** (1) 59 uncu maddenin birinci fıkrasında bahsi geçen muafiyet, ek-9'daki listede yer alan eşya için her bir yolcu başına karşılarında belirtilen miktarlarla sınırlıdır.
 
 (2) 'daki listede yer alan eşyadan tütün ve tütün ürünleri ile alkollü ürünlere ilişkin muafiyet 18 yaşından büyükler için uygulanır.* (08.04.2011 tarihli ve 27899 sayılı R.G. 2011/1546 **s.BKK** ile değişik)****[31]***
@@ -33636,6 +34518,8 @@ halinde uygulanır.
 **Yolcu beraberi hediyelik eşya limiti**
 
 *Genelgeler* ** **
+
+> 🔥🔥 **Çıkmış:** GMY 2022/S86 · GMY 2026/S83
 
 **MADDE 61**- (1)** **59 uncu maddede bahsi geçen muafiyet, 60 ıncı maddede belirtilen eşya hariç olmak üzere, her bir yolcu için toplam gerçek kıymeti 430 Avro'yu geçmeyen eşya için uygulanır. Ancak, 15 yaşından küçük yolcular için bu miktar 150 Avro olarak uygulanır.
 
@@ -33646,6 +34530,8 @@ KKTC Gelen Eşya İçin Vergi Uygulaması
 *Genelgeler* ** ***Tasarruflu Yazılar*** **** **** **** **** **** **** ***kozmetik*** **
 
 **MADDE 62- ***(15.03.2022 / 31779 sayılı R.G. 5303 Karar ile değişik. Yürürlük 01.05.2022)****[32]***
+
+> 🔥🔥🔥 **Çıkmış:** GM 2022/S70 · GM 2025/S77 · GM 2026/S18 · GMY 2026/S85
 
 (1) Posta veya hızlı kargo taşımacılığı yoluyla bir sağlık kuruluşu raporu veya doktor reçetesine istinaden bir gerçek kişiye gelen ve ticari miktar ve mahiyet arz etmeyen, kıymeti 1500 Avro'yu geçmeyen ilaç cinsi eşya ile takviye edici gıdaların değeri üzerinden;
 
@@ -33659,7 +34545,11 @@ oranında tek ve maktu bir vergi tahsil edilir. *(07.01.2026 / 33130 R.G. ** CK 
 
 (2) Posta veya hızlı kargo taşımacılığı yoluyla bir gerçek kişiye gelen ve ticari miktar ve mahiyet arz etmeyen, kıymeti 1500 Avro'yu geçmeyen kişisel kullanıma mahsus kitap veya benzeri basılı yayın için 45 inci maddede belirtilen limitleri aşan eşyanın değeri üzerinden % 0 oranında tek ve maktu bir vergi uygulanır.
 
+> 🔥 **Çıkmış:** GMY 2025/S68
+
 (3) Posta veya hızlı kargo taşımacılığı yoluyla bir tüzel kişiye gelen ve ticari miktar ve mahiyet arz etmeyen, kıymeti 22 Avro'yu geçmeyen eşyanın değeri üzerinden birinci fıkrada belirtilen oranlarda tek ve maktu bir vergi tahsil edilir.
+
+> ⚠️ **[06.02.2026 Uyarı]:** 07.01.2026 / 33130 R.G. (yürürlük 06.02.2026) sonrası **Genelge 2022/9 md. 1.1-c** (tüzel kişiye 22 Avro basitleştirilmiş beyan) yürürlükten kaldırılmıştır; 2009/15481 md. 62/3 ile uygulama genelgesi arasındaki bu farka sınavlarda dikkat edilmelidir.
 
 (4) Kıymeti 1500 Avro'yu geçmemek şartıyla, yolcu beraberinde gelen 'daki liste kapsamı dışında kalan ve değeri 61 inci maddede belirtilen hediyelik eşya limitinin üzerinde olan ticari miktar ve mahiyet arz etmeyen eşyanın değeri üzerinden birinci fıkrada belirtilen oranlarda tek ve maktu bir vergi tahsil edilir.
 
@@ -33669,9 +34559,13 @@ oranında tek ve maktu bir vergi tahsil edilir. *(07.01.2026 / 33130 R.G. ** CK 
 
 **Muafiyet limitlerinin aşılması ve eşyanın vergilendirilmesi**
 
+> 🔥 **Çıkmış:** GM 2023/S35
+
 **MADDE 63-** (1) Eşyanın yolcu başına toplam kıymetinin 61 inci maddede belirtilen değerleri aşması halinde muafiyet yalnızca toplam değeri 150 veya 430 Avro tutarındaki kısma uygulanır. Muafiyet değerlerinin aşılması durumunda, muafiyet miktarına tekabül eden vergi düşüldükten sonra kalan kısma 62 nci maddenin dördüncü fıkrasında***[34]*** belirtilen tek ve maktu vergi uygulanır.
 
 (2) 62 nci maddenin dördüncü fıkrası hükmü***[35]*** çerçevesinde getirilen eşyanın tek başına kıymetinin 1500 Avro'yu aşması halinde, söz konusu eşyaya yürürlükte olan ithalat vergilerine ilişkin oranlar uygulanır.
+
+> 🔥 **Çıkmış:** GMY 2025/S67
 
 (3) 62 nci madde hükümleri çerçevesinde getirilen eşyanın kıymeti, ibraz edilen faturaya, satış fişine veya eşya bedelinin ödendiğine ilişkin belgeye göre belirlenir. Bu tür belge ibraz edilememesi veya ibraz edilen belgede kayıtlı kıymetin düşük bulunması halinde, eşyanın kıymeti gümrük idaresince belirlenir. Aynı maddenin birinci, ikinci ve üçüncü fıkralarında belirtilen eşya için Türkiye'deki giriş liman veya yerine kadar yapılan nakliye giderleri, eşyanın kıymetine ilave edilir***[36]***. Bakanlık, bu fıkranın uygulanmasına ilişkin usul ve esasları belirlemeye yetkilidir***[37]***.
 
@@ -33760,6 +34654,8 @@ c) Birinci fıkrada belirtilen kurumlara sadece onların çalışma ihtiyaçlar�
 d) Kamu kurum ve kuruluşları ile Bakanlar Kurulunca belirlenen insani yardım ve hayır kurumlarının getirecekleri ambulans, cenaze arabaları, yangın söndürme araçları ile kurtarma araçları.* (01.09.2016 tarihli, 29818 sayılı R.G. 2016/9117 **s.BKK** ile eklenmiştir)*
 
 (2) Temel ihtiyaç maddeleri deyimi, insanların en temel ihtiyaçlarını karşılamak için gerekli olan yiyecek, ilaç, giyecek, yatak malzemeleri ve benzeri eşya anlamına gelir.
+
+> 🔥 **Çıkmış:** GM 2025/S75
 
 (3) Bu maddenin uygulanmasında kahve ve çay ile ambulans, cenaze arabaları[40] ve diğer kurtarma araçları hariç olmak üzere motorlu araç için muafiyet uygulanmaz.
 
@@ -33923,6 +34819,8 @@ c) Sermaye malları ve diğer malzemeler deyimi, işletmenin faaliyetini devam e
 
 **MADDE 81**- (1) 80 inci maddede belirtilen muafiyet;
 
+> 🔥 **Çıkmış:** GM 2023/S36
+
 a) Mücbir sebep veya beklenmeyen haller saklı kalmak kaydıyla, Türkiye Gümrük Bölgesine nakletmek üzere yabancı ülkedeki faaliyetini sona erdirmeden önce en az oniki ay süreyle işletme tarafından fiilen kullanılmakta olan,
 
 b) Nakilden sonra da aynı amaçla kullanılacak olan,
@@ -34042,6 +34940,8 @@ d) Resmi tören veya anma törenleri ya da toplantıları,
 anlamına gelir.
 
 (3) Ancak, yabancı bir ülke eşyasının satılması amacıyla işyeri veya bunların eklentilerinde düzenlenen özel amaçlı sergiler bu kapsama dahil değildir.
+
+> 🔥 **Çıkmış:** GM 2026/S17
 
 (4) Avrupa Futbol Federasyonları Birliği (Union of European Football Associations- UEFA) tarafından ülkemizde düzenlenen uluslararası spor müsabakaları ve ilgili tüm etkinlikler için birinci fıkranın (d) bendi kapsamında muafen serbest dolaşıma giren eşya imha edilebilir, ücretsiz olarak dağıtılabilir ya da hayır amaçlı sembolik bedel karşılığında satılabilir. *(05.12.2025 / 33098 R.G. ** CK ile eklenmiştir)*
 
@@ -34173,6 +35073,8 @@ anlamına gelir.
 
 *Genelgeler*** **** ***Tasarruflu Yazılar*** **** **** **** **** **** **** **
 
+> 🔥 **Çıkmış:** GMY 2022/S84
+
 **MADDE 96**- (1) Motorlu ticari araçların ve özel konteynerlerin standart depolarında mevcut bulunan ve gümrük vergilerinden muaf olarak ithal edilecek yakıt miktarı;
 
 a) TIR çekicilerinde 550 litreyi,
@@ -34187,7 +35089,11 @@ aşamaz.
 
 (2) Frigorifik depolarla gümrük vergilerinden muaf olarak yurda girişine izin verilen yakıt miktarı ayrıca dikkate alınır ve araca tanınan miktardan fazla olamaz.
 
+> 🔥 **Çıkmış:** GM 2024/S7
+
 (3) Gümrük kapılarında standart depo fazlası olarak tespit edilen petrol ürünlerinden, ilgili petrol ürünü için litre başına 6/6/2002 tarihli ve 4760 sayılı Özel Tüketim Vergisi  uyarınca uygulanmakta olan özel tüketim vergisi  % 50 fazlası tutarındaki vergi, tek ve maktu vergi olarak tahsil edilir.
+
+> 🔥 **Çıkmış:** GM 2023/S37
 
 (4) 95 inci maddenin birinci fıkrasında bahsi geçen muafiyet, Avrupa Birliği ülkelerinden giriş yapanlar hariç olmak üzere, hususi ve ticari olarak kayıt ve tescil ettirilmiş yerli ve yabancı plakalı otomobil ile hususi olarak kayıt ve tescil ettirilmiş yerli ve yabancı plakalı minibüs ve kamyonetler için ayda en fazla dört defa kullandırılır. Bir ay içerisinde dört defadan fazla giriş yapan araçlardan her giriş için tüm depodan litre başına 4760 sayılı Özel Tüketim Vergisi Kanunu uyarınca uygulanmakta olan özel tüketim vergisi tutarındaki vergi, tek ve maktu vergi olarak tahsil edilir.* (08.03.2012 tarih ve 28227 sayılı R.G. 2012/2830 **s.BKK** ile değişik)****[48]***
 
@@ -34211,7 +35117,11 @@ b) Ulaştırma ve Altyapı Bakanlığınca yetkilendirilen hava aracı bakım ku
 
 (2) Yolcu ve yük taşımacılığı faaliyetlerinde bulunan hava yolu şirketleri tarafından bu faaliyetlerinde kullanılmak üzere serbest dolaşıma sokulan hava taşıtları, motorları ile bunların birinci fıkranın (a) bendi kapsamında yer almayan aksam ve parçalarına muafiyet tanınır.
 
+> 🔥 **Çıkmış:** GM 2026/S21
+
 (3) İkinci fıkra kapsamında muafiyet tanınacak hava taşıtlarının koltuk kapasitesinin yirmi ve üzeri olması gerekir.
+
+> ⚠️ **[19.11.2026 — Genelge 2026/12]:** **2014/17 sayılı Genelge mülga edildi**; 5 yeni BİLGE muafiyet kodu getirildi (`97DNZ`, `BK97A`, `BK97B`, `BK972`, `97AKS`). `97DNZ` ile `DENTV` birlikte kullanılamaz; denizcilik donatım/işletme malzemesi GTİP bazında listelendi; yolcu hava taşıtlarında en az 20 koltuk şartı korundu.
 
 (4) Birinci fıkra kapsamı eşyanın cins ve nevileri Ulaştırma, Denizcilik ve Haberleşme Bakanlığı ile müştereken belirlenir.
 
@@ -34365,6 +35275,8 @@ muafiyet tanınır.
 
 (4) İkinci fıkranın (b) bendinde yer alan vasıtaların gümrük vergilerinden muaf olarak ithaline izin verilebilmesi için malul ve sakat kişinin bu tür bir araca ihtiyacı bulunduğuna ilgili gümrük idaresince kanaat getirilmesi gerekir.
 
+> 🔥 **Çıkmış:** GMY 2024/S62
+
 (5) İkinci fıkranın (a) ve (b) bentlerinin uygulanmasında** **arazi taşıtları yararlandırılmaz.
 
 (6) Birinci fıkranın (b) bendinde yer alan muafiyetin uygulanmasında, 8703.10.18.00.00 GTİP'te yer alan akülü araçların özel tertibatlı olması gerekmez.* (08.04.2011 tarihli ve 27899 sayılı R.G. 2011/1546 **s.BKK** ile eklenmiştir)*
@@ -34417,6 +35329,8 @@ serbest dolaşıma sokulan eşya için gümrük vergileri aranmaz.
 
 (3) Muafen serbest dolaşıma sokulan eşyayı muafiyet koşullarını kaybeden veya başka amaçlarla kullanmayı talep eden kişi, kurum ve kuruluşların gümrük idaresine bildirimde bulunması zorunludur.
 
+> 🔥 **Çıkmış:** GM 2023/S38
+
 (4) Birinci fıkra hükmü;
 
 a) , 50, 53, 57 ve 80 inci maddede yer alan eşya için bir yıl,
@@ -34436,6 +35350,8 @@ b) Engelli kişinin vefatı halinde;
 2) Aracın varise intikali sonrasındaki satış ve devirlerde 107 nci maddenin birinci fıkrası uygulanmaz.
 
 3) Aracın, serbest dolaşıma girdiği tarihten itibaren beş yıl geçmeden varis tarafından engelli olmayan kişilere satılması veya devredilmesi durumunda gümrük vergileri tahsil edilir.
+
+> 🔥 **Çıkmış:** GM 2024/S80
 
 (6)  maddede belirtilen ambulans ve diğer kurtarma araçlarının, beyannamenin tescil tarihinden itibaren beş yıl geçmedikçe muafiyetten faydalanan başka bir kurum ve kuruluşa; on yıl geçmedikçe muafiyetten faydalanmayan kurum ve kuruluşlara gümrük vergileri tahsil edilmeden satışı, hibesi veya devri yapılamaz. On yıl sonrasında, söz konusu araçların satışı veya devrinde gümrük vergileri aranmaz.* (08.11.2013 **tarihli** **ve** 28815 **sayılı** R.G. **ile** 2013/5371 **s.BKK** **ile** **değişik**)****[64]***
 
@@ -34466,6 +35382,8 @@ b) Engelli kişinin vefatı halinde;
 *Genelgeler*** **
 
 **MADDE 111- **(1)** **Bu Kısım kapsamında;
+
+> 🔥 **Çıkmış:** GMY 2026/S84
 
 a) Mücbir sebep halleri;
 
@@ -34602,6 +35520,8 @@ b) Motorlu veya motorsuz özel nakil vasıtalarının, kişilerin adlarına kayd
 (4) Sürekli görevle yabancı bir ülkede bulunmakta iken, yine sürekli görevle başka bir yabancı ülkeye atanması nedeniyle yerleşim yerini Türkiye Gümrük Bölgesine kesin olarak nakledemeyen kamu görevlileri için bu bölüm hükümleri uygulanmaz.
 
 (5) Bu bölüm kapsamında belirtilen şartlar sağlanmış ve yabancı bir ülkede yeniden ikamet tesis edilmiş olsa dahi, muafen ithal edilen vasıtanın serbest dolaşıma giriş tarihinden itibaren beş yıl geçmedikçe, aynı kişilerin motorlu veya motorsuz özel nakil vasıtalarının muafen serbest dolaşıma girişine ilişkin talepleri kabul edilmez. Bu bölüm kapsamı motorlu veya motorsuz özel nakil vasıtalarına ilişkin gümrük işlemlerinde, kişinin kendisi ve aile ünitesindeki diğer kişiler tarafından söz konusu beş yıllık süre içinde, bu hakkın mükerrer olarak kullanılıp kullanılmadığı elektronik sistemler üzerinden tespit edilir.
+
+> 🔥 **Çıkmış:** GMY 2022/S83
 
 (6) Türk vatandaşlığından çıkma izni almak suretiyle yabancı bir ülke vatandaşlığını kazanan kişiler bu bölümde yer alan muafiyetten faydalanamazlar.
 
@@ -35056,6 +35976,8 @@ b) Birden fazla varis bulunması halinde Türkiye'de bulunan diğer mirasçılar
 **Aracın satış ve devrine ilişkin hükümler**
 
 **MADDE ****34 -** (1) Bu bölüm kapsamı özel tertibatlı aracın devredilmesi veya satılması halinde aşağıda yer alan hususlar dikkate alınır.
+
+> 🔥 **Çıkmış:** GM 2022/S64
 
 a) Engelli kişi tarafından, başka bir engelli kişiye herhangi bir süre kısıtı bulunmaksızın ve gümrük vergileri tahsil edilmeksizin aracın devri mümkündür.
 
@@ -35513,6 +36435,8 @@ c) T.C. kimlik numarası/Vergi kimlik numarası veya cep telefonu numarası bulu
 
 **MADDE 13-** (1) Basitleştirilmiş gümrük beyannamesi kapsamında ihraç edilmiş eşyanın tamamen veya kısmen geri gelmesi halinde 10 uncu maddenin yedinci fıkrasında bahsi geçen ağırlık ve kıymet sınırlamaları dâhilinde işlem yapılır.
 
+> 🔥 **Çıkmış:** GM 2026/S19
+
 (2) İhraç edildikten sonra geri gelen eşyanın gümrük vergilerinden muaf olarak serbest dolaşıma girebilmesi için ihracat nedeniyle yararlanılan hak ve menfaat varsa bunların iade edildiğini gösteren belgenin gümrük müdürlüğüne ibrazı gerekir. İhracat nedeniyle katma değer vergisi ve özel tüketim vergisi iadesinden veya istisnasından yararlanan eşyanın katma değer vergisi ve özel tüketim vergisi tahsil edilir.
 
 (3) Gönderinin yanlışlıkla Türkiye'ye gelmesi halinde yurt dışı edilmesine,  gereken gönderinin geldiği ülkeye gitmesine operatörün beyanı doğrultusunda izin verilir.
@@ -35593,6 +36517,8 @@ Kararın 126 ncı maddesi kapsamı eşyanın beyanı, basitleştirilmiş gümrü
 
 **1.Basitleştirilmiş Gümrük Beyanı (İthalat)**
 
+> 🔥 **Çıkmış:** GM 2023/S39
+
 **1.1. **Kararın  maddesinin birinci fıkrasının (a) bendinde yer alan posta veya hızlı kargo taşımacılığı yoluyla gelen aşağıdaki eşyanın serbest dolaşıma giriş beyanı basitleştirilmiş gümrük beyannamesi ile yapılır.
 
 **a) **Kıymeti 1500 Avro'yu geçmeyen kişisel kullanıma mahsus kitap veya benzeri basılı yayın.
@@ -35621,17 +36547,23 @@ Kararın 126 ncı maddesi kapsamı eşyanın beyanı, basitleştirilmiş gümrü
 
 **2. Detaylı Beyan ****( İthalat**** )**
 
+> 🔥 **Çıkmış:** GM 2022/S72
+
 **2.1. **Kararın  maddesinin birinci fıkrasının (b) bendinde yer alan posta veya hızlı kargo taşımacılığı yoluyla bir gerçek kişiye gelen, değeri *(…)****[4]*** 1500 Avro'yu aşmayan, ticari miktar ve mahiyet arz etmeyen eşyanın serbest dolaşıma giriş beyanı normal usulde detaylı beyan ile yapılır. * sayılı Genelge)*
 
 **2.2. **Eşyanın operatör tarafından beyanında BİLGE Sisteminde Detaylı Beyan modülünden "BS20" kodu seçilir.
 
 **2.3. **BİLGE sisteminde "BS20" kodu ile tescil edilecek gümrük beyannamesinde, operatör tarafından basitleştirilmiş gümrük beyannamesi programında kullanılmakta olan mevcut kullanıcı kodu ve şifre kullanılır.
 
+> 🔥 **Çıkmış:** GM 2022/S73
+
 **2.4. **Operatörden, Yükümlü Takip ve Kayıt Sistemine (YKTS) kayıt olma koşulu aranmaz.
 
 **2.5. **Eşyanın serbest dolaşıma giriş beyanında Kararın  maddesi uygulanmaz; gümrük ve dış ticaret mevzuatının genel hükümleri uyarınca vergileri ödenerek ve diğer yükümlülükler yerine getirilerek işlem yapılır.
 
 **3. Basitleştirilmiş Gümrük Beyanı (İhracat)**
+
+> 🔥 **Çıkmış:** GM 2026/S20
 
 **3.1. **Kararın 126 ncı maddesinin birinci fıkrasının (c) bendinde yer alan posta veya hızlı kargo taşımacılığı yoluyla gönderilen, miktarı brüt 600 kilogramı[5] ve değeri 30.000 Avro'yu***[6]*** geçmeyen eşyanın beyanı basitleştirilmiş gümrük beyannamesi ile yapılır. * sayılı Genelge)*
 
@@ -35656,6 +36588,8 @@ KNSY muafiyet kodu seçili basitleştirilmiş gümrük beyannamelerinde,
 Basitleştirilmiş gümrük beyannamesinde  yer alan muafiyet kodları kullanılır.
 
 **5. Yetkili Gümrük Müdürlükleri** * sayılı Genelge ile eklenmiştir)*
+
+> 🔥 **Çıkmış:** GM 2024/S82
 
 **a)** Hava yolu ile hızlı kargo taşımacılığına konu eşyanın gümrük işlemleri havalimanı gümrük müdürlüklerinden gerçekleştirilir. Kara yolu ile hızlı kargo taşımacılığına konu eşyanın gümrük işlemleri, İstanbul Havalimanı Gümrük Müdürlüğü, İstanbul Posta Gümrük Müdürlüğü, Atatürk Havalimanı Kargo Gümrük Müdürlüğü, Erenköy Gümrük Müdürlüğü, Sabiha Gökçen Havalimanı Gümrük Müdürlüğü, MuratbeyGümrük Müdürlüğü, Mersin Gümrük Müdürlüğü, Adana Gümrük Müdürlüğü, İskenderun Gümrük Müdürlüğü, Yalova Gümrük Müdürlüğü, Bursa Gümrük Müdürlüğü, İnegöl Gümrük Müdürlüğü, Kütahya Gümrük Müdürlüğü, Esenboğa Gümrük Müdürlüğü, Ankara TIR Gümrük Müdürlüğü, Trabzon Gümrük Müdürlüğü, Gaziantep Gümrük Müdürlüğü, Gaziantep Havalimanı Gümrük Müdürlüğü, Çorlu Havalimanı Gümrük Müdürlüğü ve Çerkezköy Gümrük Müdürlüğünden gerçekleştirilir.
 
@@ -35749,6 +36683,8 @@ Adına rapor ya da reçete düzenlenen kişi tarafından kullanılmak üzere tak
 
 **8. **Hayvansal ürünlerin posta veya hızlı kargo taşımacılığı yoluyla yurda girişine ilişkin işlemler, 01.02.2012 tarihli ve 28191 sayılı Resmi Gazete'de yayımlanan Hayvansal Ürünlerin Kişisel Sevkiyatlarının Ülkeye Girişine İlişkin Kurallar Hakkında  5 inci maddesi uyarınca yürütülür.
 
+> ⚠️ **[06.05.2026 / 33245 R.G. Güncelleme]:** 03.12.2011 tarihli eski Bitki Karantinası Yönetmeliği yerine **06.05.2026 / 33245 R.G.** tarihli yeni Bitki Karantinası Yönetmeliği yürürlüktedir.
+
 **9. **03.12.2011 tarihli ve 28131 sayılı Resmi Gazete'de yayımlanan Bitki Karantinası  14 üncü maddesi çerçevesinde, posta veya hızlı kargo taşımacılığı yoluyla gelen bitki veya bitkisel ürünlerin, söz konusu Yönetmelik hükümlerine göre kontrolü yapılarak ülkeye girişine izin verilir.
 
 **10. **7 ve 8 inci maddeler kapsamı dışında kalan gıda ürünlerinin kişisel kullanıma uygun miktarlarda posta veya hızlı kargo taşımacılığı yoluyla yurda girişine izin verilir. Operatör tarafından basitleştirilmiş gümrük beyannamesi ile beyan edilecek turistlerin tüketeceği özel gıda maddelerinin ilgili turizm kuruluşu tarafından belgelendirilmesi ve bunlar tarafından tüketileceğinin taahhüt edilmesi gerekmektedir.
@@ -35780,6 +36716,8 @@ Adına rapor ya da reçete düzenlenen kişi tarafından kullanılmak üzere tak
 Bilgi ve gereğini rica ederim.
 
 **Posta Gümrük İşlemleri**
+
+> 🔥 **Çıkmış:** GMY 2021/S59
 
 **MADDE 173-1**. Posta yoluyla Türkiye Gümrük Bölgesine gelen, Türkiye'den gönderilen veya Türkiye'ye iade edilen eşya, posta çantaları ve koliler gümrük idaresinin kontrolüne***[163]*** ve muayenesine tabidir.
 
@@ -35816,6 +36754,8 @@ Bilgi ve gereğini rica ederim.
 **MADDE ****455 -**** **(1) Posta kolileri gümrük işlemlerinin yapılacağı posta idarelerinde gümrüğe sıra numarası izleyen, ** **örneğe uygun liste ile beyan olunur.
 
 (2) Listelerde aşağıda yazılı hususlar gösterilir.
+
+> 🔥 **Çıkmış:** GMY 2021/S65
 
 a) Her yılbaşından itibaren teselsül ettirilen sıra numarası,
 
@@ -35875,6 +36815,8 @@ d) Kolinin geldiği yol.
 
 **MADDE ****461 -**** **(1) Gümrüklerce her türlü işlemi bitirilmiş olan kolilerin alıcılarından, alınması gereken ve gümrük idaresince tespit olunan vergiler, veznesi bulunduğu takdirde gümrük idaresi tarafından tahsil olunur ve karşılığında Vezne Alındısı verilir.
 
+> 🔥 **Çıkmış:** GM 2021/S28
+
 (2) Aynı zamanda, kolinin gümrükle ilişiği kalmadığına dair  yer alan bir Teslim Kağıdı da düzenlenir ve kolinin teslimini geciktiren durumlar olmuş ise, teslim kağıdında gecikme tarih ve sebepleri gösterilir.
 
 (3) Gümrük bulunmayan bir yer varışlı kolilerin tahakkuk ettirilen vergileri 462 nci madde hükmüne göre posta idaresince tahsil olunur.
@@ -35921,6 +36863,8 @@ d) Kolinin geldiği yol.
 
 **MADDE ****467 -**** **(1) Küçük koliler dahil olmak üzere listeleri verilen posta haberleşme gönderileri muayene ve tahakkuku yapacak olan muayene ile görevli memura havale edilir.
 
+> 🔥 **Çıkmış:** GM 2021/S56
+
 (2) Muayene ile görevli memur, yapacağı kontrol ve inceleme sonunda, ticari nitelikte gördüğü eşyayı kapsayan gönderileri ayırarak  uncu madde hükmü gereğince yazılı beyanda bulunmalarını sağlamak için ilgililerine posta idaresi aracılığı ile tebligat yaptırır.
 
 (3) Ticari nitelikte bulunmayan eşyanın işlemleri 459 uncu maddedeki esaslara göre tamamlanır.
@@ -35933,6 +36877,8 @@ d) Kolinin geldiği yol.
 
 **Posta eşyasının başka bir gümrük idaresine sevk edilmesi**
 
+> 🔥 **Çıkmış:** GMY 2021/S67
+
 **MADDE ****468 -**** **(1) Mektup postası dışında kalan eşyanın başka bir gümrük idaresine sevk edilmek istenilmesi halinde, eşya transit rejimi hükümleri çerçevesinde sevk edilir. Bu durumda, her araç için ayrı bir transit beyannamesi düzenlenir. Posta çuvalları mühürlü ise ayrıca taşıt aracı mühürlenmez.
 
 (2) Söz konusu eşyanın aynı il içerisindeki havalimanından Posta İşleme Merkezine Posta Teslim Bordrosu (CN-38 veya CN-41) ile posta idaresinin sorumluluğu altında sevk edilmesi mümkündür.
@@ -35941,7 +36887,11 @@ d) Kolinin geldiği yol.
 
 *Tasarruflu Yazılar *
 
+> 🔥 **Çıkmış:** GM 2021/S70
+
 **MADDE ****469 -**** **(1) Yurt dışından gelen koliler ve posta haberleşme gönderilerinin konulduğu yerler, Kanunun  üncü maddesine göre genel antrepo sayılır ve bu yerler posta idaresinin sorumluluğu ve gümrük idaresinin gözetim ve kontrolü altında bulunur.
+
+> 🔥 **Çıkmış:** GM 2021/S69
 
 (2) Posta yolu ile yurt dışına gönderilecek ticari eşya, gümrüğün gözetimi ve posta idaresinin sorumluluğu altındaki genel antrepolara** **konulur. Eşya, buralarda antrepo beyannamesinin tescil tarihinden itibaren bir** **ay bekletilebilir. Bu sürenin geçmesi üzerine  maddeye göre işlem yapılır.
 
@@ -35989,7 +36939,11 @@ d) Kolinin geldiği yol.
 
 **MADDE 172-** *(01.07.2003 tarihli, 25155 sayılı R.G. ile yayımlanan 4910 sayılı Kanun ile değişik)****[161]***
 
+> 🔥 **Çıkmış:** GMY 2024/S44
+
 Türkiye ile komşu ülkeler arasında coğrafi durum ve bölge ihtiyaçları göz önünde bulundurularak yapılacak sınır ticaretinin kapsamını belirlemeye, sınır ticareti yapılacak sınır ticaret merkezlerinin kurulmasına ve buralardan yapılacak ihracat ve ithalatın usul ve esaslarını belirlemeye veya sınır ticareti yoluyla serbest dolaşıma girecek eşyadan alınacak vergileri göstermek üzere ilgili kanunlarda belirtilen azami hadleri geçmemek şartıyla tek ve maktu bir tarife uygulamaya Cumhurbaşkanı***[162]*** yetkilidir.
+
+> 🔥 **Çıkmış:** GM 2021/S75
 
 Sınır ticaret merkezleri, gümrük işlemlerinin yürütülmesinde Türkiye Cumhuriyeti Gümrük Bölgesi dışında addedilir.
 
@@ -36022,6 +36976,8 @@ Ekli "Sınır Ticaretinin Düzenlenmesine İlişkin Karar"ın yürürlüğe konu
 **Amaç, Kapsam, Dayanak, Tanımlar**
 
 **Amaç**
+
+> 🔥 **Çıkmış:** GM 2026/S9
 
 **MADDE 1-** (1) Bu Kararın amacı; ülkemizin Doğu ve Güneydoğu Anadolu coğrafi bölgelerine kara sınırı bulunan komşu ülkeler ile sınır ticareti kapsamında yapılacak ihracat ve ithalata ilişkin kuralların belirlenmesidir.
 
@@ -36092,6 +37048,8 @@ h) Tacir: 13/1/2011 tarihli ve 6102  Türk Ticaret Kanununun 12 nci maddesinde d
 **İthalat Uygunluk Belgesi**
 
 **MADDE 8-** (1) Sınır Ticareti Belgesini haiz esnaf ve tacir ile mağaza kiralayanlar tarafından İthalat Uygunluk Belgesine ilişkin başvurular İl Ticaret Odası veya İl Ticaret ve Sanayi Odasına yapılır.
+
+> 🔥 **Çıkmış:** GM 2022/S30
 
 (2) Başvuruları İl Değerlendirme Komisyonu tarafından uygun görülenler adına her bir ürün için ayrı bir İthalat Uygunluk Belgesi, İl Ticaret Odası veya İl Ticaret ve Sanayi Odasınca düzenlenir.
 
@@ -36191,6 +37149,8 @@ Belgesinin tarih ve sayısı da kaydedilir.
 (2) İlgili Valilikler, teklifleri ile birlikte açılması talep edilen Sınır Ticaret Merkezine ilişkin ekonomik, ticari ve sosyal gerekçeleri içeren ihtiyaç analizi çalışmalarını Bakanlığa iletir.
 
 (3) Gümrük idarelerinin sınır ticaretine yetkilendirilmesi ya da bu yetkilerinin kaldırılması veya yeni Sınır Ticaret Merkezinin kurulması ya da mevcut Sınır Ticaret Merkezinin kapatılmasına ilişkin talepler üzerine veya mevcut Sınır Ticaret Merkezinin kapatılması ya da sınır ticaretine yetkili gümrük kapısının bu yetkisinin kaldırılması için resen Bakanlıkça birinci fıkrada yer alan Başkanlık ve Bakanlıkların görüşleri alınır. Bunların tümünün görüşlerinin ilgili gümrük kapısının sınır ticaretine yetkilendirilmesi ya da bu yetkisinin kaldırılması veya yeni Sınır Ticaret Merkezi kurulması ya da mevcut Sınır Ticaret Merkezinin kapatılması yönünde olması halinde, bu hususlar Cumhurbaşkanına sunulur.
+
+> 🔥 **Çıkmış:** GM 2023/S31
 
 (4) Sınır Ticaret Merkezinin teknik ve fiziki alt yapısının yetersiz hale gelmesi, çevre güvenliğinin sağlanamaması, giriş ve çıkışlarının denetim altına alınamaması gibi durumlarda, Bakanlıkça resen veya birinci fıkrada belirtilen Başkanlık ve Bakanlıkların en az birinin teklifi üzerine, söz konusu Başkanlık ve Bakanlıklara bildirilmesi suretiyle, belirtilen eksiklikler giderilinceye kadar Sınır Ticaret Merkezinin faaliyetine Bakanlıkça geçici bir süre ara verilebilir. Bu süre altı ayı geçemez. Bakanlık, verilen süre içerisinde eksikliklerin giderildiğinin tespiti halinde ilgili Sınır Ticaret Merkezinin faaliyetine devam etmesi yönünde karar alır ve mezkûr Başkanlık ve Bakanlıklara gerekli bildirimi yapar. Ancak, verilen süre içerisinde eksikliklerin giderilememesi halinde, eksiklikler giderilinceye kadar Sınır Ticaret Merkezinin tekrar faaliyete geçmesine Bakanlıkça izin verilmez. Bakanlık, Sınır Ticaret Merkezlerinin faaliyetlerine ara verilmesine ya da devam ettirilmesine ilişkin kararlarını anılan Başkanlık ve Bakanlıklara bildirir.
 
@@ -36702,6 +37662,8 @@ esas alınır.
 
 **2. **Antrepolarda bulunan ve henüz serbest dolaşıma girmemiş olan yakıt ve yağlar ile kumanyalar, transit hükümlerine göre 1 inci fıkrada belirtilen taşıtlara ve kaçakçılıkla mücadele eden birimlerin kaçakçılıkla mücadele amacıyla kullandıkları deniz taşıtlarına***[166]*** verilir.
 
+> 🔥 **Çıkmış:** GMY 2025/S51
+
 Serbest dolaşımda bulunan yakıt ve yağlar ile kumanyaların dış sefere çıkan gemi, bot ve diğer deniz taşıtları ile hava gemilerine verilmesi ihracat hükmündedir.
 
 **Yakıt ve Kumanyalara İlişkin Gümrük İşlemleri**
@@ -36709,6 +37671,8 @@ Serbest dolaşımda bulunan yakıt ve yağlar ile kumanyaların dış sefere ç�
 *Genelgeler*** **** **** **** **** **** **** ***Tasarruflu Yazılar* ** **
 
 **Deniz ve hava taşıtlarına yakıt ve kumanya verilmesi**
+
+> 🔥 **Çıkmış:** GMY 2026/S47
 
 **MADDE ****476 -**** **(1)** **Geçici depolama yeri veya antrepoda bulunan ve henüz serbest dolaşıma girmemiş olan yakıt ve yağlar ile mürettebat ve yolcuların yiyecek, içecek, sigara ve alkollü içkiler de dahil olmak üzere kumanyaları transit rejimi hükümlerine göre deniz ve hava taşıtlarına verilir. Kaçakçılıkla mücadele eden birimlere bu kapsamda yakıt ve yağ verilir.
 
@@ -36729,6 +37693,8 @@ Serbest dolaşımda bulunan yakıt ve yağlar ile kumanyaların dış sefere ç�
 *Genelgeler*
 
 **MADDE ****478 -**** **(1)** **Basitleştirilmiş usul ile gerçekleştirilen işlemler hariç olmak üzere bunker veya liman bayilerinin gümrük idaresine doğrudan başvurarak, gemiye verilecek yağ ve yakıta ilişkin beyanname tescil ettirebilmeleri için bu firmaların;
+
+> 🔥 **Çıkmış:** GMY 2021/S69
 
 a) Anonim veya limited şirket olması,
 
@@ -36752,6 +37718,8 @@ gerekir.
 
 (2) Birinci fıkrada bahsi geçen listede,
 
+> 🔥 **Çıkmış:** GM 2021/S26
+
 a) Yabancı limanlardan alınmış olan kumanyanın cins ve miktarı ile sefer sırasında tüketilen miktarı,
 
 b) Evvelce Türkiye'de, serbest dolaşımda olan maddelerden veya geçici depolama yerleri ve antrepolardan tedarik edilen yakıt ve kumanyaların cins ve miktarı ve bunlar için evvelce verilmiş olan transit veya ihracat beyannamelerinin numara ve tarihi, gümrük idaresi ve sefer sırasında tüketilen miktarları,
@@ -36764,6 +37732,8 @@ yer alır.
 
 *Tasarruflu Yazılar*
 
+> 🔥 **Çıkmış:** GMY 2021/S70
+
 **MADDE ****481 -**** **(1)** **Kabotaja girecek gemilerin yabancı limanlardan aldıkları yakıtların miktarı gemilerin seyir jurnallerinde ve devriçark defterinde gösterildiğinden seyir jurnaline göre alınan miktar ile, seyir jurnali ve devriçark defterine göre sarf edilen miktar arasındaki fark bulunarak vergiye esas tutulacak miktar tespit olunur.
 
 **Seferin devamı sayılabilecek haller**
@@ -36772,7 +37742,11 @@ yer alır.
 
 **MADDE ****482 -**** **(1)** **Türkiye Gümrük Bölgesi dışına sefer yapan gemilerden düzenli seferli olanlarının, yabancı ülkelere yaptıkları seferden son Türk limanına dönerek, tekrar dış sefere çıkmaları halinde, bu limandaki üç aya kadar olan bekleme süreleri yabancı ülkelere yapılan seferin devamı sayılır.
 
+> 🔥🔥 **Çıkmış:** GM 2023/S28 · GM 2025/S56 · GMY 2026/S45
+
 (2) Yurt dışı seferden dönen gemilerin Türk limanlarında yüklerinin tamamını boşalttıktan sonra diğer Türk limanlarına ihraç yükünü almak üzere boş veya kısmen ihraç yükü alarak hareket etmeleri hali de dış seferin devamı sayılır.
+
+> 🔥 **Çıkmış:** GM 2021/S25
 
 (3) Dış seferden dönen gemilerin Türkiye'ye ilk giriş limanında yurt dışından ya da yurt içinde antrepolardan almış oldukları transit akaryakıt ve kumanyaları tespit edilir. Üç aylık süre içerisinde Türk limanları arasında sefer yapılması halinde tüketilen akaryakıt uğradığı en son Türk limanında vergilendirilir.
 
@@ -36799,6 +37773,8 @@ c)  maddesinin dördüncü fıkrasında belirtilen eşya,
 d)  maddesinin beşinci fıkrasına göre tahlilden arta kalan ve ilgilisi tarafından bir ay içerisinde alınmayan numunelik eşya,
 
 e) 70 inci maddesinin birinci fıkrasına göre beyannamesi tescil edilen ve süresi içinde işlemleri tamamlanmayan eşya,
+
+> 🔥 **Çıkmış:** GMY 2021/S63
 
 f)  maddesinin ikinci fıkrasına göre antrepoda bulunan eşya için gümrükçe onaylanmış bir işlem veya kullanım tayin edilmesine ilişkin beyannamenin tescilinden sonra otuz gün içinde işlemleri bitirilmeyen eşya,
 
@@ -36828,6 +37804,8 @@ b) El konulan eşyanın mahkemesince sahibine iadesine karar verilmesi halinde, 
 
 **3.** Tasfiye edilmesine karar verilen eşyanın bulunmaması halinde, ithal eşyası için CIF, ihraç eşyası için FOB kıymeti ile bunlara ilişkin gümrük vergileri tutarları tahsil edilir.* (11.04.2013 tarihli, 28615 sayılı R.G. 6455 s.k. ile eklenmiştir.)*
 
+> 🔥 **Çıkmış:** GM 2021/S29
+
 **4.*****[170]*** Yukarıdaki fıkralara göre tasfiyelik hale gelen eşyanın tespit ve tahakkuk belgeleri otuz gün içinde tasfiye idaresine intikal ettirilir. Tasfiye idaresi, tasfiyeye konu eşyayı otuz gün içinde teslim almakla mükelleftir.
 
 *Yönetmelik Maddeleri* **, ****, ****, ****,** **, ****, ****, ****, ****, ****,**
@@ -36837,6 +37815,8 @@ b) El konulan eşyanın mahkemesince sahibine iadesine karar verilmesi halinde, 
 *... Elkonulan Eşya ve Alıkonulan Taşıtlara İlişkin Uyg.** Tasfiye Genel Tebliği (Elektronik İhale) *
 
 ---------------------------------------------------------------------------------------------------------
+
+> 🔥🔥 **Çıkmış:** GMY 2021/S56 · GMY 2024/S96
 
 **MADDE 178-**177 nci maddede belirtilen eşya;
 
@@ -36862,6 +37842,8 @@ Tasfiyeye ilişkin usul ve esaslar *(…)****[171]*** ***[172]*** belirlenir.* (
 
 ----------------------------------------------------------------------------------------------------------
 
+> 🔥 **Çıkmış:** GMY 2021/S60
+
 **MADDE 179-** *(07.07.2009/27281 R.G. 5911 s.k. ile değişik)****[173]*** **1.** 178 inci maddenin (a) bendine göre ihaleye çıkarılacak, (c) bendine göre perakende satılacak eşyanın, ihale ilanının yayımlandığı veya perakende satış kararının alındığı tarihe kadar, gümrük idaresine başvurularak bir gümrük rejimine tabi tutulması veya gümrük bölgesi dışına yeniden ihracı istenebilir.
 
 İthali yasak veya kısıtlamaya tabi olması nedeniyle 178 inci maddenin (b) bendine göre yeniden ihraç amaçlı satış suretiyle tasfiyesi yapılacak eşyanın, ihale ilanının yayımlandığı veya perakende satış kararının alındığı tarihe kadar gümrük idaresine başvurularak gümrük bölgesi dışına yeniden ihracı istenebilir.
@@ -36875,6 +37857,8 @@ Ancak, yukarıdaki taleplerin kabulü, söz konusu eşyaya ait varsa cezalar ile
 *Tasarruflu Yazılar*** **** **** **** **
 
 ---------------------------------------------------------------------------------------------------------
+
+> 🔥 **Çıkmış:** GM 2021/S51
 
 **MADDE 180-** *(07.07.2009/27281 R.G. 5911 s.k. ile değişik)****[176]*** **1.** 177 nci maddenin  fıkrasının (b), (e), (f), (g) ve (k) bentlerinde ve ikinci fıkrasının (b) bendinde belirtilen eşyanın satış bedelinden sırasıyla;
 
@@ -36890,7 +37874,11 @@ ayrılarak hak sahiplerine dağıtılır. Bu bedellerin dağıtımından sonra a
 
 **2.**  maddenin ikinci fıkrasında belirtilen ve satış suretiyle tasfiye edilen eşya ve taşıtların satış bedelleri, Kaçakçılıkla Mücadele Kanununun  maddesinin ikinci fıkrasında belirtilen taşıtlar için taşıtın muhafazası ve satışı için gerekli olan bütün giderler düşüldükten sonra, aynı Kanunun  maddesindeki eşya ve taşıtlarda ise tamamı sahipleri adına emanet hesabına alınır. Bu tutarlar, eşya ile ilgili dava sonucunda iade kararı verilmesi halinde sahibine ödenir. Eşyanın sahibine iade edilmesine karar verilmesi halinde tasfiye edilen eşyanın gümrük vergileri iade edilmez, müsadere kararı verilmesi halinde satış bedeli Gümrük ve Ticaret Bakanlığı döner sermaye işletmesine irat kaydedilir.* (11.04.2013 tarihli, 28615 sayılı R.G. 6455 s.k. ile son cümle değişik)****[178]***
 
+> 🔥 **Çıkmış:** GMY 2021/S34
+
 **3.** Tasfiye edilen eşya ve taşıtın satış bedelinden alınacak gümrük vergileri, eşya için gümrük beyannamesi verilmiş ise beyannamenin tescil edildiği tarihte, kaçak eşya için kaçak eşya tespit tutanağının düzenlendiği tarihte, söz konusu tarihler bilinmiyorsa tespit ve tahakkuk belgesinin düzenlendiği tarihteki vergi oranlarına göre belirlenir.* (11.04.2013 tarihli, 28615 sayılı R.G. 6455 s.k. ile değişik)****[179]***
+
+> 🔥 **Çıkmış:** GMY 2021/S62
 
 **4.** Üzerlerinde satılamaz, devredilemez, haciz, rehin, ipotek gibi şerhler bulunan taşıtların tasfiyesinde, bu şerhler ayrıca bir işleme gerek olmaksızın, tasfiye kararı alındığı tarihten itibaren kalkmış sayılarak varsa tescil kayıtları buna göre düzeltilir ve tasfiyesi tamamlanarak birinci ve ikinci fıkra hükümleri çerçevesinde kalan para emanete alınır. Dava sonucunda taşıtın sahibine iadesine karar verilmesi halinde, şerhlere konu bedel ilgilisine ödendikten sonra kalan tutar ikinci fıkra hükmü uyarınca sahibine ödenir.* (11.04.2013 tarihli, 28615 sayılı R.G. 6455 s.k. ile eklenmiştir)*
 
@@ -38004,6 +38992,8 @@ Gümrük vergilerinden sorumludurlar.
 
 ---------------------------------------------------------------------------------------------------------
 
+> 🔥 **Çıkmış:** GMY 2023/S88
+
 **MADDE 183- 1. **Gümrük gözetimi altındaki** **ithalat vergilerine tabi eşyanın, kanuna aykırı olarak gümrük gözetimi dışına çıkarılması halinde gümrük yükümlülüğü doğar.
 
 **2. **Gümrük yükümlülüğü, eşyanın gümrük gözetiminden çıkarıldığı tarihte başlar.***[181]***
@@ -38058,6 +39048,8 @@ Eşyanın kaybolması ve bu kaybın kanıtlanamaması halinde, eşya serbest bö
 
 **3.** Yükümlü, eşyayı tüketen veya kullanan, buna iştirak eden ve tüketimin veya kullanımın bu Kanuna aykırı olduğunu bilen veya normal olarak bilmesi gereken kişilerdir.
 
+> 🔥 **Çıkmış:** GM 2021/S80
+
 Gümrük idarelerinin kaybolan eşyayı serbest bölgede tüketilmiş veya kullanılmış saydığı ve bu fıkranın uygulanmasına imkan bulunmadığı hallerde, eşyanın gümrük idarelerince bilinen en son kullanıcısı, gümrük vergilerini ödemekle yükümlü kişidir.
 
 *Yönetmelik Maddeleri*
@@ -38078,6 +39070,8 @@ Doğan yükümlülüklerini yerine getirememesinin eşyanın tahrip olmasının 
 
 Eşyanın tekrar yerine konulamaz şekilde kaybı, bunun kullanılamaz hale gelmiş olmasını ifade eder.*(..)****[184]***
 
+> 🔥 **Çıkmış:** GM 2021/S38
+
 **2. **Nihai kullanımı nedeniyle indirimli veya sıfır ithalat vergi oranından yararlanarak serbest dolaşıma giren eşyanın, gümrük idarelerinin izni ile ihraç veya yeniden ihraç edilmesi halinde de ithalat nedeni ile bir gümrük yükümlülüğü doğmuş sayılmaz.
 
 *Yönetmelik Maddeleri* **, ***Anayasa Mahkemesi*** **
@@ -38093,6 +39087,8 @@ Eşyanın tekrar yerine konulamaz şekilde kaybı, bunun kullanılamaz hale gelm
 *Yönetmelik Maddeleri ***,**
 
 ---------------------------------------------------------------------------------------------------------
+
+> 🔥 **Çıkmış:** GMY 2022/S29
 
 **MADDE 188-1.** İhracat vergilerine tabi eşyanın bir gümrük beyannamesi kapsamında Türkiye Gümrük Bölgesi dışına ihraç edilmesi halinde, gümrük yükümlülüğü doğar.
 
@@ -38144,6 +39140,8 @@ b) Tercihli tarife veya muafiyetin uygulanması için gerekli olan diğer şartl
 
 ---------------------------------------------------------------------------------------------------------
 
+> 🔥 **Çıkmış:** GMY 2022/S87
+
 **MADDE 192-** Aynı gümrük vergilerinin ödenmesinden birden çok yükümlünün sorumlu olduğu hallerde, bunlar söz konusu vergilerin ödenmesinden müştereken ve müteselsilen sorumludurlar.
 
 *Danıştay Kararları *** **
@@ -38156,6 +39154,8 @@ b) Tercihli tarife veya muafiyetin uygulanması için gerekli olan diğer şartl
 
 Ancak, gümrük idarelerinin elde ettikleri bilgilerin gümrük yükümlülüğünün daha önceki bir tarihte başladığını tespit etmelerine imkân vermesi halinde, eşyanın ithalat veya ihracat vergileri tutarı, elde edilen bilgilere göre söz konusu yükümlülüğün başladığının anlaşıldığı en eski tarihteki vergi oranları ve diğer vergilendirme unsurlarına dayanılarak tespit edilir.* (07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[192]***
 
+> 🔥🔥 **Çıkmış:** GMY 2021/S78 · GMY 2022/S54
+
 **3.** Beyan sahibinin hatalı beyanı sonucu hiç alınmadığı veya noksan alındığı tespit edilen gümrük vergilerine, gümrük yükümlülüğünün başladığı tarih ile vergilerin kesinleştiği tarih arasındaki süre için  sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun  maddesine göre tespit edilen gecikme zammı** **oranında  uygulanır. Gümrük vergilerinin kesinleşmesinden önce ödenmek istenmesi durumunda faiz, ödeme tarihine kadar hesaplanarak vergiler ile birlikte tahsil edilir.*(**07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[193]***
 
 *Yönetmelik Maddeleri*  *Danıştay Kararları *
@@ -38164,11 +39164,15 @@ Ancak, gümrük idarelerinin elde ettikleri bilgilerin gümrük yükümlülüğ�
 
 ---------------------------------------------------------------------------------------------------------
 
+> 🔥🔥 **Çıkmış:** GMY 2021/S89 · GMY 2022/S46
+
 **MADDE 194****-1.** Türkiye'nin taraf olduğu anlaşma hükümlerine göre dahilde işleme rejimi altında elde edilen Türk menşeli eşyanın anlaşmalara taraf ülkelere ithalinde, tercihli tarife uygulamasından yararlanmasının, bunların bünyelerine giren serbest dolaşımda olmayan eşyanın ithalat vergilerinin ödenmesi ve buna ilişkin belgelerin onaylanması koşuluna bağlı olması halinde, ithalata ilişkin bir gümrük yükümlülüğü doğar. Ancak, geri ödeme sisteminden yararlanan eşya için bu fıkra uyarınca gümrük yükümlüğü doğmaz ve bu durumda ödenmiş ithalat vergileri geri verilmez.* (07.07.2009/27281 R.G. 5911 **s.k**. ile son cümle eklenmiştir)*
 
 **2.** Bu halde gümrük yükümlülüğü, söz konusu eşyanın ihracına ilişkin gümrük beyannamesinin gümrük idaresi tarafından tescil edildiği tarihte başlar.
 
 **3.** Dâhilde işleme rejimine tabi tutulan serbest dolaşımda bulunmayan eşyaya ilişkin ithalat vergileri, ihracata ilişkin beyannamenin tescili tarihindeki vergi oranı ve diğer vergilendirme unsurlarına göre hesaplanır. Ancak, izin kapsamında önceden ihracat işleminden sonra ithalat yapılması durumunda, bu vergi önceden ihracata ilişkin gümrük beyannamesinin tescil tarihindeki vergi oranı ve diğer vergilendirme unsurlarına göre hesaplanarak, önceden ihracata tekabül eden ithalatın yapılması esnasında ödenir.* (07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[194]***
+
+> 🔥 **Çıkmış:** GM 2021/S32
 
 **4.** Birinci fıkra uyarınca doğan gümrük yükümlülüğü kapsamında ödenmesi gereken ithalat vergilerinin ihracat beyannamesi konusu eşyanın Türkiye Gümrük Bölgesi dışına çıktığı tarihe kadar ödenmesi zorunludur. Bu tarihten sonra ödenen ithalat vergileri için ayrıca bu tarih itibarıyla  sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 51 inci maddesi hükümlerine göre tespit edilen gecikme zammı uygulanır.* (07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[195]***
 
@@ -38234,6 +39238,8 @@ kanıtlanır.
 
 **Gümrük Yükümlülüğünün Sona Ermesi**
 
+> 🔥🔥 **Çıkmış:** GMY 2022/S34 · GMY 2023/S68
+
 **MADDE 208-**  sayılı Amme Alacaklarının Tahsil Usulü Hakkındaki Kanun hükümleri saklı kalmak üzere, gümrük yükümlülüğü;
 
 a) Vergilerin ödenmesi,
@@ -38255,6 +39261,8 @@ Hallerinde sona erer.
 <!-- ===== KONU 45: 45-tebliğ ===== -->
 
 ## 45. 45-tebliğ
+
+> 🔥 **Çıkmış:** GMY 2023/S44
 
 **MADDE 195-1.** Gümrük idaresi tarafından gerekli bilgiler kullanılarak tahakkuk ettirilen gümrük vergileri, Gümrük Vergileri Tahakkukunu İzleme Defterine veya bilgisayara kaydedilir. Bilgisayara kayıt halinde, bilgisayar çıktıları Gümrük Vergileri Tahakkukunu İzleme Defteri yerine geçer.
 
@@ -38282,9 +39290,15 @@ Hallerde, hesaplanan vergiler Gümrük Vergileri Tahakkukunu İzleme Defterine k
 
 **MADDE 197- l.** Gümrük vergileri, tahakkukundan hemen sonra *(..)*[198] yükümlüye tebliğ edilir.
 
+> 🔥🔥🔥 **Çıkmış:** GM 2021/S83 · GM 2024/S23 · GMY 2023/S70 · GMY 2024/S79 · GMY 2025/S90
+
 **2. **Yapılan denetlemeler sonucunda hiç alınmadığı veya noksan alındığı belirlenen veya 1 inci fıkrada belirtilen şekilde tebliğ edilemeyen gümrük vergilerine ilişkin tebligat, gümrük yükümlülüğünün doğduğu tarihten itibaren **üç yıl** içinde yapılır. Şu kadar ki, gümrük yükümlülüğünün doğduğu olayla ilgili olarak dava açılması zaman aşımını durdurur.
 
+> 🔥 **Çıkmış:** GMY 2024/S80
+
 **3. **Yükümlü tarafından gümrük beyannamesinde gösterilen vergi tutarı ile gümrük idaresince hesaplanan vergi tutarının eşit olması halinde, gümrük idarelerinin eşyayı teslim etmesi, gümrük vergilerinin yükümlüye tebliği yerine geçer.
+
+> 🔥 **Çıkmış:** GMY 2021/S79
 
 **4. **Gümrük vergileri alacakları, ceza uygulamasını gerektiren bir fiile ilişkin olması ve zaman aşımı daha uzun bulunan bu fiil nedeniyle ceza davası açılmış olmak kaydıyla[199], bu alacaklar Türk Ceza Kanunundaki  ve  zamanaşımı süreleri içerisinde kovuşturulup tahsil edilir.
 
@@ -38296,7 +39310,11 @@ Hallerde, hesaplanan vergiler Gümrük Vergileri Tahakkukunu İzleme Defterine k
 
 ---------------------------------------------------------------------------------------------------------
 
+> 🔥🔥🔥 **Çıkmış:** GM 2025/S95 · GM 2026/S51 · GMY 2021/S81 · GMY 2022/S88 · GMY 2024/S81 · GMY 2025/S91
+
 **MADDE 198-** *(07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)*[200] **1.**  madde hükümleri saklı kalmak kaydıyla, yapılan kontrol ve denetlemeler sonucunda hiç alınmadığı veya noksan alındığı belirlenen gümrük vergileri ile işlemleri daha sonra yapılmak üzere teslim edilen eşyaya ilişkin gümrük vergilerinin, yükümlüye tebliğ edildiği tarihten itibaren **onbeş**** gün** içinde ödenmesi zorunludur. Ödeme süresinin bitmesinden önce ilgilinin yazılı istemde bulunması ve teminat alınması şartıyla ödeme süresi otuz gün daha uzatılabilir. Süre uzatımı beyanname kapsamı eşyanın her bir kalemi için ayrı ayrı da yapılabilir. Uzatılan süre için  sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 48 inci maddesine göre tecil  alınır.
+
+> 🔥 **Çıkmış:** GM 2023/S41
 
 **2.** Tebliğ edilen gümrük vergilerine karşı  madde çerçevesinde gümrük idareleri nezdinde itiraz edilmesi ödeme süresini keser. Ödeme süresi idarenin ya da yargı mercii kararının tebliğ edildiği tarihten itibaren yeniden başlar.
 
@@ -38312,6 +39330,8 @@ Hallerde, hesaplanan vergiler Gümrük Vergileri Tahakkukunu İzleme Defterine k
 
 **MADDE 199-** Basitleştirilmiş usule göre tescil edilen bir beyannamede eksik bulunan bilgi veya belgenin tamamlanması için gümrük idaresi tarafından verilen süre içinde bu eksikliklerin tamamlanmaması halinde, söz konusu beyanname kapsamı eşyanın ödenmesi gereken vergileri ertelenmez.
 
+> 🔥 **Çıkmış:** GMY 2026/S75
+
 **MADDE 200****- 1.** Gümrük vergileri Türk Lirası olarak ödenir. Bu ödeme sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunda öngörülen usullere göre yapılır.
 
 **2. **Gümrük vergileri, yetki verilen bankalar aracılığıyla da tahsil edilebilir.
@@ -38319,6 +39339,8 @@ Hallerde, hesaplanan vergiler Gümrük Vergileri Tahakkukunu İzleme Defterine k
 *GGT (Tahsilat İşlemleri) ** Genelgeler *
 
 ---------------------------------------------------------------------------------------------------------
+
+> 🔥 **Çıkmış:** GMY 2023/S61
 
 **MADDE 201-** Süresi içinde ödenmeyen kesinleşmiş gümrük vergileri hakkında  sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri uygulanır.
 
@@ -38341,6 +39363,8 @@ Hallerde, hesaplanan vergiler Gümrük Vergileri Tahakkukunu İzleme Defterine k
 (2) Kanunun  maddesinin ikinci fıkrası uyarınca istenen gümrük vergileri ve gümrük vergileri alacağına bağlı idari para cezaları yükümlüsüne tek bir karar ile tebliğ edilir ve aynı anda ilgili programa kaydedilir.
 
 (3) Konusu ve yükümlüsü ile gümrük idaresinin aynı olması, aralarında maddi veya hukuki yönden bağlılık bulunması şartıyla; birden fazla işleme veya beyannameye ilişkin gümrük vergileri ve para cezalarına tek tahakkuk ve ceza kararı düzenlenebilir.
+
+> 🔥 **Çıkmış:** GMY 2026/S81
 
 (4) Gümrük vergileri alacağına bağlı idari para cezalarının zamanaşımı, bu idari para cezalarına ilişkin gümrük vergilerinin zamanaşımına tabidir.
 
@@ -38418,6 +39442,8 @@ ifade eder.
 
 **MADDE ****6 -**** **(1) Gümrük Kanununun  maddesinin ikinci fıkrası hükmü doğrultusunda dolaylı temsilcinin, beyanda kullanılan verilerin yanlış olduğunu bildiği veya mesleği icabı ve mutat olarak bilmesi gerektiği durumların tespitinde;
 
+> 🔥 **Çıkmış:** GM 2021/S33
+
 a) Gümrük beyannamelerinin beyanın hazırlanmasına esas alınan belge ve bilgilere uygun olmaması,
 
 b) Gümrük beyannamesi eki belgeler arasında çelişki bulunması halinde gümrük müşavirinin elindeki imkânlarla bu hususu araştırmamış olması,
@@ -38433,6 +39459,8 @@ e) Vergi kaybına neden olan işleme ilişkin olarak, sorumlulukları Gümrük K
 hallerinin varlığı araştırılır. Bu hallerden herhangi biri mevcut ise dolaylı temsile yetkili kişiler müştereken ve müteselsilen sorumludur.
 
 (2) Dolaylı temsile yetkili kişilerin sorumluluğunun tespit edildiği durumlarda, ek tahakkuka ilişkin olarak alınan kararlarda yapılan tespitler ispatlayıcı belgelerle birlikte gerekçeli olarak belirtilir.
+
+> 🔥 **Çıkmış:** GM 2021/S78
 
 (3) Dolaylı temsile yetkili kişilerin sorumluluğunun tespit edildiği durumlarda;
 
@@ -38460,6 +39488,8 @@ hallerinde dolaylı temsile yetkili kişilere ayrıca tebligat yapılmaz.
 
 **MADDE ****8 -**** **(1) 30/3/2005 tarihli ve 5326 sayılı Kabahatler Kanununun  maddesinin birinci fıkrası kapsamında iştirak hükümlerinin uygulanabilmesi için, para cezasına konu kabahat fiilinin kasıtla yani bilerek ve istenilerek işlenmiş olması gerekir.
 
+> 🔥 **Çıkmış:** GMY 2024/S85
+
 (2) İştirak halinin varlığı tespit edildiğinde, para cezaları ilgililere ayrı ayrı uygulanır ve tebliğ edilir.
 
 (3) Dolaylı temsilcilerin vergi aslına bağlı para cezalarına konu kabahat fiillerine iştirak edip etmediklerine yönelik yapılacak değerlendirmede, bu Tebliğin 6 ncı maddesinin birinci fıkrasında sayılan hallere kasten sebep olunup olunmadığı göz önünde bulundurulur.
@@ -38473,6 +39503,8 @@ hallerinde dolaylı temsile yetkili kişilere ayrıca tebligat yapılmaz.
 (2) Gümrük vergilerinin, ceza gerektiren ve zamanaşımı daha uzun olan bir fiile ilişkin olması ve 5607 sayılı Kanun ve diğer ceza kanunları uyarınca mahkemeye intikal ettirilmiş ve bu fiil nedeniyle ceza davası açılmış olması kaydıyla gelir eksiği, ceza davasının sonuçlanması beklenilmeksizin, ilgili kanunlarda belirlenmiş olan zamanaşımı süreleri içerisinde takip ve tahsil edilir.
 
 (3) Gümrük yükümlülüğünün doğduğu olayla ilgili olarak dava açılması zamanaşımını durdurur.
+
+> 🔥 **Çıkmış:** GM 2022/S3
 
 (4) Tebliğ edilen gümrük vergilerine karşı, ilk derece mahkemesinde dava açılması tahsilât takibini durdurur. İlk derece mahkemesince yükümlü aleyhine verilen karara karşı istinaf***[3]*** veya temyize gidilmesi, yürütmeyi durdurma kararı verilmediği sürece, tahsilâtı durdurmaz.
 
@@ -38624,6 +39656,8 @@ yetkilidir.
 
 (3) İhbar, şikâyet veya bariz bir şüphe olması durumunda Genel Müdürlükçe Tecil ve Taksitlendirme Talep Formu veya Çok Zor Durum Halinin Tespitine İlişkin Raporda yer alan bilgilerin doğru olup olmadığı yönünde gerekli inceleme yapılır. Yapılacak olan inceleme sonucunda oranların hesaplanmasına esas olan bilgilerin doğru olmadığının anlaşılması halinde tecil ve taksitlendirme işlemi iptal edilir. Yanıltıcı rapor düzenlediğinin tespit edilmesi halinde, ilgili yetkilendirilmiş gümrük müşaviri hakkında Gümrük Kanununun geçici 6 ncı maddesi hükümleri uygulanır.
 
+> 🔥 **Çıkmış:** GMY 2021/S88
+
 (4) Borçlunun çok zor durum halinin tespitinde; "[Kasa+Banka+Kısa Vadeli Alacaklar]/Kısa Vadeli Borçlar" formülü sonucu bulunacak oranın "1" ve altında olması borçlu açısından "çok zor durum hali" olarak kabul edilir.
 
 (5) Kamu kurum ve kuruluşlarının çok zor durum hali tespitleri Genel Müdürlükçe yapılır.
@@ -38675,6 +39709,8 @@ esas alınır.
 (2) Gümrük müdürlüklerince tecil talebinde bulunanlara, 'te gösterilen şekilde bir yazı gönderilir ve teklif ettikleri taksit veya miktarları zamanında ödeyip ödemedikleri izlenir. Tecil talebi hakkında karar verilirken, yükümlünün taksitleri zamanında ödeyip ödemediği hususu değerlendirme sırasında göz önünde bulundurulur.
 
 (3) Gümrük müdürlükleri tarafından, tecil ve taksitlendirme kapsamına alınacak borç tutarı, gümrük yükümlülüğünün doğmasından, tecil ve taksitlendirme talep tarihine kadar (bu tarih hariç) geçen süre için 15 inci maddede belirtilen formüller kullanılarak belirlenir ve tecil faizinin hesaplanmasından önce bu tutara, varsa para cezaları da eklenir.
+
+> 🔥 **Çıkmış:** GM 2024/S99
 
 (4) Azami tecil ve taksitlendirme süresi otuz altı aydır. İdarece yapılacak değerlendirme neticesinde borcun daha az bir sürede ödenebileceğine kanaat getirilmesi halinde, daha az süreli tecil ve taksitlendirme yapılabilir.
 
@@ -38792,6 +39828,8 @@ Zaman içinde değişkenlik gösteren gümrük vergileri için verilen toplu tem
 
 ---------------------------------------------------------------------------------------------------------
 
+> 🔥 **Çıkmış:** GM 2021/S77
+
 **MADDE 205-** Gümrük vergileri için kabul edilecek teminatlar ile bunların değerlendirilmesi  sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine tabidir. Yabancı paraların T.C. Merkez Bankası efektif alış kuru üzerinden hesaplanan değeri üzerinden teminat olarak kabulüne Müsteşarlık yetkilidir.
 
 *Yönetmelik Maddeleri*
@@ -38814,6 +39852,8 @@ Zaman içinde değişkenlik gösteren gümrük vergileri için verilen toplu tem
 
 ---------------------------------------------------------------------------------------------------------
 
+> 🔥 **Çıkmış:** GM 2025/S19
+
 **MADDE 207- ***(07.07.2009/27281 R.G. 5911 s.k. ile değişik)****[204]**** ***1.** Nakdî teminat dışında, bu Kanuna göre;
 
 a) Tahakkuk ettirilip tahsili gereken gümrük vergileri için verilen teminatın kabulü,
@@ -38834,11 +39874,15 @@ tarihinden başlamak üzere, 6183 sayılı Amme Alacaklarının Tahsil Usulü Ha
 
 **Toplu ve götürü teminat**
 
+> 🔥 **Çıkmış:** GMY 2024/S78
+
 **MADDE 493 - **(1) Toplu teminat sisteminde, bir kişinin bir gümrük idaresine her türlü gümrük işlemlerine ilişkin vermiş olduğu teminat, o kişinin o gümrük idaresindeki transit rejimi hariç bütün gümrük işlemleri için kullanılır.* (01.08.2017 tarihli, 30141 sayılı R.G. ile değişik. Yürürlük 01.11.2017)*
 
 (2) Takip edilebilir olması halinde söz konusu teminat diğer gümrük idarelerinde de geçerlidir.*** (****30.04.2011 tarih ve 27920 sayılı R.G. ile değişik)*
 
 (3)** **Toplu teminatın takibi, Müsteşarlıkça belirlenen usullere uygun olarak elektronik ortamda kayda alınan veriler üzerinden yapılır.
+
+> 🔥 **Çıkmış:** GMY 2024/S77
 
 (4) Götürü teminat sisteminde ise, gümrük yükümlülüğü gerektiren veya gerektirebilecek birden fazla işlem için Bakanlıkça belirlenecek şartları taşıyanların talebi üzerine, gümrükçe onaylanmış işlem veya kullanımlardan her biri için ayrı ayrı teminat verilmesi yerine, transit rejimi hariç tüm işlemleri kapsayacak bir teminat verilebilir.* (01.08.2017 tarihli, 30141 sayılı R.G. ile değişik. Yürürlük 01.11.2017)*
 
@@ -38849,6 +39893,8 @@ a) Yetkilendirilmiş yükümlü sertifikasına veya onaylanmış kişi statü be
 b) 527 nci madde uyarınca antrepo işleticileri,
 
 yararlanabilir. *(30.09.2020 / 31260 sayılı R.G. ile değişik. Yürürlük 31.12.2020****[71]****)****[72]**** (Geçici ** de atıf yapılmıştır)*
+
+> 🔥 **Çıkmış:** GM 2026/S52
 
 (6) Götürü teminat,  sayılı Özel Tüketim Vergisi Kanununun ekindeki  listede yer alan eşyaya ilişkin kamu alacakları hariç, eşyanın gümrükçe onaylanmış işlem veya kullanıma tabi tutulmasına ilişkin tüm kamu alacakları için geçerlidir.* (01.04.2020 tarih ve 31086 sayılı R.G. ile değişik)****[73]***
 
@@ -38880,6 +39926,8 @@ c) *(21.11.2013 tarih ve 28828 Mükerrer sayılı R.G.ile yürürlükten kaldır
 
 *Genelgeler*** **** ***Tasarruflu Yazılar*** **** **** **** **
 
+> 🔥🔥🔥 **Çıkmış:** GM 2025/S93 · GMY 2022/S92 · GMY 2025/S92 · GMY 2026/S76
+
 **MADDE 495 - **(1) Gümrük işlemleri sırasında teminat alınmasına gerek görülen hâllerde;
 
 a) Tedavülde olan nakit Türk Lirası (TL),
@@ -38905,6 +39953,8 @@ teminat olarak idarece kabul olunur.
 **Teminatın değiştirilmesi talebi**
 
 *Tasarruflu Yazılar*** **** **** **** **** **
+
+> 🔥 **Çıkmış:** GMY 2026/S78
 
 **MADDE 496 -** *(01.04.2020 tarih ve 31086 sayılı R.G. ile değişik)****[75]*** (1) Teminatı veren, verdiği teminatın, idare amirinin izniyle kısmen veya tamamen başka bir teminat ile değiştirilmesini isteyebilir.
 
@@ -38988,7 +40038,11 @@ esas alınır.
 
 **MADDE 210-** Bu Kanunda geçen;
 
+> 🔥 **Çıkmış:** GMY 2023/S69
+
 a) "Geri verme" deyimi, ödenmiş olan gümrük vergilerinin tamamen veya kısmen geri ödenmesi,
+
+> 🔥 **Çıkmış:** GMY 2021/S80
 
 b) "Kaldırma" deyimi, henüz ödenmemiş olan gümrük vergilerinin tamamen veya kısmen alınmamasına karar verilmesi,
 
@@ -39002,7 +40056,11 @@ Gümrük vergilerinin geri verilmesi veya kaldırılmasına ilişkin hükümler 
 
 **MADDE 211- 1. **Kanunen ödenmemeleri gerektiği halde ödenmiş olduğu belirlenen gümrük vergileri geri verilir. Kanunen tahakkuk ettirilmemeleri gerektiği halde tahakkuk ettirilen gümrük vergileri kaldırılır.
 
+> 🔥 **Çıkmış:** GMY 2023/S76
+
 Ancak, kanunen ödenmemesi veya tahakkuk ettirilmemesi gereken gümrük vergileri ilgili kişinin kasten yaptığı bir tahrifat veya ticaret politikası önlemlerine tabi eşyanın gümrük kıymetinin yükümlünün kendi beyanı ile artırılması***[205]*** sonucunda ödenmiş** **veya tahakkuk ettirilmişse, bu vergilerin geri verilmesine veya kaldırılmasına ilişkin talepler kabul edilmez.
+
+> 🔥 **Çıkmış:** GMY 2026/S79
 
 **2.** Kanunen ödenmemeleri gereken gümrük vergileri, söz konusu vergilerin yükümlüye tebliğ edilmesi ve ilgilinin üç yıl içinde gümrük idaresine müracaatı üzerine geri verilir veya kaldırılır.
 
@@ -39034,7 +40092,11 @@ Bu süre mücbir sebep veya beklenmeyen hallerde uzatılabilir.
 
 Gümrük idareleri, ilgilinin talebi üzerine, eşyanın ihracı yerine; imhasına, yeniden ihraç amacıyla transit veya gümrük antrepo rejimine tabi tutulmasına veya serbest bölgeye konulmasına izin verirler. Söz konusu işlem veya kullanımlardan birine tabi tutulan eşya, serbest dolaşımda olmayan eşya olarak değerlendirilir.
 
+> 🔥🔥 **Çıkmış:** GM 2024/S98 · GM 2026/S50
+
 **3. **Gümrük beyanından önce denenmek üzere geçici olarak teslim edilen eşyanın vergileri, eşyanın kusurlu veya sözleşme hükümlerine aykırı olduğu hususlarının deneme sırasında anlaşılamadığı kanıtlanmadıkça geri verilmez veya kaldırılmaz.
+
+> 🔥🔥 **Çıkmış:** GM 2021/S40 · GMY 2025/S93 · GMY 2026/S77
 
 **4. **Bu madde uyarınca geri verilecek veya kaldırılacak gümrük vergileri için vergilerin yükümlüye tebliği tarihinden itibaren bir yıl içerisinde gümrük idaresine müracaat edilmesi gerekir. Mücbir sebebin tespiti halinde bu süre Müsteşarlıkça uzatılır.
 
@@ -39044,7 +40106,11 @@ Danıştay Kararları  *Tasarruflu yazılar*** **
 
 ---------------------------------------------------------------------------------------------------------
 
+> 🔥🔥 **Çıkmış:** GM 2025/S94 · GMY 2022/S91
+
 **MADDE 214 -** Gümrük vergileri 211, 212 ve 213 üncü maddelerde belirtilen haller dışında, Türkiye'nin taraf olduğu uluslararası anlaşma hükümleri çerçevesinde, Cumhurbaşkanı***[206]*** tarafından belirlenecek hallerde geri verilir veya kaldırılır.
+
+> 🔥 **Çıkmış:** GMY 2024/S83
 
 Bu maddede** **belirlenen geri verme ve kaldırma işlemleri, gümrük vergilerinin yükümlüye tebliği tarihinden itibaren bir yıl içinde ilgili gümrük idaresine başvurulması üzerine yapılır.
 
@@ -39080,6 +40146,8 @@ Ancak, mücbir sebebin tespiti halinde, bu sürenin aşılmasına Müsteşarlık
 
 *Genelgeler *** ***Tasarruflu Yazılar *
 
+> 🔥 **Çıkmış:** GM 2022/S22
+
 **MADDE 499 - **(1) Kanunun 64 üncü maddesinin beşinci fıkrası hükmü saklı kalmak kaydıyla, bir gümrük beyannamesine dayanılarak ödenmiş olan gümrük vergileri bu beyannamenin iptal edilmesi üzerine ilgilinin talebiyle geri verilir. Gümrük beyannamesinin iptalinin eşyanın tesliminden önce yapılması halinde ödenmiş gümrük vergilerinin geri verilmesine ilişkin talebin Kanunun 46 ncı maddesinde ve 70 inci maddesinin ikinci fıkrasında; diğer iptal durumlarında iptal sebebine göre 124 üncü, 125 inci, 127 nci ve 129 uncu maddelerde belirlenen süreler içerisinde yapılması gerekir*(İkinci cümle 01.04.2020 tarih ve 31086 sayılı R.G. ile değişik)*.***[79]***
 
 **Yetkili gümrük idareleri**
@@ -39088,9 +40156,13 @@ Ancak, mücbir sebebin tespiti halinde, bu sürenin aşılmasına Müsteşarlık
 
 **MADDE ****500 -**** **(1) Gümrük vergilerinin;
 
+> 🔥 **Çıkmış:** GMY 2022/S90
+
 a) *4.730.000** ** *TL'ye kadar olan geri verme veya kaldırma işlemlerini yapmaya ilgili gümrük müdürlükleri,
 
 b) *47.397.000**.* TL'ye kadar olan geri verme veya kaldırma işlemlerini yapmaya gümrük ve dış ticaret bölge müdürlükleri,
+
+> ⚠️ **[01.01.2027 Güncelleme — GGT Seri No: 219, R.G. 10.12.2026 / 33456]:** Gümrük müdürlükleri **6.046.000 TL**'ye kadar, bölge müdürlükleri **60.587.000 TL**'ye kadar, aşan tutarlar Bakanlık yetkisindedir.
 
 c) *47.397.000**.*TL'nin üstündeki geri verme veya kaldırma işlemlerini yapmaya ise Bakanlık,
 
@@ -39122,6 +40194,8 @@ Danıştay Kararları
 
 (4) Geri verme veya kaldırma başvuru formu,  yer alan bilgileri içerir ve bu ekin doldurulmasına ilişkin açıklama notlarına uygun olarak elektronik ortamda düzenlenir. Eksik bilgi ve/veya belge bulunması halinde tamamlanması için ilgili gümrük idaresi bir süre belirleyebilir. Bu süreye uyulmaması halinde başvuru geri çekilmiş sayılarak başvuru sahibi derhal bu durumdan haberdar edilir. Mücbir sebep ve beklenmeyen hallerde süresi içerisinde bu durumu kanıtlayan belge ile müracaat edilmesi üzerine gümrük idaresince ek süre verilir.* (01.04.2020 tarih ve 31086 sayılı R.G. ile değişik. Yürürlük 01.06.2020)****[85]***
 
+> 🔥 **Çıkmış:** GMY 2022/S89
+
 (5) *(12.06.2012 tarih ve 28321 sayılı **R.G.ile** eklenmiştir)* Gümrük Kanununun  maddesi uyarınca yapılacak geri verme veya kaldırma işlemlerinde, başvuru süresi üç yıldır. Söz konusu süre, gümrük vergilerinin yükümlüye tebliğ edildiği tarihte başlar.* (Son cümle, 15.05.2013 tarihli, 28648 sayılı R.G. ile değişik)*
 
 (6) Konusu ve gümrük idaresinin aynı olması, aralarında maddi veya hukuki yönden bağlılık bulunması şartıyla birden fazla beyanname, ek tahakkuk ve ceza kararlarından 500 üncü madde uyarınca geri verme veya kaldırma işlemlerini yapmaya yetkili idaresi aynı olanlar için tek bir geri verme veya kaldırma kararı düzenlenebilir.* (22.03.2018 tarihli, 30268 sayılı **R.G .ile** eklenmiştir)*
@@ -39133,6 +40207,8 @@ Danıştay Kararları
 **Gümrük idaresince yapılacak işlemler**
 
 **MADDE ****504** - (1) Gümrük idareleri yukarıdaki maddede belirtilen kontrolleri de yaptıktan sonra gerekli görülen tüm bilgi, belge ve ayrıntılara sahip olduğunda başvuru formunu, 14 no.lu kutuyu doldurmak suretiyle kabul eder.
+
+> 🔥 **Çıkmış:** GMY 2024/S84
 
 (2) Geri verme veya kaldırma talebi, yetkili gümrük idaresi tarafından incelenerek otuz gün içerisinde idare amirince karara bağlanır ve kararın tarih ve sayısı başvuru formunun 15 numaralı kutusuna yazılır.* (21.11.2013 tarih ve 28828 Mükerrer sayılı **R.G.ile** değişik)*
 
@@ -39366,6 +40442,8 @@ hallerinde reddedilir.
 
 **MADDE 231 - ***(11.04.2013 tarihli, 28615 sayılı R.G. 6455 **s.k**. ile değişik)****[239]**** *1. İdari yaptırıma konu fiilin, ceza uygulamasını gerektiren bir fiile ilişkin olması ve zamanaşımı daha uzun bulunan bu fiil nedeniyle ceza davası açılmış olmak kaydıyla, idari yaptırım kararları Türk Ceza  dava ve ceza zamanaşımı süreleri içerisinde uygulanır.
 
+> 🔥 **Çıkmış:** GMY 2024/S82
+
 2. Gümrük vergileri alacağına bağlı idari para cezalarının zamanaşımı, bu idari para cezalarına ilişkin gümrük vergilerinin zamanaşımına .
 
 3. Gümrük vergilerine ilişkin idari yaptırım kararları ve bu kararlara yönelik itirazlar hakkında bu Kısım ve Onikinci  hükümleri uygulanır.* (07.11.2019 tarihli, 30941 sayılı R.G. 7190 **s.k**. ile eklenmiştir)*
@@ -39404,7 +40482,11 @@ hallerinde reddedilir.
 
 **MADDE 234-** *(07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[243]**** ***1.** Serbest dolaşıma giriş rejimi veya kısmi muafiyet suretiyle geçici ithalat rejimine tabi tutulan eşyaya ilişkin olarak, yapılan beyan ile muayene ve denetleme veya teslimden sonra kontrol sonucunda;
 
+> 🔥🔥 **Çıkmış:** GM 2026/S44 · GMY 2023/S33
+
 a)  maddede belirtilen Gümrük Tarifesini oluşturan unsurlarda veya vergilendirmeye esas olan sayı, baş, ağırlık gibi ölçülerinde aykırılık görüldüğü ve beyana göre hesaplanan ithalat vergileri***[244]*** ile muayene sonuçlarına göre alınması gereken ithalat vergileri arasındaki fark % 5'i aştığı takdirde, ithalat vergilerinden***[245]**** *ayrı olarak bu farkın üç katı para cezası alınır. *(11.04.2013 tarihli, 28615 sayılı R.G. 6455 **s.k**. ile değişik)*
+
+> 🔥🔥 **Çıkmış:** GM 2025/S13 · GM 2026/S46
 
 b) Kıymeti üzerinden ithalat vergilerine***[246]**** *tabi eşyanın beyan edilen kıymeti,  inci maddelerde yer alan hükümler çerçevesinde belirlenen kıymete göre noksan bulunduğu takdirde, bu noksanlığa ait ithalat vergilerinden***[247]*** başka vergi farkının üç katı para cezası alınır.* (11.04.2013 tarihli, 28615 sayılı R.G. 6455 **s.k**. ile değişik)*
 
@@ -39412,7 +40494,11 @@ c) Satış birimine göre miktar itibarıyla % 5'i geçmeyen bir fark ile maddi 
 
 **2.** Dahilde işleme rejimi, gümrük kontrolü altında işleme rejimi ve tam muafiyet suretiyle geçici ithalat rejimi hükümlerine tabi eşyaya ilişkin olarak yapılan beyan ile muayene ve denetleme veya teslimden sonra kontrol sonucunda; birinci fıkrada belirtilen farklılıkların tespiti durumunda vergi farkının yarısı tutarında idari para cezası verilir.* (07.11.2019 tarihli, 30941 sayılı R.G. 7190 **s.k**. ile değişik)****[249]***
 
+> 🔥🔥 **Çıkmış:** GM 2022/S95 · GM 2023/S69 · GM 2026/S45
+
 **3.** Yukarıda belirtilen aykırılıkların gümrük idaresince tespit edilmesinden önce beyan sahibince bildirilmesi durumunda söz konusu cezalar yüzde on***[250]***** **nisbetinde uygulanır.
+
+> 🔥 **Çıkmış:** GMY 2025/S24
 
 **4.** Genel yönetim kapsamındaki kamu  için yukarıda belirtilen cezalara ilişkin hükümler uygulanmaz. Bu gibi hallerde,  maddenin birinci fıkra hükmüne göre işlem yapılır.
 
@@ -39436,15 +40522,21 @@ c) Satış birimine göre miktar itibarıyla % 5'i geçmeyen bir fark ile maddi 
 
 **1.** Serbest dolaşıma giriş rejimine tabi tutulan eşyaya ilişkin olarak, yapılan beyan ile muayene ve denetleme veya teslimden sonra kontrol sonucunda;
 
+> 🔥 **Çıkmış:** GMY 2022/S42
+
 a) Eşyanın genel düzenleyici idari işlemlerle ithalinin yasaklanmış olduğunun tespiti hâlinde, varsa eşyanın fark gümrük vergilerinin alınmasının yanı sıra, gümrüklenmiş değerinin dört katı idari para cezası verilir.* (07.11.2019 tarihli, 30941 sayılı R.G. 7190 **s.k**. ile değişik)****[253]***
 
 b) (a) bendindeki eşyanın değersiz, artık veya atık madde olması durumunda, idari para cezası; dökme halinde gelen eşya için ton başına otuz bin Türk Lirası, ambalajlı gelmesi halinde kap başına altı yüz Türk Lirası olarak hesaplanır ve eşya yurtdışı edilir.
+
+> 🔥🔥 **Çıkmış:** GMY 2022/S36 · GMY 2026/S34
 
 c) Eşyanın ithali, belli kuruluşların vereceği ve gümrük idaresine ibrazı veya beyanı zorunlu olan lisans, izin, uygunluk belgesi veya bu belgeler yerine geçen bilgiye bağlı olmasına rağmen, eşya belge veya bilgiye tabi değilmiş ya da belge veya bilgi alınmış gibi beyanda bulunulduğunun tespit edilmesi hâlinde, varsa eşyanın fark gümrük vergilerinin alınmasının yanı sıra, gümrüklenmiş değerinin iki katı idari para cezası .* (07.11.2019 tarihli, 30941 sayılı R.G. 7190 **s.k**. ile değişik)****[254]***
 
 d) (c) bendindeki eşyanın değersiz, artık veya atık madde olması durumunda, idari para cezası; dökme halinde gelen eşya için ton başına sekiz bin Türk Lirası, ambalajlı gelmesi halinde kap başına iki yüz Türk Lirası olarak hesaplanır ve eşya yurtdışı edilir.
 
 e) Bakanlıkça belirlenecek süre içerisinde, (c) bendinde belirtilen eşyanın ithalinin uygun bulunduğuna ilişkin belge veya bilginin düzenlenmesi veya ilgili kurum veya kuruluş tarafından gerçekleştirilen denetimin olumlu sonuçlandığının bildirilmesi hâlinde,  inci maddenin birinci fıkrası uyarınca idari para cezası verilir.* (07.11.2019 tarihli, 30941 sayılı R.G. 7190 **s.k**. ile eklenmiştir)*
+
+> 🔥 **Çıkmış:** GMY 2024/S52
 
 **2.** İhracat rejimine tabi tutulan eşyaya ilişkin olarak, yapılan beyan ile muayene ve denetleme veya kontrol sonucunda;
 
@@ -39468,6 +40560,8 @@ c) Teslimden sonra kontrol sonucunda uygunsuzluğu tespit edilen ancak bulunamay
 
 a) Farklı çıkan eşyanın gümrük vergileri toplamının beyan edilen eşyanın gümrük vergileri toplamından fazla olması durumunda farklı çıkan eşyaya ilişkin gümrük vergilerinin iki katı idari para cezası verilir.
 
+> 🔥 **Çıkmış:** GMY 2022/S70
+
 b) Farklı çıkan eşyanın beyan edilen eşyadan farklı şekilde, ithalinin lisansa, şarta, izne, kısıntıya veya belli kuruluşların vereceği uygunluk veya yeterlilik belgesine tabi olması durumunda farklı çıkan eşyanın gümrüklenmiş değerinin iki katı idari para cezası verilir.
 
 c) Beyana göre eksik olduğunun tespit edilmesi hâlinde, eksik çıkan eşyaya ilişkin gümrük vergilerinin alınmasının yanı sıra eşyanın gümrük vergilerinin iki katı idari para cezası verilir.
@@ -39488,6 +40582,8 @@ d) Beyana göre fazla olduğunun tespit edilmesi hâlinde, fazla çıkan eşyan�
 
 **MADDE 236****- 1.** Teminat alınmış olsa bile, gümrük işlemlerine başlanmadan veya bu işlemler bitirilip gümrük idaresinin izni alınmadan gümrük antrepoları veya gümrük idaresince eşya konulmasına izin verilen yerlerden kısmen veya tamamen eşya çıkarılması veya buralardaki eşyanın değiştirilmesi ya da yapılan sayımlarda kayıtlara göre eşyanın bir kısmının noksan olduğunun anlaşılması hallerinde, bu eşyanın gümrük vergilerinin yanı sıra gümrüklenmiş değerinin iki katı idari para cezası verilir.* (11.04.2013 tarihli, 28615 sayılı R.G. 6455 **s.k**. ile değişik)****[258]***
 
+> 🔥 **Çıkmış:** GMY 2024/S67
+
 **2. **Gümrük antrepolarında veya gümrük idaresince eşya konulmasına izin verilen yerlerde yapılan sayımlarda kayıtlara göre fazla eşya çıkması halinde, bu eşyanın 177 ila 180 inci  hükümlerine göre tasfiyeye tabi tutulmasının yanı sıra, fazla çıkan eşyaya ait ithalat veya ihracat vergileri tutarı kadar para cezası alınır.
 
 **3. ***(07.07.2009/27281 R.G. 5911 **s.k**. ile yürürlükten kaldırılmıştır.)****[259]***
@@ -39497,6 +40593,8 @@ d) Beyana göre fazla olduğunun tespit edilmesi hâlinde, fazla çıkan eşyan�
 **5.** *(07.11.2019 tarihli, 30941 sayılı R.G. 7190 **s.k**. ile değişik)****[260]**** *Eşyanın gümrük antrepo rejimine tabi tutulmasına ilişkin beyanının kontrolü veya muayenesi neticesinde antrepo beyannamesinde beyan edilenden belirgin bir şekilde farklı cinste eşya olduğunun tahlil, teknik inceleme ve araştırmaya gerek olmaksızın tespiti hâlinde;
 
 a) Farklı çıkan eşyanın gümrük vergileri toplamının beyan edilen eşyanın gümrük vergileri toplamından fazla olması durumunda farklı çıkan eşyaya ilişkin gümrük vergilerinin iki katı idari para cezası verilir.
+
+> 🔥 **Çıkmış:** GMY 2022/S70
 
 b) Farklı çıkan eşyanın beyan edilen eşyadan farklı şekilde, ithalinin lisansa, şarta, izne, kısıntıya veya belli kuruluşların vereceği uygunluk veya yeterlilik belgesine tabi olması durumunda farklı çıkan eşyanın gümrüklenmiş değerinin iki katı idari para cezası verilir.
 
@@ -39532,6 +40630,8 @@ b) Farklı çıkan eşyanın beyan edilen eşyadan farklı şekilde, ithalinin l
 
 **1.*** (07.11.2019 tarihli, 30941 sayılı R.G. 7190 **s.k**. ile değişik)****[272]*** 241 inci maddenin üçüncü nın (h), (l) ve (m) bentleri, dördüncü fıkrasının (g) ve (h) bentleri ile beşinci fıkrasının (b) bendinde belirtilen durumlar hariç;
 
+> 🔥 **Çıkmış:** GMY 2025/S82
+
 a) Dahilde işleme rejimi, gümrük kontrolü altında işleme rejimi ile geçici ithalat rejimine ilişkin hükümlerin ihlali hâlinde, eşyanın gümrüklenmiş değerinin iki katı,
 
 b) Tam muafiyet suretiyle geçici olarak ithal edilen özel kullanıma mahsus taşıtlara ilişkin rejim ihlallerinde, gümrük vergileri tutarının dörtte biri,
@@ -39562,7 +40662,11 @@ idari para cezası verilir.
 
 **Usulsüzlüklere İlişkin Cezalar**
 
+> 🔥 **Çıkmış:** GMY 2023/S60
+
 **MADDE 239-** 1.***[274]**** *İthalat veya ihracat vergilerinden muaf eşyayı  madde hükümleri gereğince belirlenen gümrük kapıları dışında başka yerlerden izinsiz olarak ithal veya ihraç veya bunlara teşebbüs edenlerle, bu tür eşyayı gümrük işlemlerini yaptırmaksızın yurda sokanlar veya çıkaranlar ile buna teşebbüs edenlerden, söz konusu eşyanın ithalata konu olması halinde, CIF değerinin, ihracata konu olması halinde ise FOB değerinin onda biri oranında para cezası alınır.
+
+> 🔥🔥 **Çıkmış:** GM 2021/S79 · GMY 2026/S53
 
 2. Gümrük vergileri ödenmek suretiyle ihraç edilebilen eşyayı, gümrük işlemlerine tabi tutmaksızın veya gümrük vergileri kısmen veya tamamen ödenmeksizin Türkiye Gümrük Bölgesinden çıkaranlara eşyanın gümrük vergilerinin yanı sıra bu vergilerin iki katı idari para cezası verilir.* (11.04.2013 tarihli, 28615 sayılı R.G. 6455 **s.k**. ile eklenmiştir)*
 
@@ -39572,13 +40676,21 @@ idari para cezası verilir.
 
 **MADDE 240- ***(07.07.2009/27281 R.G. 5911 **s.k**. ile yürürlükten kaldırılmıştır.)****[275]***
 
+> ⚠️ **[01.01.2027 Güncelleme — GGT Seri No: 219, R.G. 10.12.2026 / 33456]:** 2027 yılı GK 241/1 usulsüzlük cezası **1.909 TL** (2026: 1.494 TL; 2025: 1.191 TL). Katları: 2 katı **3.818 TL**, 4 katı **7.636 TL**, 6 katı **11.454 TL**, 8 katı **15.272 TL**.
+
+> 🔥🔥 **Çıkmış:** GMY 2022/S65 · GMY 2023/S21
+
 **MADDE 241- 1.** Bu Kanunda ayrı bir ceza tayin edilmiş haller saklı kalmak üzere, bu Kanuna ***(…)******[276]*** aykırı hareket edenlere söz konusu düzenlemelerde açıkça öngörülmüş olması kaydıyla altmış TL***[277]*** usulsüzlük cezası .* (07.07.2009/27281 R.G. 5911 **s.k**. ile değişik. Yürürlük 07.10.2009)****[278]**** (**Anayasa Mahkemesinin 26.03.2026 tarih ve **E:2025/269** K:2026/72 sayılı *
 
 **2. **1 inci fıkrada belirtilen miktar, her yıl, bir önceki yıla ilişkin olarak  sayılı Vergi Usul Kanunu uyarınca belirlenen yeniden değerleme  arttırılır, bu hesaplamada 1.000.000***[279]*** TL'sına kadar olan tutarlar dikkate alınmaz.
 
+> 🔥🔥 **Çıkmış:** GMY 2023/S43 · GMY 2025/S96
+
 **3.** Usulsüzlük cezası aşağıdaki hallerde 1 inci fıkrada belirtilen miktarın iki katı olarak uygulanır:
 
 a) 6 ve 7 nci  göre, gümrük idarelerince verilen kararlara dayanak oluşturan belge ve** **bilgilerin, ilgili kişiler tarafından yanlış olarak verilmesi,
+
+> 🔥 **Çıkmış:** GMY 2024/S26
 
 b) Vergi kaybı doğurmamasına karşın,  maddeye göre birbirleriyle ilişkisi bulunan kişiler arasında bir satış işlemi olması ve bu ilişkinin beyan edilmemesi,
 
@@ -39596,13 +40708,19 @@ h) Dâhilde işleme rejimi ve gümrük kontrolü altında işleme rejimi kapsam�
 
 ı) Geçici olarak Türkiye Gümrük Bölgesi dışına çıkarılan eşyanın verilen süreyi aştıktan sonra geri getirilmesi,
 
+> 🔥 **Çıkmış:** GMY 2024/S48
+
 j) Kaçakçılıkla Mücadele  hükümleri saklı kalmak kaydıyla, ihraç eşyasının yapılan beyan ve eki belgelere göre miktar veya cinsinde % 10'dan fazla farklılık çıkması,* (07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[284]***
 
 k) Serbest bölgelerde çalışan veya buralara giren ve çıkan kişilerin bu Kanunla konulmuş kurallara uymaması,
 
 l) Geçici ithalat rejimi kapsamında Türkiye Gümrük Bölgesine getirilen eşyanın verilen sürenin bitimini takiben bir ay içerisinde yeniden ihraç edilmesi veya gümrükçe onaylanmış bir işlem veya kullanıma tabi tutulması,* (07.07.2009/27281 R.G. 5911 **s.k**. ile değişik)****[285]***
 
+> 🔥 **Çıkmış:** GMY 2024/S32
+
 m) Geçici ithalat rejimi kapsamında ithal edilen eşyanın gümrük idaresine bilgi verilmeden, ancak süresi içerisinde Türkiye Gümrük Bölgesinin dışına çıkarıldığının kabul edilebilir belgelerle kanıtlanması.* (07.07.2009/27281 R.G. 5911 **s.k**. ile eklenmiştir)*
+
+> 🔥 **Çıkmış:** GMY 2023/S29
 
 **4. **Usulsüzlük cezası aşağıdaki hallerde 1 inci fıkrada belirtilen miktarın dört katı olarak uygulanır:
 
@@ -39615,6 +40733,8 @@ c)  maddenin birinci fıkra hükümlerine aykırı olarak taşıtlardan eşya bo
 d) Türkiye Gümrük Bölgesinde karayoluyla transit eşya taşıyan taşıt araçlarının  maddeye göre verilen süreleri kırksekiz saate kadar aşması,* Genelge *
 
 e) Genel antrepo ve serbest bölgelere getirilen parlayıcı, patlayıcı veya bir arada bulundukları eşya için tehlikeli olan ya da korunmaları özel düzenek ve yapılara gerek gösteren eşyanın  ve  üncü madde hükümlerine aykırı olarak genel amaçlı eşya konulan yerlerde depolanması,
+
+> 🔥🔥 **Çıkmış:** GM 2025/S80 · GMY 2022/S69
 
 f) Gümrük antrepolarında bulunan eşyanın gümrük idarelerinin izni olmaksızın  maddede belirtilen elleçlemelere tabi tutulması,
 
@@ -39752,7 +40872,11 @@ b) Takibatın fazlalıkla ilgili olması halinde fazla bulunan miktar verilmez. 
 
 **İtirazlar**
 
+> 🔥🔥 **Çıkmış:** GMY 2022/S66 · GMY 2024/S95 · GMY 2026/S80
+
 **MADDE 242-** *(07.07.2009/27281 R.G. 5911 s.k. ile değişik)****[291]**** *1. Yükümlüler kendilerine tebliğ edilen gümrük vergileri, cezalar ve idari kararlara karşı tebliğ tarihinden itibaren onbeş gün içinde bir üst makama, üst makam yoksa aynı makama verecekleri bir dilekçe ile itiraz edebilir.
+
+> 🔥 **Çıkmış:** GMY 2023/S77
 
 2. İdareye intikal eden itirazlar otuz gün içinde karara bağlanarak ilgili kişiye tebliğ edilir.
 
@@ -39769,6 +40893,8 @@ b) Takibatın fazlalıkla ilgili olması halinde fazla bulunan miktar verilmez. 
 *Tasarruflu Yazılar*** **** **** **** **** **** **** **** **** **** **
 
 ---------------------------------------------------------------------------------------------------------
+
+> 🔥 **Çıkmış:** GMY 2023/S78
 
 **MADDE 243-1.** İlgili kişilere  maddeye göre tebliğ edilen gümrük vergilerinin hesaplanmasında esas alınan kimyevi tahlil sonuçlarına karşı tebliğden itibaren onbeş gün içinde gümrük ve muhafaza başmüdürlüğüne***[293]*** yazılı olarak itiraz edilebilir.
 
@@ -39821,6 +40947,8 @@ b) Yükümlünün beyanına göre yapılan vergi tahakkukları ile gümrük idar
 c) Uyuşmazlığın idari yargı merciine intikali halinde bu hususun belgelenmesi,
 
 ç) İdarece gerekli görülecek her türlü bilgi veya belgenin sunulması.
+
+> 🔥 **Çıkmış:** GMY 2026/S82
 
 d) Düşük kıymet beyanı şüphesiyle kıymet araştırması yapılan hallerde yükümlünün beyanına göre yapılan vergi tahakkukları ile gümrük idaresince tahakkuk ettirilen bütün vergiler arasındaki farkın teminata bağlanması.* (03.01.2023 / 32062 sayılı R.G. ile eklenmiştir)*
 
@@ -39876,6 +41004,8 @@ c) Birinci tahlilin gümrük laboratuvarları haricinde bir laboratuvarda yapıl
 
 **MADDE 244- ***(25.02.2011 tarih ve 27857 sayılı Mükerrer R.G. 6111 **s.k**. ile yeniden düzenlenmiştir. Yürürlük 31.08.2011)****[295]***
 
+> 🔥 **Çıkmış:** GM 2021/S82
+
 **1.** *(07.11.2019 tarihli, 30941 sayılı R.G. 7190 **s.k**. ile değişik)****[296]**** *Gümrük idarelerince düzenlenen ek tahakkuk ve ceza kararı muhteviyatı alacaklar için yükümlü veya ceza muhatabı tarafından uzlaşma başvurusu yapılabilir. Uzlaşmanın kapsamına;
 
 a) Beyan ile gümrük idaresi tarafından yapılan tespit sonucunda belirlenen farklılıklara ilişkin tebliğ edilen gümrük vergileri alacakları,
@@ -39883,6 +41013,8 @@ a) Beyan ile gümrük idaresi tarafından yapılan tespit sonucunda belirlenen f
 b) Gümrük idaresi tarafından tespit edilmesinden önce beyan sahibi tarafından bildirilen farklılıklara ilişkin tebliğ edilen gümrük vergileri alacakları,
 
 c) Bu Kanun ve ilgili diğer kanunlar uyarınca gümrük idaresi tarafından düzenlenen idari para cezaları,
+
+> 🔥 **Çıkmış:** GMY 2026/S26
 
 girer. Uzlaşma talebi, henüz itiraz başvurusu yapılmamış veya itiraz edilmiş olmakla birlikte itirazı henüz sonuçlandırılmamış gümrük vergileri ve idari para cezaları için, tebliğ tarihinden itibaren onbeş gün içinde yapılır. Uzlaşma talebinde bulunulması hâlinde, itiraz veya dava açma süresi durur, uzlaşmanın vaki olmaması veya temin edilememesi hâlinde süre kaldığı yerden işlemeye başlar, ancak sürenin bitimine beş günden az kalmış olması hâlinde süre beş güne tamamlanır. Uzlaşmanın vaki olmaması veya temin edilememesi hâlinde yeniden uzlaşma talebinde bulunulamaz.
 
@@ -39893,6 +41025,8 @@ girer. Uzlaşma talebi, henüz itiraz başvurusu yapılmamış veya itiraz edilm
 **4.** Gümrük uzlaşma komisyonlarının çalışmaları gizlidir. Uzlaşma tutanakları kesin olup gereği idarece derhal yerine getirilir. Vergi yükümlüsü veya ceza muhatabı, üzerinde uzlaşılan ve tutanakla tespit olunan hususlar hakkında dava açamaz ve hiçbir mercie şikâyette bulunamaz.* (07.11.2019 tarihli, 30941 sayılı R.G. 7190 **s.k**. ile değişik)****[299]***
 
 **5.** Uzlaşılan gümrük vergileri ve cezalar, uzlaşma tutanağının tebliğinden itibaren bir ay içinde ödenir. Uzlaşılan vergilere ilişkin gümrük yükümlülüğünün başladığı tarihten uzlaşma tutanağının imzalandığı tarihe kadar geçen süre için  sayılı Kanun hükümlerine göre belirlenen gecikme zammı oranında gecikme  uygulanır. Uzlaşmanın vaki olmaması veya temin edilememesi hâlinde, genel hükümlere göre işlem yapılır.* (07.11.2019 tarihli, 30941 sayılı R.G. 7190 **s.k**. ile değişik)****[300]***
+
+> 🔥 **Çıkmış:** GM 2023/S68
 
 **6.** Bu madde uyarınca üzerinde uzlaşılan cezalar hakkında 30/3/2005 tarihli ve  sayılı Kabahatler Kanununun  maddesi uyarınca ayrıca peşin ödeme indiriminden yararlanılamaz.
 
@@ -40011,6 +41145,8 @@ kapsamında denetlenmesi sonucu ek tahakkuku yapılarak yükümlüye tebliğ edi
 (3) Şartlı muafiyet rejimlerine ilişkin hükümlerin ihlali sonucunda doğan alacağın *(…)****[2]**** *yükümlüye tebliğinden itibaren 15 gün içinde, alacağa konu para cezaları uzlaşmaya konu edilebilir.
 
 **Uzlaşmaya konu olamayacak alacaklar**
+
+> 🔥 **Çıkmış:** GM 2024/S12
 
 **MADDE ****6 -** (1) Gümrük vergilerinin matrahına giren, ancak aslı gümrük idarelerince takip ve tahsil edilmeyen vergi ve benzeri mali yükler uzlaşmaya konu edilemez.
 
@@ -40308,13 +41444,21 @@ Son Hükümler
 
 **b)** 227 ve 228 inci  belirtilen koşulları sınavın açıldığı yıl başında sağlamış olanlar, o yıl açılan gümrük müşavirliği veya gümrük müşavir yardımcılığı sınavlarına müracaat edebilirler.
 
+> 🔥 **Çıkmış:** GMY 2023/S94
+
 **c)** Gümrük müşavirliği ve gümrük müşavir yardımcılığı sınavlarına en fazla üçer kez girilebilir. *(**Any.Mhk**. E 2016-168, ** Sayılı Kararı)*
 
 **2. **Gümrük müşavirliği veya gümrük müşavir yardımcılığı mesleğinin vakar ve onuruna aykırı fiil ve hareketlerde bulunanlarla, görevlerini yapmayan veya kusurlu olarak yapan ya da görevinin gerektirdiği güveni sarsıcı hareketlerde bulunan meslek mensupları hakkında, gümrük müşavirliği hizmetlerinin gereği gibi yürütülmesi amacıyla, durumun niteliğine ve ağırlık derecesine göre aşağıda tanımlanan disiplin cezaları verilir. *(**Any.Mhk** Kararı 2013-83 Esas Sayı ve ** Karar)*
 
+> 🔥 **Çıkmış:** GMY 2023/S27
+
 a) Uyarma: Meslek mensubuna mesleğinin icrasında daha dikkatli davranması gerektiğinin yazı ile bildirilmesidir.
 
+> 🔥 **Çıkmış:** GMY 2024/S89
+
 b) Kınama: Meslek mensubuna görevinde ve davranışında kusurlu sayıldığının yazı ile bildirilmesidir.
+
+> 🔥 **Çıkmış:** GMY 2023/S28
 
 c) Geçici olarak mesleki faaliyetten alıkoyma: Mesleki sıfatı saklı kalmak şartıyla altı aydan az, bir yıldan çok olmamak üzere mesleki faaliyetten alıkoymadır.
 
@@ -40326,11 +41470,15 @@ Görevini bağımsızlık, tarafsızlık ve dürüstlükle yapmayan veya kusurlu
 
 Sahte belgelere dayanılarak yanlış beyanda bulunulduğunun, ancak bu durumun gümrük müşavirinin bilgisi dışında olduğunun, bununla birlikte, bir araştırma sonucunda gerçek durumun öğrenilebileceğinin Gümrük Müsteşarlığı merkez denetim elemanlarınca rapora bağlandığı durumlarda, ilgili gümrük müşavirine ilk defasında kınama cezası verilir. Bu hususun tekerrür etmesi halinde geçici olarak mesleki faaliyetten alıkoyma cezası uygulanır.
 
+> 🔥 **Çıkmış:** GMY 2023/S25
+
 7.1.1932 tarih ve  sayılı Kaçakçılığın Men ve Takibine Dair ***[305]*** hükümlerine göre kaçakçılık suçundan mahkumiyet kararı kesinleşen meslek mensuplarına, meslekten çıkarma cezası verilir.
 
 **4.** Üç yıllık bir dönem içinde iki veya daha fazla disiplin cezasını gerektiren davranışta bulunan meslek mensubuna, her yeni suçu için bir öncekinden daha ağır ceza uygulanabilir. Beş yıllık dönem içinde iki defa mesleki faaliyetten alıkoyma cezası ile cezalandırılmasından sonra bu cezayı gerektiren fiili yeniden işleyen meslek mensupları hakkında meslekten çıkarma cezası uygulanır.
 
 Disiplin kurulları bir derece ağır veya bir derece hafif disiplin cezasının uygulanmasına karar verebilirler. Takibat ve hüküm tesisi, disiplin soruşturması yapılmasına ve disiplin cezası uygulanmasına engel değildir.
+
+> 🔥🔥 **Çıkmış:** GM 2022/S33 · GMY 2024/S87
 
 **5. **Meslek mensubu hakkında savunması alınmadan disiplin cezası verilemez. Yetkili disiplin kurulunun on günden az olmamak üzere verdiği süre içinde savunma yapmayanlar, savunma hakkından vazgeçmiş sayılırlar.
 
@@ -40338,9 +41486,15 @@ Disiplin cezaları kesinleşme tarihinden itibaren uygulanır.
 
 **6. **Gümrük müşavirleri ve gümrük müşavir yardımcıları, görevleri sırasında veya görevleri sebebiyle işledikleri suçlardan dolayı fiillerinin niteliğine göre Türk Ceza  Devlet memurlarına ait hükümleri uyarınca cezalandırılır.
 
+> 🔥🔥 **Çıkmış:** GMY 2023/S24 · GMY 2026/S93
+
 **7.** Disiplin cezaları bir dava sonucuna bağlı olmaksızın mevzuat hükümlerine aykırılığı gümrük idarelerince tespit edildiği tarihten itibaren üç yıl süreyle uygulanmadığı takdirde zamanaşımına uğrar. Mevzuata aykırı işlem ve eylemlerin aynı zamanda bir adli kovuşturma konusu olması halinde, bu aykırılık için Türk Ceza Kanununda öngörülen zamanaşımı hükümlerine göre disiplin cezası verilebilir.
 
+> 🔥🔥 **Çıkmış:** GMY 2024/S90 · GMY 2026/S95
+
 **8.** 2 numaralı bentte** **belirtilen uyarma ve kınama cezası yetkili gümrük başmüdürü, geçici olarak mesleki faaliyetten alıkoyma cezası Müsteşarlık Merkez Disiplin Kurulu, meslekten çıkarma cezaları Müsteşarlık Yüksek Disiplin Kurulu tarafından verilir.
+
+> 🔥 **Çıkmış:** GMY 2022/S64
 
 **9.** Bu Kanuna ve gümrüklerde uygulanan mevzuat hükümlerine aykırı hareketleri görülen gümrük müşavirleri ve gümrük müşavir yardımcılarının izin belgeleri Bakanlık müfettişleri ve gümrük ve dış ticaret bölge müdürleri tarafından gerek görülmesi hâlinde tedbir mahiyetinde en fazla altı ay süre ile geçici olarak alınır ve gümrüklerde iş takip etmelerine izin verilmez. Bu durum, gerekçesiyle birlikte izin belgesinin alınmasını izleyen günde Bakanlığa bildirilir. Bu şekilde izin belgeleri alınanlar hakkında geçici mesleki faaliyetten alıkoyma cezası verilmesi hâlinde, tedbir mahiyetinde izin belgelerinin alındığı süre verilen cezadan mahsup edilir. 3713 sayılı Kanun kapsamında haklarında kovuşturma başlatılanların izin belgeleri kovuşturma sonuçlanıncaya kadar tedbiren geri alınır.* (07.11.2019 tarihli, 30941 sayılı R.G. 7190 **s.k**. ile değişik)****[306]***
 
@@ -40390,9 +41544,13 @@ ifade eder.
 
 a)  tabloda "Özellik Arz Eden İşlemler" başlığı altında yer alan iş ve işlemlerin ihracata ilişkin olması durumunda ücretler yarısı oranında indirim yapılarak uygulanabilir.
 
+> 🔥 **Çıkmış:** GMY 2021/S86
+
 b) Sektörel dış ticaret firmalarının, dış ticaret sermaye şirketlerinin, *(…)****[1]*** Yetkilendirilmiş Yükümlü Sertifikası sahibi firmaların ihracat işlemleri için Asgari Ücret Tarifesindeki ücretlerde % 20***[2]*** oranında indirim uygulanabilir.* (12.01.2018 tarihli 30299 sayılı R.G. ile değişik. Yürürlük 01.01.2018 den geçerli olmak üzere) ****[3]**** (30.12.2025 / ** RG)*
 
 c) *(01.07.2016 tarih ve 29759 sayılı R.G. ile eklenmiştir) *Aynı gümrük müşavirliği şirketinden hizmet alınması şartıyla beyanname sayısı göz önünde bulundurularak Asgari Ücret Tarifesinde aşağıda yer alan indirim oranları uygulanabilir:
+
+> 🔥 **Çıkmış:** GM 2022/S56
 
 1) Bir takvim yılında (b) bendinde belirtilen firmaların ihracat işlemleri için beyanname sayısı 1.000'i aştığında bundan sonraki beyannameler için % 35 oranında; beyanname sayısı 2.500'ü aştığında bundan sonraki beyannameler için % 50 oranında indirim uygulanabilir.
 
@@ -40401,6 +41559,8 @@ c) *(01.07.2016 tarih ve 29759 sayılı R.G. ile eklenmiştir) *Aynı gümrük m
 3) Bir önceki takvim yılında, bir firma tarafından tescil ettirilen ihracat beyanname sayısının 1000'i aşmış olması halinde, Asgari Ücret Tarifesinde % 25 oranında; 2.500'ü aşmış olması halinde % 35 oranında indirim takip eden takvim yılının başından itibaren uygulanabilir. Belirtilen beyanname sayılarına yıl içerisinde ulaşılması halinde, ulaşıldığı tarih itibariyle aynı indirim oranları uygulanabilir. *(26.12.2018 tarihli, 30637 sayılı **R.G.ile** değişik. Yürürlük 01.01.2019)****[4]***
 
 4) Bir takvim yılında, bir firma tarafından tescil ettirilen ithalat beyanname sayısı 2.000'i aştığında bundan sonraki beyannameler için Asgari Ücret Tarifesinde % 25 oranında; 2.500'ü aştığında bundan sonraki beyannameler için % 35 oranında indirim uygulanabilir.
+
+> 🔥 **Çıkmış:** GM 2024/S100
 
 ç) Ek-1'deki tabloda yer alan İTH-13 (CIF kıymete göre kademeli ücret hesaplaması) hizmet kodu kapsamında toplam müşavirlik ücretinin 78.000***[5]*** TL'yi; ANT-1(antrepo beyannamesi) hizmet kodu kapsamında toplam müşavirlik ücretinin 26.000***[6]*** TL'yi aşması halinde, aşan kısma ait tutar tarafların anlaşmasıyla belirlenir.* (31.12.2024 / 32769 sayılı 5. mükerrer **R.G.** ile değişik. Yürürlük 01.01.2025)****[7]**** (30.12.2025 / ** RG)*
 
@@ -40415,6 +41575,8 @@ g) Asgari Ücret Tarifesi altında gümrük müşavirliği hizmeti veren gümrü
 ğ) Dökme eşyanın taşınmasında kullanılan konteyner, tank, dorse, vagon ve benzerleri, eşyanın Gümrük Yönetmeliğince tanımlanmış dökme vasfını değiştirmez.
 
 h) Asgari Ücret Tarifesinde yer almayan hizmetlerin ücretleri tarafların karşılıklı anlaşmasına bağlıdır. Ancak, bu Tebliğ ile belirlenen asgari ücret tarifesinin uygulanmasında yaşanabilecek ihtilaflarda gümrük müşavirinin üye olduğu Gümrük Müşavirleri Derneğine başvurulur***[9]***. Gümrük Müşavirleri Derneklerince verilecek ortak görüş dikkate alınarak başvurunun yapıldığı Gümrük Müşavirleri Derneğince ihtilaf konusu husus karara bağlanır***[10]***. Bu karara rağmen ihtilafın devam etmesi halinde, başvuru üzerine ihtilaf Bakanlıkça (Gümrükler Genel Müdürlüğü) sonuçlandırılır***[11]***.* (31.12.2019 tarih ve 30995 Sayılı 4. Mükerrer R.G. ile değişik)****[12]***
+
+> 🔥 **Çıkmış:** GM 2025/S99
 
 ı) Aynı beyannamede Asgari Ücret Tarifesi tablosunda yer alan birden fazla rejim bulunması halinde tarifedeki ücretlerden yüksek olanı uygulanır.
 

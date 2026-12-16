@@ -768,6 +768,8 @@ muayyen müddetler geçinceye kadar takip geri bırakılır.
 
 **Gecikme Zammı Nispet ve Hesabı**
 
+> ⚠️ **[27.11.2026 / 33443 R.G. — CB Kararı 12028 & Tahsilat Genel Tebliği C-10]:** 6183 sayılı Kanun md. 51 aylık gecikme zammı oranı **%3,2** (önceki %3,7); md. 48 yıllık tecil faizi oranı **%29** (önceki %39) olarak uygulanmaktadır.
+
 **Madde 51.-** *(02.01.2004
 tarihli, 25334 1.Mükerrer sayılı R.G. 5035 s.k. ile değişik)[33]
 
@@ -2167,6 +2169,8 @@ Birliği Gümrük Bölgesi'nin bir parçasında serbest dolaşımda olup, ait ol
 gümrük bölgesinden ihraç edildikten sonra Gümrük Birliği Gümrük Bölgesi'nin
 diğer parçasına üç yıl içinde geri gelen ve serbest dolaşıma giren eşyayı,
 
+> 🔥 **Çıkmış:** GM 2025/S96
+
 k) INF
 2 Bilgi Formu: Hariçte işleme rejimi kapsamında üçgen trafik kullanımına
 izin veren gümrük idaresi tarafından düzenlenen ve Gümrük Birliği Gümrük
@@ -2568,6 +2572,8 @@ eşyanın ihracından sonra da A.TR Dolaşım Belgesi düzenlenebilir.
 
 (2) A.TR Dolaşım Belgeleri;
 
+> 🔥🔥 **Çıkmış:** GM 2022/S37 · GM 2026/S49
+
 a) A.TR Dolaşım Belgesinin hata,
 unutulma, ihmal ya da özel durumlar nedeniyle ihracat yapılırken düzenlenmemiş
 olması,
@@ -2744,6 +2750,8 @@ ithalatçı ülke gümrük idarelerince kabul edilir.
 sistemde ikinci nüsha A.TR Dolaşım Belgesi düzenlenmesinde yapılacak işlemler***(23.06.2018
 tarih ve 30457 sayılı Mükerrer R.G. 2018/11687 s.BKK ile değişik. Yürürlük
 14.05.2018[18]Mülga Madde)*
+
+> 🔥 **Çıkmış:** GM 2023/S55
 
 **MADDE 17-** (1) A.TR Dolaşım Belgesinin çalınması, kaybedilmesi
 veya hasar görmesi hallerinde ihracatçı veya onun sorumluluğu altında gümrük
@@ -4968,6 +4976,8 @@ tarafından tedarikçi beyanı düzenlenebilir.*
 değiştirilmiştir)*
 
 [47] Mülga; (2)
+> 🔥 **Çıkmış:** GM 2023/S48
+
 Gümrük idaresi, başvuruya ekli kanıtlayıcı belgeleri, kendi kayıtlarını ve
 gerektiğinde firma kayıt ve belgelerini inceler ve tedarikçi beyanının doğru
 olup olmadığını belirterek kontrol sonucuna göre, mühür ve imza koymak
@@ -5025,6 +5035,8 @@ inci maddelerine dayanılarak hazırlanmıştır.
 
 **MADDE 3 -** (1) Bu Tebliğ
 hükümlerinin uygulanmasında;
+
+> 🔥 **Çıkmış:** GM 2024/S15
 
 a)
 Royalti veya lisans ücreti; ithal eşyasının imalatı, ihraç edilmek üzere satışı
@@ -5310,6 +5322,8 @@ Kanununun 241
 inci maddesinin birinci fıkrası uyarınca işlem yapılır.
 
 (6)
+> 🔥 **Çıkmış:** GM 2025/S14
+
 İthal eşyasının gümrük kıymetinin bir parçası olmasına karşın gümrük idaresine
 beyan edilmeyen royalti veya lisans ücreti ödemesine ilişkin KDV'nin 1 veya 2
 nolu KDV Beyannamesi ile vergi dairesine ödenmesi durumunda, gümrük idaresine
@@ -6389,6 +6403,8 @@ ispat belgesini,
 Ticaret Anlaşması (STA) ve/veya Tercihli Ticaret Anlaşması (TTA) tarafı ülkeyle
 yapılan ticarette, Genelleştirilmiş Tercihler Sistemi kapsamında uygulanan
 ikili kümülasyon çerçevesinde faydalanan ülkelere Türkiye menşeli eşyanın
+> 🔥 **Çıkmış:** GMY 2025/S40
+
 ihracında ve ayrıca Avrupa Birliği'yle işlenmemiş tarım ürünleri ile Avrupa
 Kömür ve Çelik Topluluğu ürünlerinin ticaretinde kullanılan, muhteviyatı
 eşyanın ilgili anlaşma hükümlerinden faydalanmasını sağlamak üzere taraf ülke
@@ -6422,10 +6438,14 @@ Genelleştirilmiş Tercihler Sistemi çerçevesinde ülkemizce veya ülkemize y�
 tanınan tercihli ticaret rejimi çerçevesinde eşyanın tercihli menşeini ispat
 etmek üzere Genelleştirilmiş Tercihler Sistemi Kapsamında Tercihli Rejimden
 Yararlanacak Eşyanın Menşeinin Tespitine İlişkin Kararın Ek-4'ünde yer alan
+> 🔥 **Çıkmış:** GM 2022/S9
+
 belgeye uygun basılmış ve faydalanan ülke yetkili makamlarınca ülkemizin faydalanan
 ülke olduğu durumlarda ise TOBB, TİM veya TESK'e bağlı birlik veya odalarca
 vize edilen ve gümrük müdürlüklerince ayrıca vize edilmeyen menşe ispat
 belgesini,
+
+> 🔥 **Çıkmış:** GM 2026/S66
 
 ğ) INF 4 Bilgi Formu: Tedarikçi beyanının
 gerçekliğinin ve tedarikçi beyanında yer alan bilgilerin doğruluğunun kontrol
@@ -6434,6 +6454,8 @@ edilmesi amacıyla menşe ispat belgesinin düzenleneceği gümrük idaresinin t
 tedarikçi tarafından ihracatçı ülke gümrük idaresine verilmek üzere ihracatçıya
 sunulan belgeyi veya gerekli bilgi ve belge akışının yapılmış olması kaydıyla
 ihracatın gerçekleştirildiği ülke gümrük idaresince düzenlenen belgeyi,
+
+> 🔥🔥 **Çıkmış:** GM 2023/S47 · GM 2024/S32
 
 h) İran Menşe İspat Belgesi: Türkiye ile
 İran arasındaki Tercihli Ticaret Anlaşması kapsamında tercihli rejimden
@@ -6720,6 +6742,8 @@ yabancı girdi bulunan ürünler, ancak tüm bu yabancı girdilerin vergilerinin
 ödenmiş olması şartıyla serbest dolaşıma girer ve böylece bu ürünlerin Gümrük
 Birliği kapsamında Avrupa Birliği'ne ihracında A.TR Dolaşım Belgesi
 düzenlenebilir.
+
+> 🔥 **Çıkmış:** GMY 2025/S44
 
 (5) Eşyanın Türkiye'de serbest dolaşıma
 girmesi eşyaya Türkiye menşei kazandırmaz. Serbest dolaşıma giren eşyanın
@@ -7366,6 +7390,8 @@ Yürürlük: 11/10/2023 tarihinden geçerli olmak üzere yayımı tarihinde) MÜ
 | **9** | Menşe İspat Belgesi | İran | 10 ay | - | 3 yıl |  |
 | **10** | Menşe Belgesi / Fatura beyanı | Malezya | 90 gün | 180
  gün | 3yıl |  |
+> 🔥 **Çıkmış:** GM 2024/S41
+
 | **11** | Menşe Beyanı | G.Kore | 10 ay | - | 5 yıl |  |
 | **12** | Menşe Beyanı | Singapur | 10 ay | - | 3 yıl |  |
 | **13** | Menşe Beyanı | Birleşik Krallık | 10 ay | . | 3 yıl |  |
@@ -7378,6 +7404,8 @@ Yürürlük: 11/10/2023 tarihinden geçerli olmak üzere yayımı tarihinde) MÜ
 | **17** | D-8 Menşe İspat Belgesi | Bangladeş Halk Cumhuriyeti, İran
  İslam Cumhuriyeti, Malezya, Nijerya Federal Cumhuriyeti, Pakistan İslam
  Cumhuriyeti | 10 ay | - | 3 yıl |  |
+> 🔥🔥 **Çıkmış:** GM 2024/S35 · GM 2025/S33
+
 | **18** | TR-AZ Menşe İspat Belgesi | Azerbaycan | 10 ay |  | 3 yıl |  |
 | **19** | TPS·OIC Menşe İspat Belgesi | Bahreyn Krallığı, Bangladeş Halk
  Cumhuriyeti, Birleşik Arap Emirlikleri, Fas Krallığı, İran İslam Cumhuriyeti,
@@ -7417,6 +7445,8 @@ R.G. 11 sayılı Tebliğ ile değişmeden önceki hali)*
 | *5* | *İran Menşe Belgesi* | *İran* | *10 ay* | *-* |
 | *6* | *Malezya STA Menşe
  Belgesi* | *Malezya* | *90 gün* | *180 gün* |
+> 🔥 **Çıkmış:** GM 2023/S57
+
 | *7* | *Menşe Beyanı* | *G. KoreSingapurBirleşik Krallık* | *10 ay12 ay10 ay* | *-* |
 | *8* | *Form A Menşe Belgesi
  /Fatura beyanı/Menşe beyanıMüfrez Form A Menşe
@@ -7684,6 +7714,8 @@ tarih ve 28628 sayılı R.G. -
 GGT (Mahrece İade)
 Seri No 4 değişik)[2]
 
+> 🔥 **Çıkmış:** GM 2024/S39
+
 Diğer taraftan, antrepo
 rejimi hükümlerine göre
 beyannamesi tescil edilmiş ancak taşıttan tahliyesine henüz
@@ -7718,6 +7750,8 @@ beyannamesinin 44 numaralı sütununa "............ gün ve .....
 sayılı serbest dolaşıma giriş beyannamesi ile ithali gerçekleştirilen eşyanın
 geri gönderilmesi" şerhi verilerek mahrecine iade edilir. *(11.04.2009 tarih ve 27197 sayılı
 R.G. (Mahrece İade) Seri No 3 ile değişik)*[3]
+
+> 🔥 **Çıkmış:** GM 2026/S62
 
 Kullanılmamış olduğu (bir
 defa kullanılması ile tüketilen eşya hariç olmak üzere) idarece tespit
@@ -7941,6 +7975,8 @@ kapsamı motorlu veya motorsuz özel nakil vasıtalarına ilişkin gümrük
 işlemlerinde, kişinin kendisi ve aile ünitesindeki diğer kişiler tarafından söz
 konusu beş yıllık süre içinde, bu hakkın mükerrer olarak kullanılıp
 kullanılmadığı elektronik sistemler üzerinden tespit edilir.
+
+> 🔥 **Çıkmış:** GMY 2022/S83
 
 (6) Türk vatandaşlığından çıkma izni almak
 suretiyle yabancı bir ülke vatandaşlığını kazanan kişiler bu bölümde yer alan
@@ -8787,6 +8823,8 @@ yer alan şerh konularak ilgili notere[9] gönderilir.
 **MADDE 34 -** (1) Bu bölüm kapsamı özel tertibatlı
 aracın devredilmesi veya satılması halinde aşağıda yer alan hususlar dikkate
 alınır.
+
+> 🔥 **Çıkmış:** GM 2022/S64
 
 a) Engelli kişi tarafından, başka bir
 engelli kişiye herhangi bir süre kısıtı bulunmaksızın ve gümrük vergileri
@@ -9883,6 +9921,8 @@ işlem yapılır.
 (2) İhraç edildikten sonra geri gelen
 eşyanın gümrük vergilerinden muaf olarak serbest dolaşıma girebilmesi için
 ihracat nedeniyle yararlanılan hak ve menfaat varsa bunların iade edildiğini
+> 🔥 **Çıkmış:** GM 2026/S19
+
 gösteren belgenin gümrük müdürlüğüne ibrazı gerekir. İhracat nedeniyle katma
 değer vergisi ve özel tüketim vergisi iadesinden veya istisnasından yararlanan
 eşyanın katma değer vergisi ve özel tüketim vergisi tahsil edilir.
@@ -14790,6 +14830,8 @@ elektronik sistem üzerinden kaydedilir.
 **Teknik
 nedenlerle Menşe Belgesinin reddi**(23*.06.2018 tarihli ve 30457
 sayılı mükerrer R.G.ile eklenmiştir. Yürürlük 28.05.2018)*
+
+> 🔥 **Çıkmış:** GM 2025/S32
 
 **MADDE 25/B -**(1) Menşe Belgesi bu Yönetmelikte
 öngörülen şekilde düzenlenmemiş ise teknik nedenlerle reddedilebilir. Aşağıda
@@ -20897,6 +20939,8 @@ menşeli olmayan maddelerin ithalatı esnasındaki gümrük kıymetini, bunun
 bilinmemesi veya tespit edilememesi halinde ise Taraf ülkelerden birinde
 maddeler için ödenen tespiti mümkün ilk fiyatı,
 
+> 🔥 **Çıkmış:** GMY 2023/S41
+
 n) Menşe ispat belgesi: EUR.1
 dolaşım belgesi, EUR-MED dolaşım belgesi, fatura beyanı veya EUR-MED fatura
 beyanını,
@@ -26013,6 +26057,8 @@ onaylanamaz ve vize edilemez.
 kapsamı EUR.1 dolaşım belgelerinin gümrük idarelerince incelenmesi ve vize
 edilmesi**
 
+> 🔥 **Çıkmış:** GM 2024/S33
+
 **MADDE 27-**(1) Elektronik sistem üzerinden usulüne
 uygun olarak doldurularak gümrük idaresine gönderilen EUR.1 dolaşım
 belgelerinin kontrolü elektronik sistem üzerinden yapılarak uygun olması
@@ -29782,7 +29828,9 @@ tespit ve ilan edilmesidir.
 **Maktu damga vergisi tutarları ile
 azami tutarın belirlenmesi**
 
-**MADDE 3-**(1) 27/11/2025 tarihli ve 33090 sayılı Resmî Gazete'de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 585)
+**MADDE 3-**(1) > ⚠️ **[24.11.2026 / 33440 R.G. — VUK 599]:** 2026 yılı yeniden değerleme oranı **%27,83** olarak ilan edilmiştir; 2027 yılı maktu Damga Vergisi tutarları 31.12.2026 Mükerrer R.G. paketiyle yenilenecektir.
+
+27/11/2025 tarihli ve 33090 sayılı Resmî Gazete'de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 585)
 ile 2025 yılı için yeniden değerleme oranı % 25,49 (yirmi beş virgül kırk dokuz) olarak tespit ve ilan edilmiştir.
 
 (2) 31/12/2025 tarihli ve 33124 sayılı Resmî Gazete'de yayımlanan 30/12/2025 tarihli ve 10783sayılı Cumhurbaşkanı Kararının
@@ -29900,6 +29948,8 @@ yürütür.
  ibare; Yürürlük: 28/12/2023) ihale kararı ve ihaleye ilişkin olarak ihale
  makamı ile düzenlenen sözleşmenin hükmünden yararlanılmayan kısmına isabet
  eden damga vergisi ret ve iade olunur.) | (Binde 5,69) |
+> 🔥 **Çıkmış:** GM 2025/S1
+
 | **III.
  Ticari işlemlerde kullanılan kağıtlar** |  |
 | 1. Ticari ve mütedavil senetler: |  |

@@ -8,6 +8,8 @@ Beyannamelerde kullanılan KODLARA ilişkin listeler
 
 ICC Yayın No 723 ile güncellenmiş olup, Incoterms 2020 kuralları aşağıdaki gibidir.
 
+> 🔥 **Çıkmış:** GM 2023/S71
+
 ICC 27 Eylül 2010'da Incoterms 2010 revizyonunu yayınladı. Söz konusu revizyon, 1 Ocak 2011 tarihinden itibaren uygulamaya geçecek. INCOTERMS İngilizce (International commercial terms) kelimelerinden bazı hecelerin bir araya getirilmesiyle oluşturulmuş bir terimdir. INCOTERMS'ler ICC (International Chamber of Commerce) (Milletlerarası Ticaret Odası) (MTO) tarafından hazırlanmaktadır.
 
 Incoterms 2010'da teslim şekilleri 13'den 11'e düşürülmüştür. Dört şart yürürlükten kaldırılmış, bu karşılık iki yeni teslim şekli oluşturulmuştur.[1]
@@ -35,6 +37,8 @@ Sadece cip ve cif teslim şekilleri satıcının malları sigortalamasını öng
 | CFR | Cost and Freight | Mal Bedeli/Masraflar ve Navlun |
 | CIF | Cost, Insurance And Freight | Mal Bedeli/Masraflar, Sigorta ve Navlun |
 
+> 🔥 **Çıkmış:** GM 2026/S32
+
 ## 01.01.2020 Tarihinden Önce Kullanılan Mülga Teslim Şekilleri
 
 - **DAT** – Delivered At Terminal (yeni) Terminalde Teslim (Sigorta teminatının sözleşmeye göre belirlendiği)
@@ -49,6 +53,8 @@ Sadece cip ve cif teslim şekilleri satıcının malları sigortalamasını öng
 ---
 
 ## EXW (Ex Works - İşyerinde Teslim)
+
+> 🔥 **Çıkmış:** GM 2023/S64
 
 "İş yerinde Teslim" terimi, satıcının, malları, kendi mahallinde veya ismen belirlenmiş başkaca bir yerde (örneğin işyerinde, fabrikada, depoda vb.) alıcının tasarrufuna bırakarak teslim etmesini ifade eder. Satıcı, malları herhangi bir taşıma aracına yüklemek zorunda olmadığı gibi, malların ihracatı için gümrükleme işlemleri gereken hallerde bu gümrükleme işlemlerini yerine getirmek zorunda da değildir. Tarafların, belirlenen teslim yerindeki ilgili noktayı mümkün olduğunca açık bir şekilde belirlemeleri önerilir. Zira bu noktaya kadar hasar riski ve masraflar satıcıya aittir. Alıcı ise, malların belirlenen teslim yerinde, şayet belirlenmişse üzerinde anlaşılan noktadan teslim alınmasına ilişkin tüm masraf ve riskleri üstlenir.
 
@@ -122,6 +128,8 @@ CIF kuralı, satıcının malları uygulandığı ölçüde ihracat için gümr�
 
 ## CPT (Carriage Paid To.... - Taşıma Ödenmiş Olarak)
 
+> 🔥 **Çıkmış:** GM 2023/S65
+
 "Taşıma Ödenmiş Olarak" kuralı, satıcının malları kendisinin seçtiği bir taşıyıcı veya diğer bir kişiye belirlenen yerde (eğer taraflarca böyle bir yer kararlaştırılmış ise) teslim edeceğini ve satıcının, malların belirtilen varış noktasına getirilmesi için gerekli taşıma sözleşmesini yapmak ve taşıma masraflarını ödemek zorunda olduğunu ifade eder. CPT, CIP, CFR veya CIF kuralları kullanıldığında, satıcı teslim yükümlülüğünü mallar varma yerine ulaştığında değil, malları taşıyıcıya tevdi ettiğinde yerine getirir.
 
 Bu kuralın iki kritik noktası bulunur, çünkü hasarın geçişi ve masrafların devri farklı yerlerde gerçekleşir. Tarafların, hasarın alıcıya geçeceği teslim yerini ve satıcının malların o noktaya kadar taşınması için taşıma sözleşmesi akdedeceği varma yerini sözleşmede mümkün olduğunca açık bir şekilde düzenlemeleri önerilir. Eğer malların belirlenen varma yerine ulaştırılması için birden çok taşıyıcı kullanılıyorsa, malların ilk taşıyıcıya teslimiyle, yani tamamen satıcının takdirine bağlı ve alıcının üzerinde hiçbir kontrolünün olmadığı bir noktada, hasar alıcıya geçmiş olur. Eğer taraflar hasarın daha ileriki bir aşamada (örneğin, okyanustaki bir limanda veya havaalanında) geçişini düzenlemek istiyorlarsa, satım sözleşmesinde bu hususa değinmelidir.
@@ -146,6 +154,8 @@ CIP kuralı, uygulandığı ölçüde satıcının malları ihracat için gümr�
 
 ## DDP (Delivered Duty Paid - Gümrük Resmi Ödenmiş Olarak Teslim)
 
+> 🔥 **Çıkmış:** GM 2021/S67
+
 "Gümrük Resmi Ödenmiş Olarak Teslim" kuralı, satıcının malları ithalat için gümrüklenmiş olarak ve belirlenen varma yerinde gelen taşıma aracında boşaltmaya hazır şekilde alıcının tasarrufuna bırakmakla teslim ettiğini ifade eder. Satıcı, malların belirlenen varma yerine getirilmesine ilişkin tüm hasar ve masrafları üstlenir ve malların sadece ihracı değil, ithali için de gümrükleme işlemlerini yapmakla, ihracat ve ithalat için gerekli her türlü harcı ödemekle ve tüm gümrük formalitelerini yerine getirmekle yükümlüdür.
 
 DDP kuralı satıcı açısından azami yükümlülüğü gösterir.
@@ -169,6 +179,8 @@ Tarafların, belirlenen varma yerindeki ilgili noktayı mümkün olduğunca aç�
 DAP kuralı, satıcının malları uygulandığı ölçüde ihracat için gümrüklemesini gerektirir. Ancak, satıcının malların ithalat için gümrüklenmesi, ithalat harçlarının ödenmesi ve ithalat için gerekli gümrük formalitelerinin takibine ilişkin herhangi bir yükümlülüğü yoktur. Eğer taraflar, satıcının malları ithalat için gümrüklemesi, herhangi bir ithalat harcını ödemesi veya gümrük formalitelerini yerine getirmesini istiyorlarsa, DDP terimi kullanılmalıdır.
 
 Bununla birlikte, teslim şeklinde satıcıya direkt olarak bir teminat sigortası ödeme zorunluluğu getirmemekte, satıcı ile alıcı arasında yapılacak sözleşme kapsamında bu yükümlülüğü satıcı ya da alıcıya yüklemektedir. Bu itibarla, alıcı tarafından herhangi bir sigorta ödemesi beyanı yapılmayan DAP teslim şekline konu işlemlerde alıcı-satıcı arasında düzenlenmiş olan bir sigorta sözleşmesinin olup olmadığının kıymete eklenecek unsurlar açısından irdelenmesi gerekmektedir.
+
+> 🔥 **Çıkmış:** GM 2025/S11
 
 ## DPU (Delivered at Place Unloaded - Belirlenen Yerde Boşaltılmış Olarak Teslim)
 

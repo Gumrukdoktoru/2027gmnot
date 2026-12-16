@@ -72,18 +72,24 @@ Kaynak: vergi_hesaplama_ders_notu.pdf (1 sayfa)
 
 GÜMRÜK VERGİ HESAPLAMALARI İthalatta Vergi · Matrah · Min-Max · Nispi/Maktu
 Tek Sayfa Özet · Gümrük Koçu — Ufuk Çetintaş
+> 🔥 **Çıkmış:** GMY 2023/S49
+
 SIRA İthalatta Vergi Hesaplama Sırası
 1 · GÜMRÜK VERGİSİ → 2 · TRT BANDROL → 3 · ÖTV → 4 · KDV (EN SON)
 Gümrük Kıymeti = Mal Bedeli + Navlun + Sigorta + Yurt Dışı Giderler (CIF + Y.dışı gider) → G.V · İGV · EMY · Anti-Damping · Kültür Fonu'nun ortak
 matrahıdır.
 3 FAKTÖR
 MATRAH Matrah Kademeleri TEMEL Vergi Hesabı Faktörleri
+> 🔥 **Çıkmış:** GMY 2021/S66
+
 1 Gümrük Kıymeti üzerinden(CIF + Yurt Dışı G.V + İGV + EMY + Anti-Damp. + Kültür Fonu ▸ 1. Tarife sınıflandırması (GTİP)
 Giderler) ▸ 2. Eşyanın menşei (ekonomik milliyet)
 2 Bandrol Matrahı(ÖTV hariç KDV matrahı): Güm. Kıymeti + İthalat vergileri + Y.İçi TRT Bandrol ▸ 3. Eşyanın gümrük kıymeti (satış bedeli)
 Giderler Ad-Valorem: matrah = gümrük kıymeti
 3 ÖTV Matrahı(KDV hariç matrah): Güm. Kıymeti + İthalat vergileri + Y.İçi Giderler ÖTV (değer üzerinden)
 4 KDV MatrahıGüm. Kıymeti + İthalat vergileri + Y.İçi Giderler KDV
+
+> ⚠️ **[24.07.2025 / 7555 s.K. — KDVK md. 21/ç Güncelleme]:** 4760 sayılı ÖTV Kanunu md. 16/4 uyarınca **teminat karşılığı ithal edilen (I) sayılı liste mallarda teminata bağlanan ÖTV tutarı da KDV matrahına DAHİL EDİLİR** (GM 2026/S43'te yeni kural uygulandı; 2025/S15 eski kurala göre sorulmuştu).
 NİSPİ ↔ MAKTU Min-Max Karşılaştırma Kuralı ÖRNEK İGV Hesabı
 ▸ Genelde nispi (%) oran; bazen maktu vergi (USD/kg, USD/adet) birlikte uygulanır
 Veri: Kıymet 10.000 USD · 100 kg
@@ -168,10 +174,14 @@ b) 1994 Gümrük Tarifeleri ve Ticaret Genel Anlaşmasının VII nci Maddesinin,
 ## Sayfa 5
 
 Komiteler
+> 🔥 **Çıkmış:** GM 2024/S11
+
 GÜMRÜK TARİFELERİ VE TİCARET GENEL ANLAŞMASININ VII. MADDESİNİN
 UYGULANMASINA İLİŞKİN ANLAŞMA GENEL TANITICI AÇIKLAMA
 MİLLETLERARASI SÖZLEŞME Karar Sayısı: 93/4690 Karar Tarihi : 27/07/1993
 Madde 18 - Bu Anlaşmaya göre kurulacak komiteler şunlardır:
+> 🔥 **Çıkmış:** GM 2023/S61
+
 1. Tüm Taraf ülke temsilcilerinden oluşacak bir Gümrük Kıymeti Komitesi (bundan böyle Komite
 olarak anılacaktır) kurulacaktır. Kendi Başkanını seçecek olan bu Komite, normal olarak yılda bir kez, diğer
 durumlarda bu Anlaşmanın ilgili hükümlerinin öngördüğü zamanlarda, herhangi bir Taraf ülke gümrük
@@ -217,6 +227,8 @@ olan
 Kur’lar
 Hangi tarihteki kur?
 GK MADDE 30-
+> 🔥 **Çıkmış:** GMY 2024/S25
+
 Fatura veya diğer belgelerde yazılı yabancı paralar, gümrük yükümlülüğünün başladığı tarihte
 yürürlükte olan T.C. Merkez Bankası döviz satış kurları üzerinden Türk Lirasına çevrilir.
 Hatırlatma !
@@ -484,6 +496,8 @@ sırada eşya bedelinin fiilen ödenmemiş olması halinde, ödemenin gerçekle�
 
 ## Sayfa 27
 
+> 🔥 **Çıkmış:** GM 2023/S76
+
 Önce klasik yöntemle eşyanın gümrük kıymeti bulunur.Sonra verilen gözetimle kıyaslanır. Gözetimli Sorular
 27
 
@@ -596,6 +610,8 @@ Amortisman
 (Kullanmak için getiren)
 var
 yok Gümrükte ÖTV -
+> 🔥 **Çıkmış:** GM 2022/S91
+
 İlk yıl % 20-diğer yıllar % 10 (6.yıl dahil)
 (Ör; 2020 model ve 2020 alındı-2023
 Model ve fatura yılı aynı
@@ -603,6 +619,8 @@ ithal edildi)
 (0-1 yaş=ilk yıl indirim yok)
 2021-% 20,2022-% 10,2023-% 10 ..
 (toplam % 40 gibi)
+> 🔥 **Çıkmış:** GM 2025/S16
+
 İlk yıl % 20-diğer yıllar % 10 (6.yıl dahil)
 (Ör; 2020 model ve 2021 alındı-2023
 Amortisman Gümrük Model ve fatura yılı farklı (1 yıldan fazla değil)
@@ -611,6 +629,8 @@ ithal edildi)
 var Vergisi Yok Fatura yılından itibaren amortisman yap
 2021-% 20,2022-% 10,2023-% 10 ..
 (toplam % 40 gibi)
+> 🔥 **Çıkmış:** GM 2023/S84
+
 her yıl için % 10 (6.yıl dahil)
 (Ör; 2020 model ve 2022 alındı-2024
 Model ve fatura yılı farklı (1 yıldan fazla )
@@ -839,6 +859,8 @@ Vergici Bey
 
 ## Sayfa 56
 
+> 🔥 **Çıkmış:** GMY 2023/S47
+
 Veri ya da komut yüklü bilgi taşıyıcılarının gümrük kıymetinin belirlenmesi (Gk Md 29)
 Bilgi Taşıyıcıların Kıymeti
 • Bilgisayarlarda kullanılmak üzere,
@@ -884,6 +906,8 @@ Gümrük Vergisi : Gümrük Vergisi Matrahı * Gümrük Vergi Oranı
 **EMY Vergisi : Gümrük Vergisi Matrahı * EMY Oranı**
 
 **İGV-Nispi Vergi Hesaplamaları**
+
+> 🔥 **Çıkmış:** GM 2024/S24
 
 Adım 1- Nispi vergi hesaplanır
 
@@ -936,6 +960,8 @@ CIF Değer + Gümrük Vergileri
 GÜMRÜKLENMİŞ DEĞER (İhraç)
 
 FOB Değer + Gümrük Vergileri
+
+> 🔥 **Çıkmış:** GMY 2022/S38
 
 **BİLGİ : ****Damga Vergisi-Kültür Fonu-Ticari Bandrol Ücreti-DFİF**** ****Gümrük Vergisi tanımına girmez!!**
 
@@ -1105,17 +1131,25 @@ Gram ,karat’ın 1/5 i dir.
 
 **GÜMRÜK KIYMETİ**
 
+> 🔥 **Çıkmış:** GMY 2026/S25
+
 **MADDE 24- 1. ****İthal eşyasının gümrük kıymeti, eşyanın satış bedelidir.** Satış bedeli, Türkiye'ye ihraç amacıyla yapılan satışta  inci maddelere göre gerekli düzeltmelerin de yapıldığı, **fiilen ödenen veya ödenecek fiyattır. **
 
 a) **Fiilen ödenen veya ödenecek fiyat**, ithal eşyası için alıcının, satıcıya veya satıcı yararına yaptığı veya yapması gereken ödemelerin toplamıdır. Bu fiyat, ithal eşyasının **satış koşulu olarak**, alıcının satıcıya veya satıcının bir yükümlülüğünü karşılamak üzere üçüncü bir kişiye yaptığı veya yapacağı tüm ödemeleri kapsar. Ödemeler, para transferi şeklinde olabileceği gibi, akreditif veya ciro edilebilir bir kıymetli evrak kullanılarak ya da doğrudan veya dolaylı yapılabilir.
 
 **GÜMRÜK KIYMETİNE DAHİL EDİLMEZ.**
 
+> 🔥 **Çıkmış:** GM 2021/S4
+
 **MADDE 28-** İthal eşyasının fiilen ödenen veya ödenecek fiyatından **ayırt edilebilmeleri **koşuluyla aşağıdaki giderler **gümrük kıymetine dahil edilmez:**
 
 a) Eşyanın, Türkiye Cumhuriyeti Gümrük Bölgesi ile Türkiye'nin anlaşmalarla dahil olduğu gümrük birliği gümrük bölgelerine giriş yerine varışından sonra yapılan nakliye ve sigorta giderleri,
 
+> 🔥🔥 **Çıkmış:** GM 2022/S92 · GM 2024/S27
+
 b) Sınai tesis, makina veya teçhizat gibi, ithal eşyası için ithalattan sonra yapılan inşa, kurma, montaj, bakım veya teknik yardıma ilişkin giderler,
+
+> 🔥🔥 **Çıkmış:** GM 2023/S79 · GM 2025/S20
 
 c) İthal eşyasının satışıyla ilgili olarak bir finansman anlaşması uyarınca **alıcı tarafından üstlenilen faiz giderleri;**** **
 
@@ -1141,6 +1175,8 @@ b) Türkiye'ye ihraç amacıyla satışında bir **satış koşulu olmaması kay
 
 Fiilen ödenen veya ödenecek fiyat, ithal eşyasının fiyatıdır. Bu nedenle, alıcının satıcıya yaptığı, ithal eşyası ile ilgili olmayan, temettü ödemeleri veya diğer ödemeler gümrük kıymetine dahil değildir.
 
+> 🔥 **Çıkmış:** GMY 2023/S79
+
 27-b-iv) İthal eşyasının üretimi için gereken ve Türkiye dışında gerçekleştirilen mühendislik, geliştirme, sanat ve çizim çalışmaları, plan ve taslak hazırlama hizmetleri; ARAŞTIRMA VE İLK DİZAYN TASLAK GİDERLERİ OLMASI HALİNDE GÜMRÜK KIYMETİNE DAHİL EDİLMEZ.
 
 GY.51.İthal ülkesinde alınan **ilave** posta ve kargo ücretleri fiilen ödenen veya ödenecek fiyata ilave edilmez.
@@ -1157,6 +1193,8 @@ ii) Gümrük işlemleri sırasında söz konusu eşya ile tek eşya muamelesi g�
 
 iii) İşçilik ve malzeme giderleri dahil ambalaj bedeli;
 
+> 🔥🔥🔥 **Çıkmış:** GM 2021/S84 · GM 2021/S89 · GM 2022/S94 · GM 2023/S77 · GM 2024/S26 · GM 2026/S41
+
 b) İthal eşyasının üretiminde ve ihraç amacıyla satışında kullanılmak üzere, alıcı tarafından doğrudan veya dolaylı olarak, bedelsiz veya düşük bedelle sağlanan, fiilen ödenen veya ödenecek fiyata dahil edilmemiş olan aşağıda sayılan mal ve hizmetlerin kıymetinden verilecek uygun miktardaki pay;
 
 i) İthal eşyasına katılan malzeme, aksam, parça ve benzerleri,
@@ -1165,17 +1203,25 @@ ii) İthal eşyasının üretimi sırasında kullanılan araç, gereç, kalıp v
 
 iii) İthal eşyasının üretimi sırasında tüketilen maddeler,
 
+> 🔥 **Çıkmış:** GMY 2023/S79
+
 iv) İthal eşyasının üretimi için gereken ve Türkiye dışında gerçekleştirilen mühendislik, geliştirme, sanat ve çizim çalışmaları, plan ve taslak hazırlama hizmetleri;* ****EK-8*** 2. Alıcı tarafından satın alma veya finansal kiralama yoluyla sağlanan unsurlarda, ilave konusu olan, satın alma veya finansal kiralama bedelidir. Kamunun kullanımına açık bulunan unsurlarla ilgili olarak, **kopyalarını çıkarma giderleri dışında bir ilave yapılmaz.**
+
+> 🔥🔥 **Çıkmış:** GM 2022/S98 · GM 2026/S39
 
 c) Kıymeti belirlenecek eşyanın satış koşulu gereği, alıcının doğrudan veya dolaylı olarak ödemesi gereken, fiilen ödenen veya ödenecek fiyata dahil edilmemiş olan royalti ve lisans ücretleri;
 
 **EK8-****royalti ve lisans ücretleri;** patent, ticari marka ve telif hakları için yapılan ödemeleri de kapsar.* *
+
+> 🔥 **Çıkmış:** GM 2023/S67 · GM 2023/S80
 
 d) İthal eşyasının tekrar satışı veya diğer herhangi bir şekilde elden çıkartılması ya da kullanımı sonucu doğan hâsılanın, doğrudan veya dolaylı olarak satıcıya intikal eden kısmı;
 
 e) Eşyanın, Türkiye Cumhuriyeti Gümrük Bölgesi ile Türkiye'nin anlaşmalarla dahil olduğu gümrük birliği gümrük bölgelerine giriş yerine varışından sonra yapılan nakliye ve sigorta giderleri,**hükmü** **saklı kalmak üzere**, ithal eşyası için Türkiye'deki giriş liman veya yerine kadar yapılan nakliye ve sigorta giderleri ile eşyanın giriş liman veya yerine kadar nakliyesi ile ilgili olarak yapılan yükleme ve elleçleme giderleri.* *
 
 **GY.51.**İthal ülkesinde alınan posta ve kargo ücretleri fiilen ödenen veya ödenecek fiyata ilave edilir.
+
+> 🔥 **Çıkmış:** GM 2026/S37
 
 **GY.51(9)** Navlun makbuzu ve/veya sigorta poliçesinin ibrazının imkansız olduğu veya kabul edilebilir nitelikte bulunmadığı hallerde, yükümlü tarafından nedenleri de belirtilerek verilecek bir dilekçe ile bu durumun bildirilmesi suretiyle; emsal navlun ve/veya sigorta gideri fiilen ödenen veya ödenecek fiyata eklenir. Vergi kaybı söz konusu olmaması ve yükümlünün talep etmesi halinde, ithal eşyasının FOB kıymetinin % 10 unun navlun ve % 3 ünün sigorta bedeli olarak ithal eşyasının fiilen ödenen veya ödenecek fiyatına eklenebilir. Ancak, 71.08 tarife pozisyonunda yer alan eşyanın sigorta poliçesi veya navlun faturasının ibraz edilememesi halinde, vergi kaybı olmaması kaydıyla, işlemler eşyanın faturasında belirtilen teslim şekli esas alınarak tekemmül ettirilir
 
@@ -1963,6 +2009,8 @@ DFİF: 500KGX0,08 CENTX1TL = 40 TL
 
 4105.10 ve 4106.21 GTP'na dâhil **kromlu deriler** FOB ihraç bedelinin % 20'si karşılığı TL.* *
 
+> 🔥 **Çıkmış:** GM 2024/S64
+
 14 - 5201.00 Pamuk (Karde edilmemiş veya penyelenmemiş) (Hidrofil veya ağartılmış pamuklar hariç) **0 (sıfır) Cent/Kg karşılığı TL.**
 
 5203.00.00.00 Pamuk (kadre edilmiş veya penyelenmiş) **0 (Sıfır) Cent/Kg. karşılığı TL**.
@@ -2396,6 +2444,8 @@ Türkiye’deki ardiye ve gümrük müşavirlik hizmetleri
 **📌**** Sonuç:**
 
 **Bu ithalat işlemi için hesaplanacak toplam gümrük vergisi tutarı 110 EUR’dur.**
+
+> 🔥 **Çıkmış:** GM 2022/S99
 
 **Her iki kalem için de Gümrük Vergisi oranı %4,5 olup, birim fiyatlara göre sınır değerler (min–max) uygulanmıştır.**
 
@@ -2843,6 +2893,8 @@ c) 2.000 m³'den sonraki her 2.000 m³ için 1.000.000 TL (2.000 m³'ün alt�
 
 ç) Bir antrepo için hesaplanan **G****ötürü teminatın 40.000.000 TL'yi aşması** durumunda aşan miktar dikkate alınmaz.
 
+> 🔥 **Çıkmış:** GM 2024/S84
+
 (5) Antrepo işleticilerince yaygın götürü teminatın kullanılacağı antrepo sayısının **5 ve üzeri** olduğu durumda, ikinci fıkra uyarınca hesaplanan götürü teminatların toplam tutarının **% 75'i kadar yaygın götürü teminat verilebilir.**** (40.000 tl /100x75 = 30.000.000 tl ****indirimli ****Y.G.T) **
 
 **ÖRNEK SORU:** Ela Firması 10.000 m² kapalı alan 15.400 m² açık alan olmak üzere toplamda 25.400 m² Genel antrepo açmak istemektedir. Teminat olarak vereceği tutarı hesaplayınız?
@@ -2935,7 +2987,9 @@ TOPLAM ALAN : 25.400 m²  - **1.000 m²**** = 24.400**** ****m²**** yapar. **
 
 **5 antrepo toplam Teminat: **9.000.000 TL+6.000.000 TL+15.000.000 TL+22.000.000 TL+26.000.000 TL = 78.000.000 TL yapar.
 
-Soruda bana indirimli yaygın götürü teminatı sormuş. Götürü teminatta üst sınır 40.000.000 tl dir. İndirimli Yaygın götürü teminat için ise %25 indirim olacağından **30.000.000 tl olur**.
+~~Soruda bana indirimli yaygın götürü teminatı sormuş. Götürü teminatta üst sınır 40.000.000 tl dir. İndirimli Yaygın götürü teminat için ise %25 indirim olacağından 30.000.000 tl olur.~~
+
+> ⚠️ **[DÜZELTME — GY 527/2-ç ve 527/5]:** 40.000.000 TL üst sınırı **tek bir antrepo için** geçerlidir (`"Bir antrepo için hesaplanan götürü teminatın 40.000.000 TL'yi aşması..."`), 5 antreponun toplamına uygulanmaz. Her 5 antrepo ayrı ayrı 40M TL'nin altında olduğundan toplam 78.000.000 TL üzerinden %25 indirim uygulanır: `78.000.000 × %75 =` **58.500.000 TL**.
 
 **ÖRNEK SORU:** **Ela Firması 16000 m³  -  26000 m³  -10000 m²  olmak üzere 3 adet antrepoya sahiptir. ****İndirimli ****Yaygın Götürü Teminat****tan yararlanmak için başvurusunu yapmıştır. Yetkili makam bu başvuru için aşağıdakilerden hangisini yapar****?**
 
@@ -4904,7 +4958,7 @@ Toplam Ödenmesi gereken CEZA ise
 Fatura bedeli = 4.600 TL
 GÜMRÜK KANUNU 234. Maddenin 4. Fıkrasına istinaden
 Yurt dışı gider = 400 TL 241/1 olacaktır. (60 TL)
-Yurt içi gider (Bey. Tesc. Tar. Kadar) = 200 TL (2023 yılı güncel 241/1 tutarı 523 TL)
+Yurt içi gider (Bey. Tesc. Tar. Kadar) = 200 TL (2023 yılı 241/1 tutarı 523 TL · **2026: 1.494 TL · 01.01.2027: 1.909 TL**, GGT Seri No: 219; ayrıca 27.11.2026 itibarıyla gecikme zammı **%3,2**, tecil faizi **%29**)
 G.V: %3,7 – KDV %8 27.
 Gümrük Kıymeti 4.600 TL + 400 TL = 5.000 TL GÜMRÜK KIYMETİ 1.000 USD * 2 TL = 2.000 TL
 G.V.= A.TR eşliğinde geldiği için G.V. hesaplanmaz. 100 TL İstanbul’da boşaltma gideri
@@ -4995,6 +5049,8 @@ Altınsoy Gümrük Eğitim ve Danışmanlık Hizmetleri 505
 
 33. 2025/06 SAYILI GENELGE UYARINCA;
 20.000 TL Gümrük Kıymeti ÖNCE GÜMRÜK KIYMETİ,
+> 🔥 **Çıkmış:** GMY 2025/S25
+
 G.V %10 – KDV %18 – ÖTV %40 İthalat konusu taşıtların kıymeti için öncelikle, yükümlüsünce
 ibraz edilen, taşıta ilişkin FATURA DİKKATE ALINACAKTIR.
 GÜMRÜK KANUNU – Md. 167
@@ -5696,6 +5752,8 @@ dahil edilmesi gerekir. Ancak Dahili vergiler ayrıca DİPLOMATİK İNDİRİM %1
 SATIN ALMAK KOMİSYONU : 1.000 USD
 ARACIN ALIŞ FİYATI= 45.000 EUR
 (Yurt içi gidere girer dolayısıyla ÖTV + KDV matrahına
+> 🔥 **Çıkmış:** GMY 2024/S22
+
 girmesi gerekir) Eski model eşya ve taşıtların model yılındaki fiyatından
 Gümrük Vergilerine esas alınacak fiyatını tespit etmek amacı
 GÜMRÜK KIYMETİ: 90.000 USD CİF + 10.000 USD Üretim
@@ -6114,6 +6172,8 @@ VERGİNİN ALTINDA MAXİMUM VERGİNİN ÜZERİNDE
 OLACAKTIR.
 - 6 yaşa kadar (6 yaş dahil), AMORTİSMAN DÜŞÜLECEKTİR.
 TOPLAM ÖDENECEK VERGİ: 80 EURO + 30 EURO = 110 EURO
+> 🔥 **Çıkmış:** GM 2024/S22
+
 - 6 YAŞINDAN DAHA ESKİ MODELLER İÇİN İSE model
 yılındaki kıymetinin %20'si Gümrük Vergilerine esas 109. ÖDENECEK KDV SORULMUŞ.
 kıymet olarak alınacaktır.
@@ -6161,6 +6221,8 @@ GÖZETİM KIYMETİ İÇİN Y.DIŞINA TUTAR: 10.000 TL
 %10 GÜM. VERG. - %20 KDV
 23/11/2023 TARİHLÎ VE 7846 SAYILI CUMHURBAŞKANI
 KARARININ EKİ KARAR
+> 🔥 **Çıkmış:** GM 2024/S29
+
 MADDE 1- (1) İthalatta gözetim uygulanması hakkında ilgili
 mevzuat uyarınca, gözetim uygulamasına tabi tutulan
 mallara ilişkin gümrük beyannamelerinde beyan olunan ve

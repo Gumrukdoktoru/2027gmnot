@@ -29,6 +29,8 @@ bulunmaktadır.
 
 ## Sayfa 3
 
+> 🔥 **Çıkmış:** GM 2026/S71
+
 ➢ (STA), Taraf ülkelerin kendi aralarında Gümrük Vergisi ve
 kısıtlamalarını KALDIRMALARI,
 ✓ Ancak ÜÇÜNCÜ ÜLKELERE KARŞI Ortak Gümrük Tarifesi
@@ -79,7 +81,7 @@ KOSOVA FAS TUNUS MAKEDONYA
 EFTA KARADAĞ BOSNA HERSEK ARNAVUTLUK
 AB TARIM KATAR VENEZUELA BİRLEŞİK KRALLIK
 SURİYE
-AB AKÇT UKRAYNA BİRLEŞİK ARAP EMİR.
+AB AKÇT UKRAYNA *(yürürlük 01.10.2026, vergi indirimleri 01.01.2027 — CBK 11992)* BİRLEŞİK ARAP EMİR.
 (Askıya Alındı. 06.12.2011)
 ÜRDÜN (Yürürlükten kalktı. 22 kasım 2018)
 YÜRÜRLÜKTE OLAN TERCİHLİ TİCARET ANLAŞMALARI (TTA)
@@ -99,6 +101,8 @@ D) Makedonya
 E) Şili
 
 ## Sayfa 9
+
+> 🔥 **Çıkmış:** GM 2026/S76
 
 EŞYANIN TERCİHLİ REJİMDEN YARARLANMA KOŞULLARI
 ➢ Eşya, anlaşma kapsamında olmalı
@@ -704,7 +708,7 @@ KOSOVA FAS TUNUS MAKEDONYA
 EFTA KARADAĞ BOSNA HERSEK ARNAVUTLUK
 AB TARIM KATAR VENEZUELA BİRLEŞİK KRALLIK
 SURİYE
-AB AKÇT UKRAYNA BİRLEŞİK ARAP EMİR.
+AB AKÇT UKRAYNA *(yürürlük 01.10.2026, vergi indirimleri 01.01.2027 — CBK 11992)* BİRLEŞİK ARAP EMİR.
 (Askıya Alındı. 06.12.2011)
 ÜRDÜN (Yürürlükten kalktı. 22 kasım 2018)
 YÜRÜRLÜKTE OLAN TERCİHLİ TİCARET ANLAŞMALARI (TTA)
@@ -1246,6 +1250,8 @@ C) I ve II
 ## Sayfa 92
 
 SORU: 2023 GM
+> 🔥 **Çıkmış:** GM 2023/S54
+
 51. Aşağıda yer alan menşe ispat belgelerinden
 hangisi/hangileri gümrük idarelerince vize edilmemektedir?
 I) Form A Menşe Belgesi
