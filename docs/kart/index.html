@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Gümrük Doktoru · 2027 Akıllı Kart &amp; Quiz Stüdyosu</title>
+<style>
+  :root {
+    --bg: #f6f4ef;
+    --surface: #ffffff;
+    --surface-2: #f1eee7;
+    --ink: #162231;
+    --ink-soft: #4b5a6b;
+    --muted: #7b8896;
+    --border: #e2ddd2;
+    --navy: #14365d;
+    --navy-2: #1f4e82;
+    --amber-bg: #fff7e6;
+    --amber-bd: #f0b429;
+    --amber-ink: #8a5200;
+    --ok: #157f4b;
+    --ok-bg: #e7f6ee;
+    --warn: #b45309;
+    --warn-bg: #fef3c7;
+    --err: #b91c1c;
+    --err-bg: #fee2e2;
+    --radius: 16px;
+    --shadow: 0 10px 30px rgba(20, 54, 93, 0.08);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    background: linear-gradient(135deg, #102a47 0%, #1c4470 100%);
+    color: #fff;
+    padding: 18px 20px 16px;
+    border-bottom: 3px solid #d99b26;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  .head-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand h1 { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.2px; }
+  .brand p { margin: 2px 0 0; font-size: 13px; color: #cbd8e6; }
+  .stats-mini { display: flex; gap: 8px; flex-wrap: wrap; }
+  .pill {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .pill strong { color: #ffd166; }
+
+  nav.modes {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 20;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+  }
+  .modes-inner {
+    max-width: 980px; margin: 0 auto; padding: 8px 14px;
+    display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+  }
+  .mode-btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--ink-soft);
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s;
+  }
+  .mode-btn.active {
+    background: var(--navy);
+    color: #fff;
+    border-color: var(--navy);
+  }
+
+  main { max-width: 980px; margin: 18px auto 60px; padding: 0 14px; }
+
+  .filters {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .quick-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink-soft);
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .chip.active { background: #14365d; color: #fff; border-color: #14365d; }
+  .chip.hot.active { background: #b45309; border-color: #b45309; }
+  .chip.err.active { background: #b91c1c; border-color: #b91c1c; }
+
+  .filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .filter-row select, .filter-row input {
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--ink);
+    border-radius: 10px;
+    padding: 8px 11px;
+    font-size: 13.5px;
+    font-family: inherit;
+  }
+  .filter-row input { flex: 1 1 200px; min-width: 160px; }
+  .filter-row select { flex: 0 1 220px; }
+  .count-label { font-size: 12.5px; color: var(--muted); font-weight: 600; margin-left: auto; }
+
+  .progress-bar-wrap {
+    height: 6px; background: var(--border); border-radius: 999px; overflow: hidden; margin-bottom: 14px;
+  }
+  .progress-bar { height: 100%; background: linear-gradient(90deg, #14365d, #d99b26); width: 0%; transition: width 0.25s; }
+
+  /* Card Stage */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 22px 22px 20px;
+    position: relative;
+  }
+  .card-meta {
+    display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 14px;
+    font-size: 12px; font-weight: 600;
+  }
+  .badge {
+    padding: 3px 9px; border-radius: 6px; background: var(--surface-2); color: var(--ink-soft);
+  }
+  .badge.new27 { background: var(--amber-bg); color: var(--amber-ink); border: 1px solid var(--amber-bd); }
+  .badge.hot { background: #fff1f2; color: #be123c; }
+  .badge.box1 { background: var(--err-bg); color: var(--err); }
+  .badge.box2 { background: var(--warn-bg); color: var(--warn); }
+  .badge.box3 { background: var(--ok-bg); color: var(--ok); }
+  .card-index { margin-left: auto; color: var(--muted); font-size: 12.5px; }
+
+  .question-text {
+    font-size: 19px; font-weight: 700; color: var(--ink); line-height: 1.45; margin: 8px 0 16px;
+  }
+  .hint-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+  .btn-ghost {
+    border: 1px dashed var(--border); background: transparent; color: var(--ink-soft);
+    padding: 6px 12px; border-radius: 8px; font-size: 12.5px; font-weight: 600; cursor: pointer;
+  }
+  .btn-ghost:hover { background: var(--surface-2); }
+  .hint-box { font-size: 13px; color: var(--navy-2); font-weight: 600; background: #eef4fb; padding: 5px 10px; border-radius: 8px; }
+
+  .reveal-btn {
+    width: 100%; padding: 13px; border: none; border-radius: 12px;
+    background: var(--navy); color: #fff; font-size: 15px; font-weight: 700;
+    cursor: pointer; transition: background 0.15s;
+  }
+  .reveal-btn:hover { background: var(--navy-2); }
+
+  .answer-panel {
+    margin-top: 16px; padding-top: 16px; border-top: 2px solid var(--surface-2);
+    animation: fadeIn 0.2s ease;
+  }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  .answer-text { font-size: 16px; color: var(--ink); margin: 0 0 12px; }
+  .trap-box {
+    background: #fff8f1; border-left: 4px solid #ea580c; padding: 10px 12px;
+    border-radius: 8px; font-size: 13.5px; color: #7c2d12; margin-bottom: 10px;
+  }
+  .alert27-box {
+    background: var(--amber-bg); border: 1px solid var(--amber-bd); padding: 10px 12px;
+    border-radius: 8px; font-size: 13.5px; color: var(--amber-ink); margin-bottom: 10px;
+  }
+  .src-line { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+
+  .rate-row {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 16px;
+  }
+  .rate-btn {
+    border: none; border-radius: 11px; padding: 11px 8px; font-size: 13.5px; font-weight: 700;
+    cursor: pointer; transition: transform 0.1s;
+  }
+  .rate-btn:active { transform: scale(0.98); }
+  .rate-err { background: var(--err-bg); color: var(--err); }
+  .rate-warn { background: var(--warn-bg); color: var(--warn); }
+  .rate-ok { background: var(--ok-bg); color: var(--ok); }
+
+  .nav-row {
+    display: flex; justify-content: space-between; align-items: center; margin-top: 14px; gap: 8px;
+  }
+  .nav-btn {
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+    padding: 9px 16px; border-radius: 10px; font-size: 13.5px; font-weight: 600; cursor: pointer;
+  }
+  .nav-btn:hover { background: var(--surface-2); }
+  .kbd-hint { font-size: 12px; color: var(--muted); text-align: center; }
+
+  /* Cloze Mode */
+  .cloze-sentence {
+    font-size: 18px; line-height: 1.75; background: var(--surface-2); padding: 18px;
+    border-radius: 12px; margin: 10px 0 16px;
+  }
+  .cloze-blank {
+    display: inline-block; min-width: 90px; text-align: center;
+    background: #14365d; color: #fff; padding: 2px 12px; margin: 0 3px;
+    border-radius: 8px; font-weight: 700; cursor: pointer; user-select: none;
+    transition: all 0.15s;
+  }
+  .cloze-blank.open {
+    background: var(--ok-bg); color: var(--ok); border: 1.5px solid var(--ok);
+  }
+
+  /* Quiz Mode */
+  .quiz-opts { display: flex; flex-direction: column; gap: 9px; margin: 14px 0; }
+  .quiz-opt {
+    text-align: left; border: 1.5px solid var(--border); background: #fff;
+    padding: 12px 14px; border-radius: 11px; font-size: 14.5px; color: var(--ink);
+    cursor: pointer; transition: all 0.15s; line-height: 1.45;
+  }
+  .quiz-opt:hover:not(:disabled) { border-color: var(--navy); background: #f8fbff; }
+  .quiz-opt.correct { border-color: var(--ok); background: var(--ok-bg); color: #0f5132; font-weight: 600; }
+  .quiz-opt.wrong { border-color: var(--err); background: var(--err-bg); color: #842029; }
+  .quiz-score { display: flex; gap: 12px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+
+  /* List Mode */
+  .list-grid { display: flex; flex-direction: column; gap: 10px; }
+  .list-item {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .list-item h3 { margin: 6px 0; font-size: 15.5px; }
+  .list-item p { margin: 4px 0; font-size: 14px; color: var(--ink-soft); }
+
+  .empty-state {
+    text-align: center; padding: 48px 20px; background: var(--surface);
+    border: 1px dashed var(--border); border-radius: var(--radius); color: var(--muted);
+  }
+  footer.tools {
+    margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between;
+    font-size: 12.5px; color: var(--muted);
+  }
+  @media (max-width: 600px) {
+    header { padding: 14px 12px; }
+    .brand h1 { font-size: 16.5px; }
+    .brand p { font-size: 12px; }
+    .modes-inner { flex-wrap: wrap; padding: 6px 10px; }
+    .mode-btn { flex: 1 1 46%; text-align: center; padding: 7px 8px; font-size: 12.5px; }
+    main { padding: 0 10px; margin-top: 12px; }
+    .filters { padding: 10px; }
+    .filter-row select, .filter-row input { flex: 1 1 100%; width: 100%; max-width: 100%; min-width: 0; }
+    .card { padding: 16px 14px; }
+    .question-text { font-size: 16.5px; overflow-wrap: anywhere; }
+    .cloze-sentence { font-size: 15.5px; padding: 14px; }
+    .kbd-hint { display: none; }
+    .rate-row { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head-row">
+    <div class="brand">
+      <h1>Gümrük Doktoru · 2027 Akıllı Kart &amp; Quiz Stüdyosu</h1>
+      <p>Ortak Çekirdek (82 ana madde) + 2026–2027 Güncel Mevzuat · Sıfır kurulum, çevrimdışı çalışır</p>
+    </div>
+    <div class="stats-mini" id="topStats"></div>
+  </div>
+</header>
+
+<nav class="modes">
+  <div class="modes-inner">
+    <button class="mode-btn active" data-mode="flip">🗂️ Kart Çevir (Leitner)</button>
+    <button class="mode-btn" data-mode="cloze">✏️ Boşluk Doldur</button>
+    <button class="mode-btn" data-mode="quiz">⚡ 4'lü Hızlı Quiz</button>
+    <button class="mode-btn" data-mode="list">📋 Föy / Arama Listesi</button>
+  </div>
+</nav>
+
+<main>
+  <section class="filters">
+    <div class="quick-chips" id="quickChips">
+      <button class="chip active" data-preset="all">Tümü</button>
+      <button class="chip hot" data-preset="new27">🔥 2027 Yeni &amp; Değişen</button>
+      <button class="chip hot" data-preset="superhot">🔥🔥🔥 En Sıcak (5+ soru)</button>
+      <button class="chip err" data-preset="wrong">❌ Yanlışlarım (<span id="wrongCount">0</span>)</button>
+      <button class="chip" data-preset="due">📦 Tekrar Bekleyenler</button>
+    </div>
+    <div class="filter-row">
+      <select id="topicFilter"><option value="">Tüm Konular</option></select>
+      <select id="examFilter">
+        <option value="">GM + GMY + 2027</option>
+        <option value="2027-YENI">Yalnız 2027 Yeni (24)</option>
+        <option value="GM">GM Çekirdek</option>
+        <option value="GMY">GMY Çekirdek</option>
+      </select>
+      <input type="search" id="searchInput" placeholder="Ara: GK 241, 1.909, kıymet, antrepo...">
+      <button class="nav-btn" id="shuffleBtn" title="Desteyi karıştır">🔀 Karıştır</button>
+      <span class="count-label" id="deckCount">0 kart</span>
+    </div>
+  </section>
+
+  <div class="progress-bar-wrap"><div class="progress-bar" id="progressBar"></div></div>
+  <div id="stage"></div>
+
+  <footer class="tools">
+    <span>İlerleme bu tarayıcıda otomatik saklanır (localStorage).</span>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn-ghost" id="exportWrongBtn">Yanlışları İndir (JSON)</button>
+      <button class="btn-ghost" id="resetBtn">İlerlemeyi Sıfırla</button>
+    </div>
+  </footer>
+</main>
+
+<script src="kartlar.js"></script>
+<script>
+(function() {
+  const CARDS = (window.GD_KARTLAR || []);
+  const STORE_KEY = "gd_2027_kart_progress_v1";
+  let prog = {};
+  try { prog = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch(e) { prog = {}; }
+
+  let mode = "flip";
+  let preset = "all";
+  let deck = [];
+  let idx = 0;
+  let revealed = false;
+  let hintShown = false;
+  let quizScore = { ok: 0, err: 0 };
+  let quizAnswered = false;
+  let currentQuizOpts = [];
+
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s || "").replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const saveProg = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(prog)); } catch(e) {} };
+  const getBox = id => (prog[id] && prog[id].box) || 0; // 0: yeni, 1: tekrar/yanlis, 2: zorlandi, 3: biliyorum
+
+  // Populate topics
+  const topics = [...new Set(CARDS.map(c => c.konu))].sort((a,b) => a.localeCompare(b, 'tr'));
+  topics.forEach(t => {
+    const o = document.createElement("option");
+    o.value = t; o.textContent = `${t} (${CARDS.filter(c => c.konu === t).length})`;
+    $("topicFilter").appendChild(o);
+  });
+
+  function updateStats() {
+    const total = CARDS.length;
+    const known = CARDS.filter(c => getBox(c.id) === 3).length;
+    const wrong = CARDS.filter(c => getBox(c.id) === 1).length;
+    const new27 = CARDS.filter(c => c.sinav === "2027-YENI" || c.uyari_2027).length;
+    $("wrongCount").textContent = wrong;
+    $("topStats").innerHTML = `
+      <span class="pill">Toplam: <strong>${total}</strong></span>
+      <span class="pill">Öğrenilen: <strong>${known}</strong></span>
+      <span class="pill">2027 Kritik: <strong>${new27}</strong></span>
+    `;
+  }
+
+  function applyFilters(keepIdx) {
+    const q = $("searchInput").value.trim().toLocaleLowerCase('tr');
+    const topic = $("topicFilter").value;
+    const exam = $("examFilter").value;
+    deck = CARDS.filter(c => {
+      if (preset === "new27" && !(c.sinav === "2027-YENI" || c.uyari_2027)) return false;
+      if (preset === "superhot" && (c.sicaklik || 0) < 5) return false;
+      if (preset === "wrong" && getBox(c.id) !== 1) return false;
+      if (preset === "due" && getBox(c.id) === 3) return false;
+      if (topic && c.konu !== topic) return false;
+      if (exam && c.sinav !== exam) return false;
+      if (q) {
+        const hay = `${c.id} ${c.cikmis} ${c.konu} ${c.mevzuat} ${c.soru} ${c.cevap} ${c.tuzak} ${c.uyari_2027}`.toLocaleLowerCase('tr');
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+    if (!keepIdx) idx = 0;
+    if (idx >= deck.length) idx = Math.max(0, deck.length - 1);
+    revealed = false; hintShown = false; quizAnswered = false;
+    $("deckCount").textContent = `${deck.length} kart`;
+    updateStats();
+    render();
+  }
+
+  function heatIcon(n) {
+    return n >= 8 ? "🔥🔥🔥" : (n >= 4 ? "🔥🔥" : "🔥");
+  }
+  function boxBadge(id) {
+    const b = getBox(id);
+    if (b === 1) return `<span class="badge box1">Kutu 1 · Tekrar</span>`;
+    if (b === 2) return `<span class="badge box2">Kutu 2 · Pekiştir</span>`;
+    if (b === 3) return `<span class="badge box3">Kutu 3 · Öğrenildi</span>`;
+    return `<span class="badge">Yeni</span>`;
+  }
+
+  function rateCard(id, box) {
+    prog[id] = { box, ts: Date.now() };
+    saveProg();
+    updateStats();
+    if (preset === "wrong" && box !== 1) {
+      applyFilters(true);
+      return;
+    }
+    if (idx < deck.length - 1) idx++;
+    else idx = 0;
+    revealed = false; hintShown = false; quizAnswered = false;
+    render();
+  }
+
+  function buildQuizOptions(card) {
+    const sameTopic = CARDS.filter(c => c.id !== card.id && c.konu === card.konu && c.cevap !== card.cevap);
+    const others = CARDS.filter(c => c.id !== card.id && c.konu !== card.konu && c.cevap !== card.cevap);
+    const pick = (arr, n) => arr.slice().sort(() => Math.random() - 0.5).slice(0, n);
+    let dist = pick(sameTopic, 3);
+    if (dist.length < 3) dist = dist.concat(pick(others, 3 - dist.length));
+    const opts = [{ text: card.cevap, ok: true }].concat(dist.map(d => ({ text: d.cevap, ok: false })));
+    return opts.sort(() => Math.random() - 0.5);
+  }
+
+  function renderMeta(c) {
+    return `
+      <div class="card-meta">
+        <span class="badge">${esc(c.konu)}</span>
+        <span class="badge hot">${heatIcon(c.sicaklik)} ${esc(c.cikmis)}</span>
+        ${(c.sinav === "2027-YENI" || c.uyari_2027) ? `<span class="badge new27">2027 GÜNCEL</span>` : ""}
+        ${boxBadge(c.id)}
+        <span class="card-index">${idx + 1} / ${deck.length}</span>
+      </div>
+    `;
+  }
+
+  function render() {
+    const stage = $("stage");
+    if (!deck.length) {
+      $("progressBar").style.width = "0%";
+      stage.innerHTML = `<div class="empty-state"><h3>Bu filtrede kart bulunamadı</h3><p>Farklı bir konu veya filtre seçin.</p></div>`;
+      return;
+    }
+    $("progressBar").style.width = `${Math.round(((idx + 1) / deck.length) * 100)}%`;
+
+    if (mode === "list") {
+      const slice = deck.slice(0, 120);
+      stage.innerHTML = `
+        <div class="list-grid">
+          ${slice.map((c, i) => `
+            <div class="list-item">
+              <div class="card-meta" style="margin-bottom:4px">
+                <span class="badge">${esc(c.konu)}</span>
+                <span class="badge hot">${heatIcon(c.sicaklik)} ${esc(c.mevzuat)}</span>
+                <span class="badge">${esc(c.cikmis)}</span>
+                ${(c.sinav === "2027-YENI" || c.uyari_2027) ? `<span class="badge new27">2027</span>` : ""}
+              </div>
+              <h3>${i + 1}. ${esc(c.soru)}</h3>
+              <p><strong>Cevap:</strong> ${esc(c.cevap)}</p>
+              <p style="color:#9a3412"><strong>⚡ Tuzak:</strong> ${esc(c.tuzak)}</p>
+              ${c.uyari_2027 ? `<div class="alert27-box" style="margin:6px 0 0"><strong>⚠️ 2027 Uyarı:</strong> ${esc(c.uyari_2027)}</div>` : ""}
+            </div>
+          `).join("")}
+          ${deck.length > 120 ? `<div class="empty-state">İlk 120 kart gösteriliyor. Daraltmak için konu filtresi veya arama kutusunu kullanın.</div>` : ""}
+        </div>
+      `;
+      return;
+    }
+
+    const c = deck[idx];
+
+    if (mode === "flip") {
+      stage.innerHTML = `
+        <div class="card">
+          ${renderMeta(c)}
+          <div class="question-text">${esc(c.soru)}</div>
+          <div class="hint-row">
+            <button class="btn-ghost" id="hintBtn">💡 Dayanak İpucu</button>
+            ${hintShown ? `<span class="hint-box">${esc(c.mevzuat)}</span>` : ""}
+          </div>
+          ${!revealed ? `
+            <button class="reveal-btn" id="revealBtn">Cevabı Göster (Boşluk)</button>
+          ` : `
+            <div class="answer-panel">
+              <p class="answer-text"><strong>Cevap:</strong> ${esc(c.cevap)}</p>
+              <div class="trap-box"><strong>⚡ Sınav Tuzağı:</strong> ${esc(c.tuzak)}</div>
+              ${c.uyari_2027 ? `<div class="alert27-box"><strong>⚠️ 2027 Güncel Notu:</strong> ${esc(c.uyari_2027)}</div>` : ""}
+              <div class="src-line">Dayanak: <strong>${esc(c.mevzuat)}</strong> · Kaynak: ${esc(c.cikmis)}</div>
+              <div class="rate-row">
+                <button class="rate-btn rate-err" data-box="1">❌ Tekrar Et (1)</button>
+                <button class="rate-btn rate-warn" data-box="2">🟡 Zorlandım (2)</button>
+                <button class="rate-btn rate-ok" data-box="3">✅ Biliyorum (3)</button>
+              </div>
+            </div>
+          `}
+        </div>
+        ${renderNav()}
+      `;
+      $("hintBtn").onclick = () => { hintShown = !hintShown; render(); };
+      if ($("revealBtn")) $("revealBtn").onclick = () => { revealed = true; render(); };
+      stage.querySelectorAll(".rate-btn").forEach(b => b.onclick = () => rateCard(c.id, Number(b.dataset.box)));
+      bindNav();
+      return;
+    }
+
+    if (mode === "cloze") {
+      const htmlCloze = esc(c.bosluk_cumle).replace(/\{\{([^{}]+)\}\}/g, (_, ans) =>
+        `<span class="cloze-blank" data-ans="${esc(ans)}">•••</span>`
+      );
+      stage.innerHTML = `
+        <div class="card">
+          ${renderMeta(c)}
+          <div style="font-size:13px;color:var(--muted);margin-bottom:4px">Koyu kutulara tıklayarak gizli terimi/tutarı açın:</div>
+          <div class="cloze-sentence" id="clozeArea">${htmlCloze}</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="reveal-btn" style="flex:1" id="openAllCloze">Tüm Boşlukları Aç</button>
+          </div>
+          <div class="answer-panel" id="clozeDetail" style="display:none">
+            <div class="trap-box"><strong>⚡ Sınav Tuzağı:</strong> ${esc(c.tuzak)}</div>
+            ${c.uyari_2027 ? `<div class="alert27-box"><strong>⚠️ 2027 Güncel Notu:</strong> ${esc(c.uyari_2027)}</div>` : ""}
+            <div class="src-line">Dayanak: <strong>${esc(c.mevzuat)}</strong> · ${esc(c.cikmis)}</div>
+            <div class="rate-row">
+              <button class="rate-btn rate-err" data-box="1">❌ Tekrar Et</button>
+              <button class="rate-btn rate-warn" data-box="2">🟡 Zorlandım</button>
+              <button class="rate-btn rate-ok" data-box="3">✅ Bildim</button>
+            </div>
+          </div>
+        </div>
+        ${renderNav()}
+      `;
+      const checkDone = () => {
+        const closed = stage.querySelectorAll(".cloze-blank:not(.open)").length;
+        if (closed === 0) $("clozeDetail").style.display = "block";
+      };
+      stage.querySelectorAll(".cloze-blank").forEach(el => {
+        el.onclick = () => { el.textContent = el.dataset.ans; el.classList.add("open"); checkDone(); };
+      });
+      $("openAllCloze").onclick = () => {
+        stage.querySelectorAll(".cloze-blank").forEach(el => { el.textContent = el.dataset.ans; el.classList.add("open"); });
+        $("clozeDetail").style.display = "block";
+      };
+      stage.querySelectorAll(".rate-btn").forEach(b => b.onclick = () => rateCard(c.id, Number(b.dataset.box)));
+      bindNav();
+      return;
+    }
+
+    if (mode === "quiz") {
+      if (!quizAnswered) currentQuizOpts = buildQuizOptions(c);
+      const letters = ["A", "B", "C", "D"];
+      stage.innerHTML = `
+        <div class="quiz-score">
+          <span style="color:var(--ok)">✅ Doğru: ${quizScore.ok}</span>
+          <span style="color:var(--err)">❌ Yanlış: ${quizScore.err}</span>
+        </div>
+        <div class="card">
+          ${renderMeta(c)}
+          <div class="question-text">${esc(c.soru)}</div>
+          <div class="quiz-opts" id="quizOpts">
+            ${currentQuizOpts.map((o, i) => `
+              <button class="quiz-opt" data-i="${i}"><strong>${letters[i]})</strong> ${esc(o.text)}</button>
+            `).join("")}
+          </div>
+          <div class="answer-panel" id="quizFeedback" style="display:none">
+            <div class="trap-box"><strong>⚡ Sınav Tuzağı:</strong> ${esc(c.tuzak)}</div>
+            ${c.uyari_2027 ? `<div class="alert27-box"><strong>⚠️ 2027 Güncel Notu:</strong> ${esc(c.uyari_2027)}</div>` : ""}
+            <div class="src-line">Dayanak: <strong>${esc(c.mevzuat)}</strong> · ${esc(c.cikmis)}</div>
+            <button class="reveal-btn" style="margin-top:12px" id="nextQuizBtn">Sonraki Soru →</button>
+          </div>
+        </div>
+        ${renderNav()}
+      `;
+      stage.querySelectorAll(".quiz-opt").forEach(btn => {
+        btn.onclick = () => {
+          if (quizAnswered) return;
+          quizAnswered = true;
+          const chosen = currentQuizOpts[Number(btn.dataset.i)];
+          stage.querySelectorAll(".quiz-opt").forEach((b, j) => {
+            b.disabled = true;
+            if (currentQuizOpts[j].ok) b.classList.add("correct");
+            else if (b === btn) b.classList.add("wrong");
+          });
+          if (chosen.ok) { quizScore.ok++; prog[c.id] = { box: 3, ts: Date.now() }; }
+          else { quizScore.err++; prog[c.id] = { box: 1, ts: Date.now() }; }
+          saveProg(); updateStats();
+          $("quizFeedback").style.display = "block";
+        };
+      });
+      $("nextQuizBtn").onclick = () => { idx = (idx + 1) % deck.length; quizAnswered = false; render(); };
+      bindNav();
+    }
+  }
+
+  function renderNav() {
+    return `
+      <div class="nav-row">
+        <button class="nav-btn" id="prevBtn">← Önceki</button>
+        <span class="kbd-hint">Kısayol: Boşluk (çevir) · 1/2/3 (puanla) · ←/→ (geç)</span>
+        <button class="nav-btn" id="nextBtn">Sonraki →</button>
+      </div>
+    `;
+  }
+  function bindNav() {
+    const p = $("prevBtn"), n = $("nextBtn");
+    if (p) p.onclick = () => { idx = (idx - 1 + deck.length) % deck.length; revealed = false; hintShown = false; quizAnswered = false; render(); };
+    if (n) n.onclick = () => { idx = (idx + 1) % deck.length; revealed = false; hintShown = false; quizAnswered = false; render(); };
+  }
+
+  // Event listeners
+  document.querySelectorAll(".mode-btn").forEach(b => b.onclick = () => {
+    document.querySelectorAll(".mode-btn").forEach(x => x.classList.remove("active"));
+    b.classList.add("active");
+    mode = b.dataset.mode;
+    revealed = false; hintShown = false; quizAnswered = false;
+    render();
+  });
+  document.querySelectorAll(".chip").forEach(b => b.onclick = () => {
+    document.querySelectorAll(".chip").forEach(x => x.classList.remove("active"));
+    b.classList.add("active");
+    preset = b.dataset.preset;
+    applyFilters(false);
+  });
+  $("topicFilter").onchange = () => applyFilters(false);
+  $("examFilter").onchange = () => applyFilters(false);
+  $("searchInput").oninput = () => applyFilters(false);
+  $("shuffleBtn").onclick = () => { deck.sort(() => Math.random() - 0.5); idx = 0; revealed = false; quizAnswered = false; render(); };
+  $("resetBtn").onclick = () => {
+    if (confirm("Tüm kart ilerlemesi ve yanlışlar listesi sıfırlansın mı?")) {
+      prog = {}; saveProg(); quizScore = { ok: 0, err: 0 }; applyFilters(false);
+    }
+  };
+  $("exportWrongBtn").onclick = () => {
+    const wrongs = CARDS.filter(c => getBox(c.id) === 1);
+    const blob = new Blob([JSON.stringify(wrongs, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "gumruk_2027_yanlislarim.json";
+    a.click();
+  };
+
+  document.addEventListener("keydown", e => {
+    if (["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
+    if (mode === "flip") {
+      if (e.code === "Space") { e.preventDefault(); revealed = true; render(); }
+      else if (revealed && e.key === "1") rateCard(deck[idx].id, 1);
+      else if (revealed && e.key === "2") rateCard(deck[idx].id, 2);
+      else if (revealed && e.key === "3") rateCard(deck[idx].id, 3);
+    }
+    if (mode !== "list" && deck.length) {
+      if (e.key === "ArrowRight") { idx = (idx + 1) % deck.length; revealed = false; hintShown = false; quizAnswered = false; render(); }
+      if (e.key === "ArrowLeft") { idx = (idx - 1 + deck.length) % deck.length; revealed = false; hintShown = false; quizAnswered = false; render(); }
+    }
+  });
+
+  applyFilters(false);
+})();
+</script>
+</body>
+</html>

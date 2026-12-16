@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Bölüm 01 — Gümrük Kıymeti (GK 24–28), KDVK md. 21/ç &amp; ÖTV Matrahı</title>
+<style>
+  @page { size: A4 portrait; margin: 12mm 13mm 12mm 13mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0;
+    font-family: "Segoe UI", -apple-system, Arial, sans-serif;
+    color: #1E293B;
+    font-size: 10.3px;
+    line-height: 1.48;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: #FFFFFF;
+  }
+  .cover-band {
+    background: linear-gradient(135deg, #0F172A 0%, #1E3A5F 100%);
+    color: #FFFFFF;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .cb-kicker {
+    font-size: 9px; font-weight: 800; letter-spacing: .14em;
+    text-transform: uppercase; color: #FCD34D; margin-bottom: 4px;
+  }
+  .cover-band h1 {
+    margin: 0 0 4px; font-size: 20px; line-height: 1.18; font-weight: 800;
+  }
+  .cb-sub { font-size: 10.5px; color: #CBD5E1; margin: 0; }
+  .cb-stat {
+    background: rgba(255,255,255,.11);
+    border: 1px solid rgba(255,255,255,.22);
+    border-radius: 6px;
+    padding: 8px 12px;
+    text-align: right;
+    min-width: 150px;
+    font-size: 9.5px;
+  }
+  .cb-stat b { color: #FCD34D; font-size: 13px; display: block; }
+
+  .toc-box {
+    background: #F8FAFC;
+    border: 1px solid #CBD5E1;
+    border-left: 4px solid #1E3A5F;
+    border-radius: 5px;
+    padding: 8px 13px;
+    margin-bottom: 12px;
+  }
+  .toc-title {
+    font-size: 9.5px; font-weight: 800; text-transform: uppercase;
+    letter-spacing: .08em; color: #1E3A5F; margin-bottom: 4px;
+  }
+  .toc-list {
+    list-style: none; margin: 0; padding: 0;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px;
+    font-size: 9.6px;
+  }
+  .toc-list b { color: #B91C1C; margin-right: 4px; }
+
+  .chapter-sec {
+    margin-bottom: 13px;
+    break-inside: avoid;
+  }
+  .sec-head-row {
+    display: flex; align-items: center; gap: 8px;
+    border-bottom: 2px solid #1E3A5F;
+    padding-bottom: 4px; margin-bottom: 6px;
+  }
+  .sec-num {
+    background: #1E3A5F; color: #fff; font-weight: 800;
+    font-size: 10px; padding: 2px 7px; border-radius: 3px;
+  }
+  .sec-head-row h2 {
+    margin: 0; font-size: 13.2px; color: #0F172A; font-weight: 800;
+  }
+  .sec-ref {
+    margin-left: auto; font-size: 9px; font-weight: 700;
+    color: #0F766E; background: #F0FDFA; border: 1px solid #99F6E4;
+    padding: 1px 6px; border-radius: 3px;
+  }
+  .sec-intro { margin: 0 0 6px; text-align: justify; }
+  .tb-list { margin: 4px 0 7px; padding-left: 17px; }
+  .tb-list li { margin-bottom: 3px; }
+
+  .tb-tbl {
+    width: 100%; border-collapse: collapse; margin: 6px 0 8px; font-size: 9.4px;
+  }
+  .tb-tbl th, .tb-tbl td {
+    border: 1px solid #CBD5E1; padding: 4px 7px; text-align: left; vertical-align: top;
+  }
+  .tb-tbl th { background: #1E3A5F; color: #FFFFFF; font-weight: 700; }
+  .tb-tbl tr:nth-child(even) { background: #F8FAFC; }
+
+  .callout {
+    border-radius: 5px; padding: 7px 10px; margin: 6px 0 2px;
+    font-size: 9.6px;
+  }
+  .callout p { margin: 2px 0 0; }
+  .co-t { font-weight: 800; font-size: 9.4px; text-transform: uppercase; letter-spacing: .04em; }
+  .callout.bilgi { background: #EFF6FF; border: 1px solid #BFDBFE; border-left: 4px solid #1D4ED8; }
+  .callout.bilgi .co-t { color: #1D4ED8; }
+  .callout.uyari { background: #FEF3C7; border: 1px solid #FDE68A; border-left: 4px solid #D97706; }
+  .callout.uyari .co-t { color: #92400E; }
+  .callout.tuzak { background: #FEF2F2; border: 1px solid #FECACA; border-left: 4px solid #B91C1C; }
+  .callout.tuzak .co-t { color: #991B1B; }
+
+  .summary-box {
+    background: #0F172A; color: #F8FAFC; border-radius: 7px;
+    padding: 11px 15px; margin-top: 10px; break-inside: avoid;
+  }
+  .summary-box h3 {
+    margin: 0 0 6px; font-size: 11.5px; color: #FCD34D;
+    text-transform: uppercase; letter-spacing: .06em;
+  }
+  .summary-box ul { margin: 0; padding-left: 17px; font-size: 9.6px; }
+  .summary-box li { margin-bottom: 3px; }
+
+  .foot {
+    margin-top: 10px; padding-top: 5px; border-top: 1px solid #CBD5E1;
+    display: flex; justify-content: space-between; font-size: 8.6px; color: #64748B;
+  }
+</style>
+</head>
+<body>
+  <header class="cover-band">
+    <div>
+      <div class="cb-kicker">Gümrük 2027 Ders Kitabı Serisi · Bölüm 01 / 24</div>
+      <h1>Gümrük Kıymeti (GK 24–28), KDVK md. 21/ç &amp; ÖTV Matrahı</h1>
+      <p class="cb-sub">Satış bedeli yöntemi, kıymete eklenen/eklenmeyen giderler, GY 51 emsal oranlar ve 2027 güncel ÖTV–KDV matrah şelalesi</p>
+    </div>
+    <div class="cb-stat">
+      <b>🔥 Sıcaklık: 28 + 14</b>
+      GM: 10–12 Soru · GMY: 9 Soru<br>
+      Güncelleme: 16 Aralık 2026
+    </div>
+  </header>
+
+  <nav class="toc-box">
+    <div class="toc-title">Bu Bölümde İşlenen Alt Konular</div>
+    <ul class="toc-list"><li><b>1.1</b> Gümrük Kıymeti Kavramı ve 6 Yöntemin Uygulama Sırası</li><li><b>1.2</b> Gümrük Kıymetine Eklenen Unsurlar</li><li><b>1.3</b> Kıymete Dahil Edilmeyen Giderler, GY 51 Emsal Oranlar &amp; YKTS</li><li><b>1.4</b> İthalatta ÖTV ve KDV Matrah Şelalesi (KDVK md. 21/ç Reformu)</li><li><b>1.5</b> Python Doğrulamalı 2027 Uygulama Örneği</li></ul>
+  </nav>
+
+  
+        <section class="chapter-sec">
+          <div class="sec-head-row">
+            <span class="sec-num">1.1</span>
+            <h2>Gümrük Kıymeti Kavramı ve 6 Yöntemin Uygulama Sırası</h2>
+            <span class="sec-ref">GK md. 24–26</span>
+          </div>
+          <p class="sec-intro">4458 sayılı Gümrük Kanunu md. 24/1 uyarınca ithal eşyasının gümrük kıymeti, eşyanın Türkiye&#x27;ye ihraç amacıyla yapılan satışında GK md. 27 ve 28&#x27;e göre gerekli düzeltmelerin de yapıldığı satış bedelidir (fiilen ödenen veya ödenecek fiyat). İlk yöntem uygulanamazsa aşağıdaki 6 yöntem sırayla denenir.</p>
+          <svg viewBox="0 0 720 92" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" style="display:block;margin:8px 0 10px;"><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1E3A5F"/></marker></defs><rect x="0" y="8" width="123" height="76" rx="7" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.8"/><rect x="0" y="8" width="123" height="22" rx="6" fill="#1E3A5F"/><rect x="0" y="22" width="123" height="8" fill="#1E3A5F"/><text x="61.5" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="9.5" font-weight="700">1. Satış Bedeli</text><text x="61.5" y="48" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">GK md. 24</text><text x="61.5" y="64" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">Temel yöntem</text><line x1="126" y1="46" x2="145" y2="46" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arr)"/><rect x="149" y="8" width="123" height="76" rx="7" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8"/><rect x="149" y="8" width="123" height="22" rx="6" fill="#0F766E"/><rect x="149" y="22" width="123" height="8" fill="#0F766E"/><text x="210.5" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="9.5" font-weight="700">2. Aynı Eşya</text><text x="210.5" y="48" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">GK md. 25/2-a</text><text x="210.5" y="64" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">Sıra değişmez</text><line x1="275" y1="46" x2="294" y2="46" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arr)"/><rect x="298" y="8" width="123" height="76" rx="7" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/><rect x="298" y="8" width="123" height="22" rx="6" fill="#B45309"/><rect x="298" y="22" width="123" height="8" fill="#B45309"/><text x="359.5" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="9.5" font-weight="700">3. Benzer Eşya</text><text x="359.5" y="48" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">GK md. 25/2-b</text><text x="359.5" y="64" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">Sıra değişmez</text><line x1="424" y1="46" x2="443" y2="46" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arr)"/><rect x="447" y="8" width="123" height="76" rx="7" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.8"/><rect x="447" y="8" width="123" height="22" rx="6" fill="#B91C1C"/><rect x="447" y="22" width="123" height="8" fill="#B91C1C"/><text x="508.5" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="9.5" font-weight="700">4. İndirgeme ↔</text><text x="508.5" y="48" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">5. Hesaplanmış</text><text x="508.5" y="64" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">Talep ile yer değişir</text><line x1="573" y1="46" x2="592" y2="46" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arr)"/><rect x="596" y="8" width="123" height="76" rx="7" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.8"/><rect x="596" y="8" width="123" height="22" rx="6" fill="#4338CA"/><rect x="596" y="22" width="123" height="8" fill="#4338CA"/><text x="657.5" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="9.5" font-weight="700">6. Son Yöntem</text><text x="657.5" y="48" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">GK md. 26</text><text x="657.5" y="64" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">Makul veriler</text></svg>
+          <ul class="tb-list"><li><b>İlişkili taraflar (GK 24/2-a):</b> Alıcı ile satıcı arasında ilişki bulunması tek başına satış bedelinin reddi sebebi değildir; ilişkinin satış fiyatını etkilemediği anlaşılırsa satış bedeli kabul edilir.</li><li><b>Sıra değiştirme istisnası (GK 25/2):</b> Yalnızca <b>4. İndirgeme</b> ve <b>5. Hesaplanmış Kıymet</b> yöntemlerinin sırası beyan sahibinin yazılı talebi ve idarenin onayıyla yer değiştirebilir.</li></ul>
+          
+          <div class="callout tuzak"><div class="co-t">🎯 Sınav Tuzağı — Yöntem Sırası</div><p>Aynı eşya (2.) ile benzer eşya (3.) yöntemlerinin sırası yükümlü talebiyle DEĞİŞTİRİLEMEZ; yalnızca 4. ve 5. yöntem yer değiştirebilir.</p></div>
+        </section>
+        
+        <section class="chapter-sec">
+          <div class="sec-head-row">
+            <span class="sec-num">1.2</span>
+            <h2>Gümrük Kıymetine Eklenen Unsurlar</h2>
+            <span class="sec-ref">GK md. 27/1</span>
+          </div>
+          <p class="sec-intro">Fiilen ödenen veya ödenecek fiyata dahil edilmemiş olmaları ve alıcı tarafından üstlenilmeleri şartıyla aşağıdaki unsurlar gümrük kıymetine eklenir:</p>
+          
+          
+          <table class="tb-tbl"><thead><tr><th>Bent</th><th>Kıymete Eklenen Unsur</th><th>Sınavda Sık Karıştırılan Nokta</th></tr></thead><tbody><tr><td>27/1-a</td><td>Satış komisyonları, tellaliye, kap ve ambalaj giderleri</td><td>SATIN ALMA komisyonu eklenmez!</td></tr><tr><td>27/1-b</td><td>Alıcı tarafından bedelsiz/düşük bedelle sağlanan malzeme, kalıp, yurt dışı mühendislik ve tasarım</td><td>Türkiye&#x27;de yapılan mühendislik/tasarım eklenmez</td></tr><tr><td>27/1-c</td><td>Eşyanın satış koşulu olarak ödenen royalti ve lisans ücretleri</td><td>Türkiye&#x27;de çoğaltma hakkı ödemesi eklenmez</td></tr><tr><td>27/1-d</td><td>Yeniden satış/elden çıkarma hasılatından satıcıya intikal eden kısım</td><td>Satıcıya dönen her pay eklenir</td></tr><tr><td>27/1-e</td><td>Türkiye&#x27;deki giriş liman veya yerine kadar nakliye (navlun), yükleme, elleçleme ve sigorta</td><td>Türkiye giriş sonrası taşıma/boşaltma eklenmez</td></tr></tbody></table>
+          
+        </section>
+        
+        <section class="chapter-sec">
+          <div class="sec-head-row">
+            <span class="sec-num">1.3</span>
+            <h2>Kıymete Dahil Edilmeyen Giderler, GY 51 Emsal Oranlar &amp; YKTS</h2>
+            <span class="sec-ref">GK md. 28 · GY md. 51</span>
+          </div>
+          <p class="sec-intro">Fiilen ödenen veya ödenecek fiyattan ayırt edilebilmeleri şartıyla giriş sonrası giderler kıymete dahil edilmez; belge yokluğunda GY md. 51 emsal oranları devreye girer.</p>
+          
+          <ul class="tb-list"><li><b>GK md. 28 hariçler:</b> Türkiye'ye giriş sonrası nakliye ve boşaltma, ithal sonrası kurma/montaj/bakım/teknik yardım, Türkiye'de ödenecek ithalat vergileri ve KDV, alıcının kendi hesabına yaptığı yurt içi pazarlama/reklam giderleri (GK 24/3-b).</li><li><b>GY md. 51 Emsal Navlun ve Sigorta:</b> Vergi kaybı söz konusu olmaması ve yükümlünün talep etmesi halinde, belge ibraz edilemeyen durumlarda FOB bedelin <b>%10'u emsal navlun</b> ve <b>%3'ü emsal sigorta</b> olarak eklenir.</li><li><b>YKTS Abonman Poliçesi (GGM 20.11.2026 / 128777556):</b> Nakliyat abonman sözleşmesine bağlı poliçe kayıtları memur onayı beklenmeden sistemde doğrudan <b>"Onaylanmış"</b> statü kazanır.</li></ul>
+          
+          
+        </section>
+        
+        <section class="chapter-sec">
+          <div class="sec-head-row">
+            <span class="sec-num">1.4</span>
+            <h2>İthalatta ÖTV ve KDV Matrah Şelalesi (KDVK md. 21/ç Reformu)</h2>
+            <span class="sec-ref">KDVK md. 21 · ÖTVK 4760</span>
+          </div>
+          <p class="sec-intro">Vergi hesaplama sorularının %80&#x27;i doğru matrah sırasını kurmaya dayanır. 7555 sayılı Kanun (24.07.2025) ile KDVK md. 21/ç kökten değişmiştir.</p>
+          <svg viewBox="0 0 720 92" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" style="display:block;margin:8px 0 10px;"><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1E3A5F"/></marker></defs><rect x="0" y="8" width="123" height="76" rx="7" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.8"/><rect x="0" y="8" width="123" height="22" rx="6" fill="#1E3A5F"/><rect x="0" y="22" width="123" height="8" fill="#1E3A5F"/><text x="61.5" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="9.5" font-weight="700">1. Gümrük Kıymeti</text><text x="61.5" y="48" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">CIF + GK 27</text><text x="61.5" y="64" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">(GV Matrahı)</text><line x1="126" y1="46" x2="145" y2="46" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arr)"/><rect x="149" y="8" width="123" height="76" rx="7" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8"/><rect x="149" y="8" width="123" height="22" rx="6" fill="#0F766E"/><rect x="149" y="22" width="123" height="8" fill="#0F766E"/><text x="210.5" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="9.5" font-weight="700">2. İthalat Vergileri</text><text x="210.5" y="48" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">GV + İGV + EMY</text><text x="210.5" y="64" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">+ Anti-damping</text><line x1="275" y1="46" x2="294" y2="46" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arr)"/><rect x="298" y="8" width="123" height="76" rx="7" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/><rect x="298" y="8" width="123" height="22" rx="6" fill="#B45309"/><rect x="298" y="22" width="123" height="8" fill="#B45309"/><text x="359.5" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="9.5" font-weight="700">3. ÖTV &amp; KKDF</text><text x="359.5" y="48" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">ÖTV (I) Teminatı</text><text x="359.5" y="64" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">+ ÖTV (III/IV) + KKDF</text><line x1="424" y1="46" x2="443" y2="46" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arr)"/><rect x="447" y="8" width="123" height="76" rx="7" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.8"/><rect x="447" y="8" width="123" height="22" rx="6" fill="#B91C1C"/><rect x="447" y="22" width="123" height="8" fill="#B91C1C"/><text x="508.5" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="9.5" font-weight="700">4. Yurt İçi &amp; DV</text><text x="508.5" y="48" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">Tescile kadar</text><text x="508.5" y="64" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">Ardiye + Damga V.</text><line x1="573" y1="46" x2="592" y2="46" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arr)"/><rect x="596" y="8" width="123" height="76" rx="7" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.8"/><rect x="596" y="8" width="123" height="22" rx="6" fill="#4338CA"/><rect x="596" y="22" width="123" height="8" fill="#4338CA"/><text x="657.5" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="9.5" font-weight="700">5. KDV (%20/%10/%1)</text><text x="657.5" y="48" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">Toplam Matrah</text><text x="657.5" y="64" text-anchor="middle" fill="#1E293B" font-family="Segoe UI, Arial" font-size="9.2" font-weight="600">× Güncel Oran</text></svg>
+          
+          
+          <div class="callout uyari"><div class="co-t">⚠️ 2027 Kritik Güncelleme — KDVK md. 21/ç &amp; CBK 12131 (16.12.2026)</div><p>4760 s.K. md. 16/4 uyarınca teminat karşılığı ithal edilen (I) sayılı liste mallarda (akaryakıt) teminata bağlanan ÖTV tutarı KDV matrahına DAHİLDİR (GM 2026/S43 teyitli; eski GM 2025/S15 kuralı kalktı). 16.12.2026 tarihli CBK 12131 ile motorin ÖTV&#x27;si 16,0166 TL/L, 95 benzin 16,2777 TL/L oldu. 13.12.2026 CBK 12129 ile birada (III-A) asgari maktu ÖTV 17,8270 TL (%63 nispi sabit; büyük olan alınır).</p></div>
+        </section>
+        
+        <section class="chapter-sec">
+          <div class="sec-head-row">
+            <span class="sec-num">1.5</span>
+            <h2>Python Doğrulamalı 2027 Uygulama Örneği</h2>
+            <span class="sec-ref">CBK 12131 · KDVK 21/ç</span>
+          </div>
+          <p class="sec-intro">Örnek: 20.000 litre motorin ithalatında CIF bedel 900.000 TL, GV 0 TL, damga vergisi 1.680 TL, motorin maktu ÖTV&#x27;si 16,0166 TL/L (teminata bağlandı) ve KDV %20&#x27;dir.</p>
+          
+          <ul class="tb-list"><li><b>Adım 1 — ÖTV (I) Teminatı:</b> 20.000 L × 16,0166 TL = <b>320.332,00 TL</b></li><li><b>Adım 2 — KDV Matrahı (KDVK 21/ç):</b> 900.000 + 0 + 1.680 + 320.332 = <b>1.222.012,00 TL</b></li><li><b>Adım 3 — İthalatta KDV (%20):</b> 1.222.012 × 0,20 = <b>244.402,40 TL</b> <em>(Eski 2025 kuralına düşen aday 180.336 TL işaretler ve yanılır!)</em></li></ul>
+          
+          
+        </section>
+        
+
+  <aside class="summary-box">
+    <h3>📌 Bölüm 01 — Sınavdan Önce Unutmaman Gereken 5 Altın Madde</h3>
+    <ul><li>Satın alma komisyonu, yurt içi pazarlama, Türkiye içi montaj ve varış limanı boşaltma giderleri gümrük kıymetine EKLENMEZ.</li><li>FOB kıymette belge yoksa (vergi kaybı olmaması + yükümlü talebiyle) GY md. 51 gereği %10 emsal navlun ve %3 emsal sigorta eklenir.</li><li>KDVK md. 21/ç (7555 s.K.): Teminata bağlanan ÖTV (I) sayılı liste tutarı KDV matrahına DAHİLDİR; güncel KDV oranları %20 / %10 / %1&#x27;dir.</li><li>16.12.2026 CBK 12131: Motorin ÖTV 16,0166 TL/L, 95 benzin 16,2777 TL/L; 13.12.2026 CBK 12129: Bira asgari maktu ÖTV 17,8270 TL (%63 ile büyük olan).</li><li>20.11.2026 YKTS yazısı: Nakliyat abonman sözleşmesine bağlı sigorta poliçeleri memur onayı beklenmeden doğrudan Onaylanmış statü alır.</li></ul>
+  </aside>
+
+  <footer class="foot">
+    <span>Gümrük 2027 Ders Kitabı · Bölüm 01</span>
+    <span>Eğitim Ortağı: Gümrük Koçu — Ufuk Çetintaş (@gumrukkocunuz)</span>
+    <span>2027 Güncel Mevzuat Doğrulamalı</span>
+  </footer>
+</body>
+</html>

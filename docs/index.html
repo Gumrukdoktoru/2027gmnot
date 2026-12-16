@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gümrük 2027 — Dijital Çalışma Portalı | Gümrük Koçu</title>
+<style>
+  * { box-sizing: border-box; }
+  :root {
+    --bg: #0B1220;
+    --card: #131E33;
+    --border: rgba(148,163,184,.2);
+    --text: #F8FAFC;
+    --muted: #94A3B8;
+    --gold: #FBBF24;
+    --red: #FB7185;
+    --teal: #34D399;
+    --blue: #38BDF8;
+  }
+  html, body {
+    margin: 0; padding: 0;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+    background: radial-gradient(circle at 85% 10%, rgba(251,191,36,.12), transparent 45%), var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 28px 18px 48px; }
+  .badge {
+    display: inline-block;
+    background: rgba(251,191,36,.14);
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: 12px; font-weight: 800; letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 5px 12px; border-radius: 999px;
+    margin-bottom: 12px;
+  }
+  h1 { margin: 0 0 8px; font-size: clamp(26px, 5vw, 38px); font-weight: 900; line-height: 1.15; }
+  h1 span { color: var(--gold); }
+  .lead { margin: 0 0 26px; color: var(--muted); font-size: 15.5px; line-height: 1.5; max-width: 680px; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+    gap: 16px;
+    margin-bottom: 26px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform .15s ease, border-color .15s ease;
+    text-decoration: none;
+    color: inherit;
+  }
+  .card:hover { transform: translateY(-2px); border-color: var(--gold); }
+  .ic { font-size: 28px; margin-bottom: 10px; }
+  .tag {
+    font-size: 11px; font-weight: 800; letter-spacing: .07em;
+    text-transform: uppercase; margin-bottom: 5px;
+  }
+  .tag.gold { color: var(--gold); }
+  .tag.red { color: var(--red); }
+  .tag.teal { color: var(--teal); }
+  .tag.blue { color: var(--blue); }
+  .card h2 { margin: 0 0 8px; font-size: 19px; font-weight: 800; }
+  .card p { margin: 0 0 16px; font-size: 13.5px; color: var(--muted); line-height: 1.48; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    display: inline-block;
+    background: var(--gold); color: #0B1220;
+    font-size: 13px; font-weight: 800;
+    padding: 8px 14px; border-radius: 9px;
+    text-decoration: none;
+  }
+  .btn.sec {
+    background: rgba(255,255,255,.08); color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .ticker {
+    background: rgba(15,23,42,.8);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--red);
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 13px;
+    line-height: 1.55;
+    color: #CBD5E1;
+  }
+  .ticker b { color: var(--gold); }
+  footer {
+    margin-top: 28px; padding-top: 14px;
+    border-top: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
+    font-size: 12.5px; color: var(--muted);
+  }
+  footer a { color: var(--blue); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">Gümrük Koçu · 2027 Sınav Motoru</span>
+  <h1>Gümrük 2027 <span>Dijital Çalışma Portalı</span></h1>
+  <p class="lead">2021–2026 GM &amp; GMY 1.200 çıkmış soru ısı haritası, 392 etkileşimli çalışma kartı, günlük Resmî Gazete sınav bülteni ve 2027 güncel ders kitabı — tek linkle mobilde.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div>
+        <div class="ic">🎯</div>
+        <div class="tag gold">392 Çekirdek Kart · 4 Mod</div>
+        <h2>Kart Stüdyosu (Ankisiz)</h2>
+        <p>Aktif Geri Çağırma, Boşluk Doldurma (Cloze), Tuzak Avcısı ve Sınav Simülasyonu. İlerleme telefonunda otomatik saklanır.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn" href="./kart/index.html">Kart Stüdyosunu Aç →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="ic">🔥</div>
+        <div class="tag red">1.200 Çıkmış Soru × Mevzuat</div>
+        <h2>Isı Haritası Okuyucusu</h2>
+        <p>Sadece en çok soru çıkan sıcak maddeleri filtrele, 2027 güncellemeleri ve çıkmış yıl etiketleriyle madde madde oku.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn" href="./okuyucu/index.html">Isı Okuyucuyu Aç →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="ic">📰</div>
+        <div class="tag teal">Günlük Sabah Baskısı · 2 Sayfa</div>
+        <h2>Gümrük 2027 Gazetesi</h2>
+        <p>Mevzuat Habercisi × Isı Haritası günlük ön sayfası, eski→yeni 2027 tutar şeridi ve günün Python doğrulamalı mini testi.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn" href="./gazete/GAZETE_2026-12-16.html">Gazeteyi Oku</a>
+        <a class="btn sec" href="./gazete/GAZETE_2026-12-16.pdf">A4 PDF İndir</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="ic">📘</div>
+        <div class="tag blue">Bölüm 01 + Günlük Hap Post</div>
+        <h2>Ders Kitabı &amp; Hap Görsel</h2>
+        <p>Alt konulu şemalı ders kitabı bölümü (Gümrük Kıymeti &amp; KDVK 21/ç) ve Instagram/WhatsApp için 1080×1350 modern hap infografik.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn" href="./ders/DERS_NOTU_01_Kiymet_ve_KDV_21c.html">Bölüm 01 Oku</a>
+        <a class="btn sec" href="./ders/HAP_POST_2026-12-16.png">Hap Görsel</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker">
+    <b>2027 Kritik Güncel Sabitler:</b> GK 241: <b>1.909 TL</b> · GY 500: <b>6.046M / 60.587M TL</b> · 6183 Gecikme / Tecil: <b>%3,2 / %29</b> · Motorin ÖTV (CBK 12131): <b>16,0166 TL/L</b> · Bira Asgari ÖTV (CBK 12129): <b>17,8270 TL</b> · KDVK 21/ç: <b>ÖTV (I) teminat KDV matrahına DAHİL</b> · Sonradan Kontrol (04.12.2026): <b>İleri veri analitiği = tespit</b>.
+  </div>
+
+  <footer>
+    <span>Gümrük Koçu — Ufuk Çetintaş (@gumrukkocunuz)</span>
+    <span><a href="https://github.com/Gumrukdoktoru/2027gmnot">GitHub 2027gmnot</a> · <a href="https://github.com/Gumrukdoktoru/2027gmynot">GitHub 2027gmynot</a></span>
+  </footer>
+</div>
+</body>
+</html>
