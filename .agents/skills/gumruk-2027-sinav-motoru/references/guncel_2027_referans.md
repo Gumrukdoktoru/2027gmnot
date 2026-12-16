@@ -18,6 +18,7 @@
 | **AB–Türkiye YYS Karşılıklı Tanıma** | **1/2026 sayılı Karar** onaylandı (veri paylaşım onayı şartı) | CBK 12025 (27.11.2026) | — |
 | **Türkiye–Ukrayna STA** | Yürürlük **01.10.2026**, gümrük vergisi indirimleri **01.01.2027** | CBK 11992 (18.11.2026) | — |
 | **Bira Asgari Maktu ÖTV (III-A)** | **17,8270 TL** (%63 nispi sabit; büyük olan uygulanır) | CBK 12129 (13.12.2026) | 14,4937 TL |
+| **Akaryakıt Maktu ÖTV (I Sayılı Liste)** | Motorin **16,0166 TL/L**, 95 benzin **16,2777 TL/L**, 98 benzin **16,9937 TL/L** *(11606 & 11822 mülga; teminat tutarı KDVK 21/ç gereği KDV matrahına dahil)* | CBK 12131 (R.G. 16.12.2026 / 33462) | 12,0000 / 14,8277 TL |
 | **Antrepo Sermaye & Teminat** | GY 518: 1–2. Bölge **40M**, 3–4. **20M**, 5–6. **10M TL** · GY 527: ilk dilim **3M**, ek **1M**, **tek antrepo tavanı 40M**, 5+ antrepo **%25 indirim** | GY 518 (22.08.2025) & GY 527 | 20M tavan; tavanı 5 antrepo toplamına uygulamak |
 | **Asgari Ücret Tebliği** | İndirim **%20**, OKSB çıkarıldı; 2026 İTH-13 **78.000 TL**, ANT-1 **26.000 TL** | R.G. 30.12.2025 | %25; OKSB dahil |
 | **Diğer Kritik Güncellemeler** | GK 216/1 AYM iptali (22.07.2025); GY 76/3 **"bir ayı aşan"** (50 gün DEĞİL!); GGT 149 **TOBB, TESK, TİM**; KKDF **ADB (11205) & AIIB (12027) %0**; 32 s.K. **185.000 TL**; Yatırım Teşvik **2025/9903** (2012/3305 mülga); Pil/akü Seri No: **220** (15.12.2026) | 2025–2026 R.G. | 50 gün; TESK yetkisiz; 2012/3305 |

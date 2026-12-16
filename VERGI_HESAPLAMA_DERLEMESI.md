@@ -90,6 +90,8 @@ Giderler Ad-Valorem: matrah = gümrük kıymeti
 4 KDV MatrahıGüm. Kıymeti + İthalat vergileri + Y.İçi Giderler KDV
 
 > ⚠️ **[24.07.2025 / 7555 s.K. — KDVK md. 21/ç Güncelleme]:** 4760 sayılı ÖTV Kanunu md. 16/4 uyarınca **teminat karşılığı ithal edilen (I) sayılı liste mallarda teminata bağlanan ÖTV tutarı da KDV matrahına DAHİL EDİLİR** (GM 2026/S43'te yeni kural uygulandı; 2025/S15 eski kurala göre sorulmuştu).
+
+> ⚠️ **[16.12.2026 / 33462 R.G. — CB Kararı 12131 & 13.12.2026 — CB Kararı 12129 (ÖTV Güncel Tutarlar)]:** **(I) sayılı liste akaryakıt maktu ÖTV tutarları** 16.12.2026 itibarıyla güncellendi: motorin **16,0166 TL/L** (eski 12,0000 TL), 95 oktan benzin **16,2777 TL/L**, 98 oktan benzin **16,9937 TL/L** (kademeli artış öngören 11606 ve 11822 s. kararlar mülga; teminata bağlanan tutar KDVK md. 21/ç uyarınca KDV matrahına dahildir). **(III-A) malttan üretilen birada** asgari maktu ÖTV **17,8270 TL** (%63 nispi sabit; büyük olan uygulanır).
 NİSPİ ↔ MAKTU Min-Max Karşılaştırma Kuralı ÖRNEK İGV Hesabı
 ▸ Genelde nispi (%) oran; bazen maktu vergi (USD/kg, USD/adet) birlikte uygulanır
 Veri: Kıymet 10.000 USD · 100 kg

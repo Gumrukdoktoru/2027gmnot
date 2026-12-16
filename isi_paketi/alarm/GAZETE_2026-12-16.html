@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GÜMRÜK 2027 GAZETESİ — 16 Aralık 2026, Çarşamba</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 8mm 9mm 8mm 9mm;
+  }
+  * { box-sizing: border-box; }
+  :root {
+    --paper: #FAF7F0;
+    --paper-alt: #F3EDE0;
+    --ink: #181512;
+    --muted: #5A5248;
+    --rule: #2A241E;
+    --rule-soft: #D6CEBE;
+    --crimson: #A61C1C;
+    --crimson-bg: #FDF1F0;
+    --amber: #9A4A04;
+    --amber-bg: #FEF6E7;
+    --serif: Georgia, "Times New Roman", Times, serif;
+    --sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #E7E1D5;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 13px;
+    line-height: 1.42;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .sheet {
+    width: 100%;
+    max-width: 980px;
+    margin: 18px auto;
+    background: var(--paper);
+    padding: 22px 26px 18px;
+    box-shadow: 0 8px 30px rgba(24,21,18,.16);
+    border: 1px solid #CFC6B4;
+  }
+
+  /* Üst Baskı Butonu (sadece ekranda) */
+  .toolbar {
+    max-width: 980px;
+    margin: 12px auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--sans);
+    font-size: 12px;
+    color: var(--muted);
+    padding: 0 4px;
+  }
+  .toolbar button {
+    background: var(--ink);
+    color: #fff;
+    border: none;
+    padding: 6px 13px;
+    border-radius: 3px;
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .toolbar button:hover { background: var(--crimson); }
+
+  /* Masthead */
+  .masthead {
+    display: grid;
+    grid-template-columns: 165px 1fr 165px;
+    gap: 12px;
+    align-items: center;
+    padding-bottom: 8px;
+    border-bottom: 3px double var(--rule);
+  }
+  .ear {
+    border: 1px solid var(--rule);
+    background: var(--paper-alt);
+    padding: 6px 8px;
+    font-family: var(--sans);
+    font-size: 10px;
+    line-height: 1.3;
+  }
+  .ear-title {
+    font-weight: 800;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--crimson);
+    margin-bottom: 2px;
+  }
+  .ear-right { text-align: right; }
+  .brand {
+    text-align: center;
+  }
+  .brand-kicker {
+    font-family: var(--sans);
+    font-size: 9.5px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 2px;
+  }
+  .brand h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 34px;
+    font-weight: 900;
+    letter-spacing: .04em;
+    line-height: 1.02;
+    color: var(--ink);
+  }
+  .brand-sub {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 3px;
+  }
+
+  /* Dateline bar */
+  .dateline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--sans);
+    font-size: 10.5px;
+    font-weight: 600;
+    padding: 5px 0;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink);
+    text-transform: uppercase;
+    letter-spacing: .04em;
+  }
+
+  /* Kırmızı Ticker Şeridi */
+  .ticker {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    background: var(--ink);
+    color: #FAF7F0;
+    padding: 6px 10px;
+    margin: 8px 0 11px;
+    font-family: var(--sans);
+    font-size: 10px;
+  }
+  .tk-item {
+    border-left: 2px solid var(--crimson);
+    padding-left: 7px;
+  }
+  .tk-lbl {
+    display: block;
+    color: #D6CEBE;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+  }
+  .tk-val b { color: #FFD166; font-size: 11px; }
+  .tk-val s { color: #AFA699; margin-right: 3px; }
+
+  /* Sayfa 1 Ana Gazete Izgarası */
+  .front-grid {
+    display: grid;
+    grid-template-columns: 2.1fr 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+  .main-col {
+    border-right: 1px solid var(--rule-soft);
+    padding-right: 16px;
+  }
+
+  /* Manşet */
+  .breaking-ribbon {
+    display: inline-block;
+    background: var(--crimson);
+    color: #fff;
+    font-family: var(--sans);
+    font-size: 9.5px;
+    font-weight: 800;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    margin-bottom: 5px;
+  }
+  .meta-line {
+    font-family: var(--sans);
+    font-size: 10px;
+    margin-bottom: 4px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .tag-hot {
+    background: var(--amber-bg);
+    color: var(--amber);
+    border: 1px solid #E8C78E;
+    padding: 1px 6px;
+    font-weight: 700;
+    border-radius: 2px;
+  }
+  .meta-src { color: var(--muted); font-weight: 600; }
+
+  .lead-story h2 {
+    margin: 2px 0 6px;
+    font-size: 23px;
+    line-height: 1.12;
+    font-weight: 900;
+    color: var(--ink);
+  }
+  .lead-deck {
+    font-size: 13px;
+    font-weight: 600;
+    color: #362F28;
+    margin: 0 0 9px;
+    border-left: 3px solid var(--crimson);
+    padding-left: 9px;
+  }
+  .key-box {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px;
+    background: var(--paper-alt);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--crimson);
+    padding: 6px 10px;
+    margin: 7px 0 9px;
+    font-family: var(--sans);
+  }
+  .k-old { text-decoration: line-through; color: var(--muted); font-size: 12px; }
+  .k-arr { color: var(--crimson); font-weight: 800; }
+  .k-new { color: var(--crimson); font-weight: 900; font-size: 17px; }
+  .k-lbl { color: var(--ink); font-size: 10.5px; font-weight: 600; margin-left: auto; }
+
+  .lead-body-cols {
+    column-count: 2;
+    column-gap: 16px;
+    column-rule: 1px solid var(--rule-soft);
+    text-align: justify;
+  }
+  .lead-body-cols p { margin: 0 0 7px; }
+  .dropcap::first-letter {
+    float: left;
+    font-size: 36px;
+    line-height: .82;
+    padding: 3px 6px 0 0;
+    font-weight: 900;
+    color: var(--crimson);
+  }
+
+  .news-tbl {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0;
+    font-family: var(--sans);
+    font-size: 10.5px;
+  }
+  .news-tbl caption {
+    text-align: left;
+    font-weight: 700;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 3px;
+  }
+  .news-tbl th, .news-tbl td {
+    border: 1px solid var(--rule-soft);
+    padding: 3px 7px;
+    text-align: left;
+  }
+  .news-tbl th { background: var(--paper-alt); font-weight: 700; }
+
+  .exam-box {
+    background: var(--crimson-bg);
+    border: 1px solid #E5B4B4;
+    border-left: 4px solid var(--crimson);
+    padding: 7px 10px;
+    margin: 8px 0 11px;
+    font-family: var(--sans);
+    font-size: 10.8px;
+  }
+  .exam-box-title {
+    font-weight: 800;
+    color: var(--crimson);
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    font-size: 9.5px;
+    margin-bottom: 2px;
+  }
+
+  /* İkincil Manşetler */
+  .sub-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    padding-top: 10px;
+    border-top: 2px solid var(--rule);
+  }
+  .sub-story:first-child {
+    border-right: 1px solid var(--rule-soft);
+    padding-right: 12px;
+  }
+  .sub-story h3 {
+    margin: 2px 0 5px;
+    font-size: 14.5px;
+    line-height: 1.18;
+    font-weight: 800;
+  }
+  .sub-story p {
+    margin: 0 0 6px;
+    text-align: justify;
+    font-size: 11.5px;
+  }
+  .exam-note-mini {
+    background: var(--amber-bg);
+    border-left: 3px solid var(--amber);
+    padding: 4px 7px;
+    font-family: var(--sans);
+    font-size: 10px;
+    color: #3D2808;
+  }
+
+  /* Sağ Sütun: Kırmızı Alarm Bülteni */
+  .sec-head {
+    font-family: var(--sans);
+    font-size: 10.5px;
+    font-weight: 900;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #fff;
+    background: var(--rule);
+    padding: 4px 8px;
+    margin: 0 0 8px;
+  }
+  .sec-head.red { background: var(--crimson); }
+
+  .wire-item {
+    padding-bottom: 7px;
+    margin-bottom: 7px;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .wire-item:last-of-type { border-bottom: none; margin-bottom: 4px; }
+  .wire-top {
+    font-family: var(--sans);
+    font-size: 9.5px;
+    color: var(--muted);
+    margin-bottom: 2px;
+  }
+  .wire-date { font-weight: 700; color: var(--ink); }
+  .wire-madde { color: var(--amber); font-weight: 700; }
+  .wire-heat { float: right; font-weight: 800; color: var(--crimson); }
+  .wire-item h4 {
+    margin: 0 0 3px;
+    font-size: 12px;
+    line-height: 1.2;
+    font-weight: 800;
+  }
+  .wire-stat {
+    font-family: var(--sans);
+    font-size: 10.5px;
+    color: var(--crimson);
+    margin-bottom: 2px;
+  }
+  .wire-stat s { color: var(--muted); }
+  .wire-item p {
+    margin: 0;
+    font-size: 10.5px;
+    color: #38322C;
+    line-height: 1.32;
+  }
+
+  .cal-box {
+    margin-top: 8px;
+    background: var(--paper-alt);
+    border: 1px solid var(--rule);
+    padding: 7px 9px;
+  }
+  .cal-box h5 {
+    margin: 0 0 6px;
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: .07em;
+    color: var(--ink);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 3px;
+  }
+  .cal-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-family: var(--sans);
+    font-size: 9.8px;
+  }
+  .cal-list li {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 6px;
+    margin-bottom: 5px;
+    align-items: start;
+  }
+  .cal-dt {
+    background: var(--ink);
+    color: #fff;
+    font-weight: 700;
+    text-align: center;
+    padding: 1px 4px;
+    border-radius: 2px;
+    font-size: 9px;
+  }
+  .cal-list span { color: var(--muted); }
+
+  /* SAYFA 2 */
+  .p2-header {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    border-bottom: 2px solid var(--rule);
+    padding-bottom: 5px;
+    margin-bottom: 11px;
+    color: var(--muted);
+  }
+  .p2-header b { color: var(--ink); }
+
+  .p2-grid {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 16px;
+    margin-bottom: 12px;
+  }
+  .mid-cols {
+    column-count: 2;
+    column-gap: 14px;
+    column-rule: 1px solid var(--rule-soft);
+  }
+  .mid-item {
+    break-inside: avoid;
+    margin-bottom: 9px;
+    padding-bottom: 7px;
+    border-bottom: 1px dotted var(--rule-soft);
+  }
+  .mid-meta {
+    font-family: var(--sans);
+    font-size: 9px;
+    color: var(--muted);
+    margin-bottom: 2px;
+  }
+  .mid-meta span { color: var(--amber); font-weight: 700; }
+  .mid-item h4 {
+    margin: 0 0 3px;
+    font-size: 11.8px;
+    line-height: 1.22;
+    font-weight: 800;
+  }
+  .mid-item p {
+    margin: 0;
+    font-size: 10.4px;
+    color: #3A342E;
+    text-align: justify;
+  }
+
+  /* 2027 Sabitler Tablosu */
+  .const-tbl {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--sans);
+    font-size: 9.8px;
+  }
+  .const-tbl th, .const-tbl td {
+    border: 1px solid var(--rule-soft);
+    padding: 4px 6px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .const-tbl th {
+    background: var(--ink);
+    color: #fff;
+    font-size: 9.2px;
+    text-transform: uppercase;
+  }
+  .const-tbl tr:nth-child(even) { background: var(--paper-alt); }
+  .const-tbl b { color: var(--crimson); }
+
+  /* Günün Sınav Köşesi */
+  .quiz-section {
+    border: 2px solid var(--rule);
+    background: var(--paper-alt);
+    padding: 10px 13px;
+  }
+  .quiz-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 5px;
+    margin-bottom: 9px;
+    font-family: var(--sans);
+  }
+  .quiz-banner h3 {
+    margin: 0;
+    font-size: 12.5px;
+    font-weight: 900;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--crimson);
+  }
+  .quiz-banner span { font-size: 10px; color: var(--muted); font-weight: 600; }
+  .quiz-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .quiz-card {
+    background: var(--paper);
+    border: 1px solid var(--rule-soft);
+    padding: 8px 10px;
+  }
+  .quiz-head {
+    font-family: var(--sans);
+    font-size: 9.5px;
+    font-weight: 800;
+    color: var(--crimson);
+    margin-bottom: 4px;
+  }
+  .quiz-head span { color: var(--muted); font-weight: 600; }
+  .quiz-q {
+    margin: 0 0 6px;
+    font-size: 10.8px;
+    line-height: 1.35;
+    text-align: justify;
+  }
+  .quiz-opts {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-family: var(--sans);
+    font-size: 9.8px;
+  }
+  .quiz-opts li { margin-bottom: 2.5px; }
+  .quiz-ans {
+    margin-top: 8px;
+    padding-top: 6px;
+    border-top: 1px dashed var(--rule);
+    font-family: var(--sans);
+    font-size: 9.8px;
+    color: var(--ink);
+  }
+
+  .page-foot {
+    margin-top: 10px;
+    padding-top: 5px;
+    border-top: 2px double var(--rule);
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--sans);
+    font-size: 9px;
+    color: var(--muted);
+  }
+
+  @media screen and (max-width: 760px) {
+    .sheet { padding: 14px; margin: 0; border: none; }
+    .masthead { grid-template-columns: 1fr; text-align: center; }
+    .ear, .ear-right { text-align: center; }
+    .brand h1 { font-size: 25px; }
+    .ticker { grid-template-columns: 1fr 1fr; }
+    .front-grid, .sub-grid, .p2-grid, .quiz-grid { grid-template-columns: 1fr; }
+    .main-col, .sub-story:first-child { border-right: none; padding-right: 0; }
+    .lead-body-cols, .mid-cols { column-count: 1; }
+  }
+
+  @media print {
+    html, body { background: var(--paper); font-size: 9.8px; line-height: 1.3; }
+    .sheet {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+      box-shadow: none;
+      border: none;
+      page-break-after: always;
+    }
+    .sheet:last-child { page-break-after: auto; }
+    .no-print { display: none !important; }
+    .masthead { grid-template-columns: 145px 1fr 145px; gap: 8px; padding-bottom: 5px; }
+    .brand h1 { font-size: 25px; }
+    .dateline { padding: 4px 0; }
+    .ticker { padding: 5px 8px; margin: 5px 0 7px; }
+    .lead-story h2 { font-size: 18px; margin: 2px 0 4px; }
+    .lead-deck { font-size: 10.4px; margin-bottom: 5px; }
+    .key-box { padding: 4px 8px; margin: 5px 0 6px; }
+    .news-tbl { margin: 5px 0; }
+    .exam-box { padding: 5px 8px; margin: 5px 0 7px; }
+    .sub-grid { padding-top: 7px; }
+    .sub-story h3 { font-size: 11.8px; margin: 2px 0 4px; }
+    .sub-story p { font-size: 9.4px; margin-bottom: 4px; }
+    .wire-item { padding-bottom: 4px; margin-bottom: 4px; }
+    .wire-item h4 { font-size: 10.2px; }
+    .wire-item p { font-size: 9px; }
+    .cal-box { margin-top: 6px; padding: 5px 8px; }
+    .page-foot { margin-top: 7px; padding-top: 4px; }
+    .mid-item { margin-bottom: 6px; padding-bottom: 5px; }
+    .mid-item h4 { font-size: 10.4px; }
+    .mid-item p { font-size: 9.1px; }
+    .const-tbl { font-size: 8.8px; }
+    .const-tbl th, .const-tbl td { padding: 3px 5px; }
+    .quiz-section { padding: 8px 10px; }
+    .quiz-q { font-size: 9.5px; }
+    .quiz-opts { font-size: 8.8px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <span>GÜMRÜK 2027 GAZETESİ · Otomatik Günlük Baskı (16 Aralık 2026, Çarşamba)</span>
+  <button onclick="window.print()">Gazeteyi Yazdır / PDF Kaydet</button>
+</div>
+
+<!-- ==================== SAYFA 1 ==================== -->
+<section class="sheet">
+  <header class="masthead">
+    <div class="ear">
+      <div class="ear-title">Isı Haritası Radarı</div>
+      Taranan Haber: <b>122</b><br>
+      🔴 Yüksek Risk: <b>34</b> · 🟠 Orta: <b>32</b>
+    </div>
+    <div class="brand">
+      <div class="brand-kicker">Gümrük Doktoru × Mevzuat Habercisi</div>
+      <h1>GÜMRÜK 2027 GAZETESİ</h1>
+      <div class="brand-sub">Günlük Resmî Gazete, Sıcak Madde Alarmı ve GM / GMY Sınav Bülteni</div>
+    </div>
+    <div class="ear ear-right">
+      <div class="ear-title">Sayı #015</div>
+      <b>16 Aralık 2026, Çarşamba</b><br>
+      Sabah Baskısı · 09:00 TR
+    </div>
+  </header>
+
+  <div class="dateline">
+    <span>Yıl 1 · 2027 Sınav Dönemi</span>
+    <span>Kaynak: Resmî Gazete &amp; Mevzuat Habercisi Arşivi</span>
+    <span>Python Doğrulamalı Baskı</span>
+  </div>
+
+  <div class="ticker">
+    <div class="tk-item"><span class="tk-lbl">GK 241 Usulsüzlük (2027)</span><span class="tk-val"><s>1.494 TL</s> <b>1.909 TL</b></span></div>
+    <div class="tk-item"><span class="tk-lbl">Motorin ÖTV (CBK 12131)</span><span class="tk-val"><s>12,00 TL</s> <b>16,0166 TL</b></span></div>
+    <div class="tk-item"><span class="tk-lbl">6183 Gecikme / Tecil</span><span class="tk-val"><s>%3,7 / %39</s> <b>%3,2 / %29</b></span></div>
+    <div class="tk-item"><span class="tk-lbl">Bira Asgari Maktu ÖTV</span><span class="tk-val"><s>14,49 TL</s> <b>17,8270 TL</b></span></div>
+  </div>
+
+  <div class="front-grid">
+    <div class="main-col">
+      <article class="lead-story">
+        <span class="breaking-ribbon">Günün Manşeti · Yüksek Sınav Riski (🔥8)</span>
+        <div class="meta-line"><span class="tag-hot">ÖTVK 4760 · ÖTV Listeleri &amp; KDVK 21/ç</span> <span class="meta-src">CB Kararı 12131 · R.G. 33462 · Yürürlük: Yayım günü</span></div>
+        <h2>Motorinde ÖTV litrede 12 TL&#x27;den 16,0166 TL&#x27;ye, 95 oktan benzinde 16,2777 TL&#x27;ye çıktı</h2>
+        <p class="lead-deck">Cumhurbaşkanı Kararı motorin ve benzinin litre başına ÖTV tutarlarını 16 Aralık&#x27;tan itibaren artırdı. Artış, aynı gün beklenen fiyat indirimini karşıladığı için pompa fiyatları değişmedi.</p>
+        <div class="key-box"><span class="k-old">12,0000 TL</span> <span class="k-arr">→</span> <span class="k-new">16,0166 TL</span><span class="k-lbl">Motorinde litre başına ÖTV</span></div>
+        <div class="lead-body-cols">
+          <p>12131 sayılı karar, ÖTV Kanunu&#x27;na ekli (I) sayılı listedeki tutarları yeniden belirledi. Motorinde artış litrede 4,0166 TL, 95 ve 98 oktan benzinde 1,45 TL.</p>
+<p>Endeks24&#x27;ün hesabına göre artışın KDV dahil etkisi motorinde 4,82 TL, benzinde 1,74 TL. Aynı tutarda indirim beklendiği için pompa fiyatları yerinde kaldı; İstanbul Avrupa Yakası&#x27;nda benzin 74,90 TL, motorin 85,90 TL.</p>
+<p>Karar, ÖTV&#x27;nin her ay kademeli artırılmasını öngören 11606 ve 11822 sayılı kararları yürürlükten kaldırdı. Eski takvimde motorinin ÖTV&#x27;si 1 Ocak 2027&#x27;de 13,9006 TL olacaktı.</p>
+
+        </div>
+        <table class="news-tbl"><caption>Litre başına ÖTV</caption><thead><tr><th>Ürün</th><th>Eski</th><th>Yeni</th></tr></thead><tbody><tr><td>Motorin</td><td>12,0000 TL</td><td>16,0166 TL</td></tr><tr><td>95 oktan benzin</td><td>14,8277 TL</td><td>16,2777 TL</td></tr><tr><td>98 oktan benzin</td><td>15,5437 TL</td><td>16,9937 TL</td></tr></tbody></table>
+        <div class="exam-box">
+          <div class="exam-box-title">🔥 Sınavda Nasıl Sorulur? — Isı Haritası Bağlantısı</div>
+          ÖTV (I) sayılı listede (akaryakıt) teminata bağlanan maktu ÖTV, KDVK md. 21/ç gereği KDV matrahına dahildir; (III-A) birada asgari maktu 17,8270 TL (%63 sabit).
+        </div>
+      </article>
+
+      <div class="sub-grid">
+        
+        <article class="sub-story">
+          <div class="meta-line"><span class="tag-hot">ÖTVK 4760 · ÖTV Listeleri &amp; KDVK 21/ç</span> <span class="meta-src">Cumhurbaşkanı Kararı 12129 · R.G. 33459 · Yürürlük: Yayım günü</span></div>
+          <h3>Birada asgari maktu ÖTV %23 artışla 17,8270 TL oldu; %63 oran değişmedi</h3>
+          <div class="key-box"><span class="k-old">14,4937 TL</span> <span class="k-arr">→</span> <span class="k-new">17,8270 TL</span><span class="k-lbl">Malttan üretilen biralarda asgari maktu ÖTV tutarı</span></div>
+          <p>12 Aralık 2026 tarihli 12129 sayılı Cumhurbaşkanı Kararı, 4760 sayılı Özel Tüketim Vergisi Kanunu&#x27;nun 12. maddesine dayanılarak (III) sayılı listenin (A) cetvelinde GTİP 2203.00 altında yer alan malttan üretilen…</p>
+          <div class="exam-note-mini"><b>Sınav Notu:</b> ÖTV (I) sayılı listede (akaryakıt) teminata bağlanan maktu ÖTV, KDVK md. 21/ç gereği KDV matrahına dahildir; (III-A) birada asgari maktu 17,8270 TL…</div>
+        </article>
+        
+        <article class="sub-story">
+          <div class="meta-line"><span class="tag-hot">İthalat Rejimi / EMY / Damping / Korunma</span> <span class="meta-src">Cumhurbaşkanı Kararı 12117 ve Tebliğ 2026/7 · R.G. 33457 · Yürürlük: 13 Aralık 2026</span></div>
+          <h3>PET cips ithalatında korunma önlemi 3 yıl uzatıldı; ilk yıl kilogram başına 0,048 dolar</h3>
+          
+          <p>İthalatta Korunma Önlemlerine İlişkin Tebliğ (No: 2026/7), 11 Temmuz 2026&#x27;da 2026/5 sayılı Tebliğ ile açılan ikinci uzatma soruşturmasının sonucunu içeriyor. İthalatta Korunma Önlemlerini Değerlendirme Kurulu, GTİP…</p>
+          <div class="exam-note-mini"><b>Sınav Notu:</b> EMY, anti-damping ve korunma önlemleri ithalatta KDV matrahına dahildir; brüt/net kg esaslı tarife ayrımları hesaplama sorularında kritik.</div>
+        </article>
+        
+      </div>
+    </div>
+
+    <aside class="side-col">
+      <h3 class="sec-head red">🔴 Kırmızı Alarm Bülteni</h3>
+      
+        <div class="wire-item">
+          <div class="wire-top"><span class="wire-date">14.12.2026</span> · <span class="wire-madde">GK 108 / DİR · Dahilde İşleme</span> <span class="wire-heat">🔥12</span></div>
+          <h4>Kasımda 604 dahilde işleme izin belgesi düzenlendi; listeler Resmî Gazete&#x27;de</h4>
+          
+          <p>Ticaret Bakanlığı&#x27;nın Kasım 2026&#x27;da düzenlediği 604 dahilde işleme izin belgesi (D1), 20 yurt içi satış ve teslim…</p>
+        </div>
+        
+        <div class="wire-item">
+          <div class="wire-top"><span class="wire-date">10.12.2026</span> · <span class="wire-madde">GK 241 · Usulsüzlük Cezası</span> <span class="wire-heat">🔥10</span></div>
+          <h4>Gümrükte 2027 usulsüzlük cezası 1.909 TL oldu; fazla çalışma ücretleri %27,83 arttı</h4>
+          <div class="wire-stat"><s>1.494 TL</s> → <b>1.909 TL</b></div>
+          <p>Ticaret Bakanlığı, gümrük usulsüzlük cezası ile fazla çalışma ücretlerini 2026 yeniden değerleme oranı olan %27,83…</p>
+        </div>
+        
+        <div class="wire-item">
+          <div class="wire-top"><span class="wire-date">10.12.2026</span> · <span class="wire-madde">İthalat Rejimi / EMY / Damping / Korunma</span> <span class="wire-heat">🔥6</span></div>
+          <h4>Fas, demir-çelik boru ithalatına korunma önlemini 3 yıl uzattı; ilk yıl ek vergi %19</h4>
+          
+          <p>Fas&#x27;ın demir veya çelikten tüp ve boru ithalatına uyguladığı korunma önlemi 5 Kasım 2029&#x27;a kadar sürecek. Türkiye…</p>
+        </div>
+        
+        <div class="wire-item">
+          <div class="wire-top"><span class="wire-date">05.12.2026</span> · <span class="wire-madde">Sonradan Kontrol &amp; GK 234/235</span> <span class="wire-heat">🔥13</span></div>
+          <h4>Gümrükte sonradan ve ikincil kontrollerde 11 ayda 18,6 milyar TL ek tahakkuk ve ceza</h4>
+          
+          <p>Ticaret Bakanlığı, 2026&#x27;nın ilk 11 ayında sonradan ve ikincil kontrol denetimleri sonucunda iptaller hariç 18,6…</p>
+        </div>
+        
+
+      <div class="cal-box">
+        <h5>📅 Yaklaşan Kritik Yürürlükler</h5>
+        <ul class="cal-list">
+          
+        <li>
+          <span class="cal-dt">17.12.2026</span>
+          <div><b>Birleşik Krallık kaplamalı çelik soruşturmasına kayıt son günü</b><br><span>TRA anti-damping soruşturması; Türkiye, Hindistan, Tayvan ve Vietnam</span></div>
+        </li>
+        
+        <li>
+          <span class="cal-dt">01.01.2027</span>
+          <div><b>GGT Seri No: 219 Yürürlük</b><br><span>GK 241: 1.909 TL · GY 500: 6.046M / 60.587M · Fazla çalışma</span></div>
+        </li>
+        
+        <li>
+          <span class="cal-dt">01.01.2027</span>
+          <div><b>Türkiye–Ukrayna STA İndirimleri</b><br><span>CBK 11992 — tarife indirimleri yürürlüğe girer</span></div>
+        </li>
+        
+        <li>
+          <span class="cal-dt">01.01.2027</span>
+          <div><b>Gürbulak TIR &amp; Transit Ön Beyan</b><br><span>Ön beyansız araçlar sahaya alınmayacak</span></div>
+        </li>
+        
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="page-foot">
+    <span>GÜMRÜK 2027 GAZETESİ · Sayfa 1 / 2</span>
+    <span>Otomasyon: Gümrük 2027 Günlük Sıcak Madde &amp; Mevzuat Alarmı</span>
+    <span>Eğitim Ortağı: Gümrük Koçu — Ufuk Çetintaş</span>
+  </footer>
+</section>
+
+<!-- ==================== SAYFA 2 ==================== -->
+<section class="sheet">
+  <div class="p2-header">
+    <span><b>GÜMRÜK 2027 GAZETESİ</b> · 16 Aralık 2026, Çarşamba</span>
+    <span>Sayfa 2 — Dış Ticaret Bülteni, 2027 Sabitler &amp; Günün Sınav Köşesi</span>
+  </div>
+
+  <div class="p2-grid">
+    <div>
+      <h3 class="sec-head">🟠 Dış Ticaret, İhracat &amp; Teknik Düzenleme Bülteni</h3>
+      <div class="mid-cols">
+        
+        <article class="mid-item">
+          <div class="mid-meta">16.12.2026 · Tebliğ · <span>Yeniden Değerleme / Damga Vergisi / Harç</span></div>
+          <h4>E-ticaret cezaları 2027&#x27;de %27,83 artıyor; en düşük ceza 3.654 TL</h4>
+          <p>Elektronik ticaret cezaları 1 Ocak 2027&#x27;de yeniden değerleme oranında artıyor. İşlem hacmi kanundaki eşiğin altında kalan işletmelere bir takvim yılında kesilecek…</p>
+        </article>
+        
+        <article class="mid-item">
+          <div class="mid-meta">16.12.2026 · Yönetmelik değişikliği · <span>İhracat Mevzuatı &amp; Kayda Bağlı Mallar</span></div>
+          <h4>İhracat için üretilen av tüfeği ve spor silahlarında TSE belgesi ve test şartı kalktı</h4>
+          <p>Yalnızca ihraç edilmek üzere üretilen yivsiz av tüfekleri ile sporda kullanılan nişan tüfek ve tabancalarında TSE Standart Uygunluk Belgesi ve standardizasyon testi…</p>
+        </article>
+        
+        <article class="mid-item">
+          <div class="mid-meta">15.12.2026 · Gümrük Genel Tebliği (Gümrük İşlemleri) 220 · <span>Teknik Düzenlemeler / ÜGD / Karantina / İhtisas</span></div>
+          <h4>Otomotivde pil ve akü ithalatına Tekirdağ ve Marmaraereğlisi gümrükleri de eklendi</h4>
+          <p>Otomotiv sanayiinde faaliyet gösteren firmalar, imalat ve montajda kullanacakları pil ve akümülatörlerin serbest dolaşıma giriş işlemlerini artık Tekirdağ ve…</p>
+        </article>
+        
+        <article class="mid-item">
+          <div class="mid-meta">15.12.2026 · İl müdürlüğü yazısı · <span>İhracat Mevzuatı &amp; Kayda Bağlı Mallar</span></div>
+          <h4>Gaziantep&#x27;ten hayvansal ürün ihracatı işlemleri 1 Ocak&#x27;ta çevrim içi sisteme geçiyor</h4>
+          <p>Gaziantep&#x27;ten yapılacak hayvansal ürün ihracatının işlemleri 1 Ocak 2027&#x27;den itibaren Hayvan Bilgi Sistemi (HBS) üzerinden yürütülecek. Tarım ve Orman Bakanlığı…</p>
+        </article>
+        
+        <article class="mid-item">
+          <div class="mid-meta">15.12.2026 · Tüzük taslağı · <span>Alan: distic,denetim</span></div>
+          <h4>AB&#x27;nin ürün güvenliği kurallarını birleştiren Avrupa Ürün Yasası taslağı görüşe açıldı</h4>
+          <p>Avrupa Komisyonu&#x27;nun 10 Aralık&#x27;ta açıkladığı taslak, AB&#x27;ye satılan ürünlere ortak bir Dijital Ürün Pasaportu ve AB&#x27;de yerleşik sorumlu temsilci şartı öngörüyor…</p>
+        </article>
+        
+        <article class="mid-item">
+          <div class="mid-meta">14.12.2026 · Veri · <span>İhracat Mevzuatı &amp; Kayda Bağlı Mallar</span></div>
+          <h4>Serbest bölgelerin ihracatı 11 ayda %6,8 artışla 12,08 milyar dolar oldu</h4>
+          <p>Türkiye&#x27;deki 19 serbest bölgeden ocak-kasım döneminde yapılan ihracat 12 milyar 80 milyon dolara ulaştı. Bu, 11 aylık dönemler içindeki en yüksek tutar; bölgelerin…</p>
+        </article>
+        
+      </div>
+    </div>
+
+    <div>
+      <h3 class="sec-head red">📌 2027 Sınavı Kesin Güncel Tutarlar</h3>
+      <table class="const-tbl">
+        <thead>
+          <tr><th>Başlık</th><th>2027 Güncel</th><th>Eski Tuzak</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>GK 241/1 Cezası</td><td><b>1.909 TL</b> (GGT 219)</td><td>1.494 / 1.191 TL</td></tr>
+          <tr><td>GY 500 Yetki</td><td><b>6.046M / 60.587M TL</b></td><td>4.730M / 47.397M</td></tr>
+          <tr><td>Fazla Çalışma</td><td><b>176 / 415</b> · Kam. <b>415 / 651</b></td><td>138 / 325 / 510</td></tr>
+          <tr><td>6183 Zammı / Tecil</td><td><b>%3,2</b> aylık · <b>%29</b> yıllık</td><td>%3,7 · %39</td></tr>
+          <tr><td>KDVK md. 21/ç</td><td><b>ÖTV (I) teminat DAHİL</b></td><td>Hariç (2025 eski)</td></tr>
+          <tr><td>Posta/Kargo md. 62</td><td><b>30 € kalktı</b> · 1.500 € ilaç</td><td>30 € / 150 € genel</td></tr>
+          <tr><td>ETGB İhracat (126)</td><td><b>600 kg / 30.000 €</b></td><td>300 kg / 15.000 €</td></tr>
+          <tr><td>Sonradan Kontrol</td><td><b>Veri analitiği = tespit</b></td><td>%10 indirim var</td></tr>
+          <tr><td>Deniz-Hava (2026/12)</td><td><b>5 BİLGE kodu · 20 koltuk</b></td><td>2014/17 · 10 koltuk</td></tr>
+          <tr><td>Antrepo Tavanı</td><td><b>40M TL</b> tek antrepo</td><td>20M TL tavan</td></tr>
+          <tr><td>Asgari Ücret İnd.</td><td><b>%20</b> (OKSB çıkarıldı)</td><td>%25 · OKSB dahil</td></tr>
+          <tr><td>GY 76/3 Uzatım</td><td><b>"Bir ayı aşan"</b> gerekçe</td><td>50 gün çeldirici</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="quiz-section">
+    <div class="quiz-banner">
+      <h3>📝 Günün Sınav Köşesi — 2027 Python Doğrulamalı Mini Test</h3>
+      <span>Tam 10 soruluk set: GUNLUK_SORU_2026-12-16.md</span>
+    </div>
+    <div class="quiz-grid">
+      
+        <div class="quiz-card">
+          <div class="quiz-head">SORU 2 · <span>2027 Güncel · Hesaplama · Antrepo / GK 241</span></div>
+          <p class="quiz-q">Özel antrepoda devredilen eşya, devir işlemini izleyen <strong>5 iş günü</strong> içinde antrepodan çıkarılmamış ve bu sürenin dolmasından <strong>4 gün sonra</strong> antrepodan çıkarılmıştır. <strong>01.01.2027</strong> itibarıyla yürürlüğe giren <strong>GGT Seri No: 219</strong> (R.G. 10.12.2026) tutarları dikkate alındığında, Gümrük Yönetmeliği md. 333/4 uyarınca uygulanacak GK md. 241/1 usulsüzlük cezası aşağıdakilerden hangisidir?</p>
+          <ul class="quiz-opts"><li><b>A)</b> Yalnızca devralana toplam 7.636 TL</li><li><b>B)</b> Antrepo işleticisine 7.636 TL ve devralana 7.636 TL olmak üzere ayrı ayrı toplam 15.272 TL</li><li><b>C)</b> Antrepo işleticisine 5.976 TL ve devralana 5.976 TL olmak üzere ayrı ayrı toplam 11.952 TL</li><li><b>D)</b> Antrepo işleticisine 1.909 TL ve devralana 1.909 TL olmak üzere tek seferde toplam 3.818 TL</li><li><b>E)</b> Yalnızca antrepo işleticisine toplam 15.272 TL</li></ul>
+        </div>
+        
+        <div class="quiz-card">
+          <div class="quiz-head">SORU 4 · <span>2027 Güncel · Bugünün Kırmızı Alarmı · Hesaplama · KDVK 21/ç</span></div>
+          <p class="quiz-q">16.12.2026 tarihli ve <strong>12131 sayılı Cumhurbaşkanı Kararı</strong> (R.G. 33462) ile ÖTV Kanunu&#x27;na ekli <strong>(I) sayılı liste</strong> kapsamındaki motorinde litre başına maktu ÖTV tutarı <strong>16,0166 TL</strong> olarak belirlenmiştir. Serbest dolaşıma girişinde <strong>10.000 litre</strong> motorin için CIF bedel <strong>500.000 TL</strong>, gümrük vergisi <strong>0 TL</strong>, damga vergisi <strong>1.000 TL</strong> ve KDV oranı <strong>%20</strong> olup hesaplanan ÖTV tutarı <strong>teminata bağlanmıştır</strong>. <strong>KDVK md. 21/ç</strong> (7555 s.K. değişikliği) uyarınca ithalatta ödenecek <strong>KDV tutarı</strong> kaç TL&#x27;dir?</p>
+          <ul class="quiz-opts"><li><b>A)</b> 132.233,20 TL</li><li><b>B)</b> 100.200,00 TL</li><li><b>C)</b> 124.200,00 TL</li><li><b>D)</b> 132.033,20 TL</li><li><b>E)</b> 160.166,00 TL</li></ul>
+        </div>
+        
+    </div>
+    <div class="quiz-ans">
+      <b>Cevap Anahtarı:</b> <b>Soru 2: B</b> (GY md. 333/4 · GK md. 241/1 · GGT Seri No: 219 (01.01.2027)) &nbsp;|&nbsp; <b>Soru 4: A</b> (KDVK md. 21/ç (7555 s.K.) · CBK 12131 (R.G. 16.12.2026 / 33462))
+    </div>
+  </div>
+
+  <footer class="page-foot">
+    <span>GÜMRÜK 2027 GAZETESİ · Sayfa 2 / 2</span>
+    <span>Özetler bilgilendirme ve sınav hazırlığı amaçlıdır; işlemlerde Resmî Gazete metni esastır.</span>
+    <span>@gumrukkocunuz</span>
+  </footer>
+</section>
+
+</body>
+</html>

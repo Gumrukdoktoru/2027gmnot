@@ -8732,6 +8732,9 @@ pozisyonunda yer alan mallar
 
 ÖZEL TÜKETİM VERGİSİ KANUNU
 Kanun No. 4760 Kabul Tarihi: 6.6.2002
+
+> ⚠️ **[13.12.2026 — CB Kararı 12129 (R.G. 33459) & 16.12.2026 — CB Kararı 12131 (R.G. 33462)]:** **(I) sayılı liste** akaryakıt maktu ÖTV tutarları 16.12.2026 itibarıyla motorinde **16,0166 TL/L** (eski 12,0000 TL), 95 oktan benzinde **16,2777 TL/L**, 98 oktan benzinde **16,9937 TL/L** olarak yeniden belirlendi (11606 ve 11822 s. kademeli artış kararları yürürlükten kaldırıldı; ithalatta teminata bağlanan ÖTV (I) tutarı KDVK md. 21/ç gereği KDV matrahına dahildir). **(III) sayılı liste (A) cetveli** malttan üretilen birada (2203.00) asgari maktu ÖTV **17,8270 TL** (%63 nispi oran sabit) oldu.
+
 VERGİNİN KONUSU – Md.1
 1. Bu Kanuna ekli;
 > 🔥 **Çıkmış:** GM 2026/S34

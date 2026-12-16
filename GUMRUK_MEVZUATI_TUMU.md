@@ -31952,6 +31952,12 @@ ifade eder.
 
 **İHRACI KAYDA BAĞLI MALLARA İLİŞKİN TEBLİĞ (İHRACAT 2006/7)**
 
+> ⚠️ **[11–16.12.2026 Güncelleme — İhracat & İhtisas Gümrükleri]:**
+> - **Kayda Bağlı İhracat (OAİB Sirküler 12149, 11.12.2026):** Sofralık yumurta (`0407.21.00.00.00` — OAİB tek koordinatör) ile konsantre/tatlandırıcılı süt ve krema (`0402.91`, `0402.99`, `0402.29.11.00.00`) ürünlerinde ihracat kayıt usulü güncellendi.
+> - **Av Tüfeği & Spor Silahları İhracatında TSE Muafiyeti (R.G. 16.12.2026 / 33462):** 2521 s.K. uygulama yönetmeliği değişikliğiyle yalnızca ihraç edilmek üzere üretilen yivsiz av tüfekleri ile spor nişan tüfek ve tabancalarında (faaliyet izin belgesinde ihraç kaydı belirtilmek şartıyla) TSE Standart Uygunluk Belgesi ve standardizasyon testi aranmayacak (yurt içi satışları kapsamaz).
+> - **Hayvansal Ürün İhracatı (15.12.2026, yürürlük 01.01.2027):** Gaziantep'ten hayvansal ürün ihracat işlemleri Hayvan Bilgi Sistemi (HBS) ihracat modülü üzerinden çevrim içi yürütülecek.
+> - **Pil & Akümülatör İhtisas Gümrükleri (GGT Seri No: 220, R.G. 15.12.2026 / 33461):** 102 Seri No.lu Tebliğ md. 3 otomotiv sanayii imalat/montaj listesine **Tekirdağ** ve **Marmaraereğlisi** gümrük müdürlükleri eklendi (öncekiler: Aksaray, Halkalı Gar [yalnız demiryolu], İzmit, Yalova).
+
 *Dış Ticaret Müsteşarlığından:06.06.2006 tarih ve ** sayılı R.G.*
 
 ** **
